@@ -80,7 +80,7 @@ verminus_wars.2 = {
 		trigger = {
 			any_in_global_list = {
 				variable = verminus_wars_losers_list
-				country_exists = yes
+				country_exists = this
 				is_subject = no
 			}
 		}
@@ -89,7 +89,7 @@ verminus_wars.2 = {
 			every_in_global_list = {
 				variable = verminus_wars_losers_list
 				limit = {
-					country_exists = yes
+					country_exists = this
 					is_subject = no
 				}
 				trigger_event_non_silently = verminus_wars.22
@@ -116,7 +116,7 @@ verminus_wars.2 = {
 		trigger = {
 			any_in_global_list = {
 				variable = verminus_wars_losers_list
-				country_exists = yes
+				country_exists = this
 				is_subject = no
 			}
 		}
@@ -125,7 +125,7 @@ verminus_wars.2 = {
 			every_in_global_list = {
 				variable = verminus_wars_losers_list
 				limit = {
-					country_exists = yes
+					country_exists = this
 					is_subject = no
 				}
 				scope:from_country = {
@@ -153,7 +153,7 @@ verminus_wars.2 = {
 			NOT = {
 				any_in_global_list = {
 					variable = verminus_wars_losers_list
-					country_exists = yes
+					country_exists = this
 					is_subject = no
 				}
 			}
@@ -269,6 +269,14 @@ verminus_wars.23 = {
 	outcome = neutral
 	image = "gfx/interface/illustrations/disaster/byzantine_succession_crisis.dds"
 
+	trigger = {	# the hold may have been subjugated or attacked while the offer was pending
+		scope:target_country ?= {
+			country_exists = this
+			is_subject = no
+			NOT = { is_at_war_with = root }
+		}
+	}
+
 	immediate = {
 		scope:target_country ?= { save_scope_as = target_country }
 	}
@@ -383,7 +391,18 @@ verminus_wars.5 = {
 
 	option = {
 		name = verminus_wars.5.a
-		declare_war_with_cb = { target = scope:target_enemy type = casus_belli:cb_verminus_succession }
+		if = {
+			limit = {
+				can_declare_legal_war_on = { target = scope:target_enemy }
+			}
+			declare_war_with_cb = { target = scope:target_enemy type = casus_belli:cb_verminus_succession }
+		}
+		else = {
+			add_casus_belli = {
+				target = scope:target_enemy
+				type = casus_belli:cb_verminus_succession
+			}
+		}
 	}
 
 	option = {
@@ -404,6 +423,15 @@ verminus_wars.10 = {
 		is_situation_active = situation:verminus_wars
 		NOT = { tag = A13 }
 		country_exists = c:A13
+		c:A13 = {
+			is_member_of_international_organization = international_organization:verminus_realms
+			has_regent = yes
+		}
+		NOT = { is_subject_of = c:A13 }
+		NOT = { c:A13 = { is_subject_of = root } }
+		NOT = { is_allied_with = { target = c:A13 } }
+		NOT = { has_truce_with = c:A13 }
+		NOT = { has_casus_belli_on = c:A13 }
 	}
 
 	option = {
@@ -429,7 +457,8 @@ verminus_wars.11 = {
 	trigger = {
 		tag = A13
 		is_situation_active = situation:verminus_wars
-		current_year >= 1345
+		has_regent = no
+		ruler ?= character:rat_ratticar_the_young
 	}
 
 	immediate = {
@@ -488,7 +517,7 @@ verminus_wars.100 = {
 
 	option = {
 		name = verminus_wars.100.a
-		add_casus_belli = { target = scope:target.owner type = casus_belli:cb_verminus_succession }
+		add_casus_belli = { target = scope:target.owner type = casus_belli:cb_conquer_province province = scope:target }
 		refresh_map_colors = yes
 	}
 }

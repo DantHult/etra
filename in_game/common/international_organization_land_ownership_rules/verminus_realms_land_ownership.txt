@@ -1,0 +1,30 @@
+﻿# The Lands of the Rat. Locations are assigned in setup (15_international_organizations.txt, areas = freehold_2_area)
+# and never change, like vanilla's japanese_shogunate_land_ownership. is_verminus_wars_unifier counts these.
+verminus_realms_land_ownership = {
+
+	# applied to locations that are owned by the international organization
+	modifier = {
+	}
+
+	# root = location, recipient = international organization
+	can_add_trigger = {
+		always = no
+	}
+
+	# root = location, recipient = international organization
+	can_remove_trigger = {
+		always = no
+	}
+
+	# root = location, recipient = international organization
+	on_added = {
+	}
+
+	# root = location, recipient = international organization
+	on_removed = {
+	}
+
+	# root = location, recipient = international organization
+	ai_desire_to_add = {
+	}
+}

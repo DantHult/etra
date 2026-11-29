@@ -1,0 +1,11 @@
+﻿# Etra situation hints. Vanilla's are in scriptable_hints/scripted_hints.txt; don't reuse that filename.
+
+hint_verminus_wars = {
+	priority = {
+		can_see_situation = situation:verminus_wars
+	}
+	hide = {
+		NOT = { is_situation_active = situation:verminus_wars }
+	}
+	sort_priority = 200
+}

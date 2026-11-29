@@ -7,8 +7,44 @@
 		verminus_wars_can_start_trigger = yes
 	}
 
-	can_end = {
-		verminus_wars_end_trigger = yes
+	# on_ended picks the winner for every outcome; the outcomes only decide when the war is over.
+	outcome = {
+		name = "verminus_wars_outcome_decisive"
+		desc = "verminus_wars_outcome_decisive_desc"
+		trigger = {
+			situation:verminus_wars = { years_since_situation_start >= 10 }
+			custom_tooltip = {
+				text = verminus_wars_end_decisive_tt
+				international_organization:verminus_realms ?= {
+					OR = {
+						total_members <= 1
+						any_international_organization_member = {
+							is_verminus_wars_unifier = yes
+						}
+					}
+				}
+			}
+		}
+	}
+	outcome = {
+		name = "verminus_wars_outcome_exhaustion"
+		desc = "verminus_wars_outcome_exhaustion_desc"
+		trigger = {
+			situation:verminus_wars = { years_since_situation_start >= 25 }
+		}
+	}
+	outcome = {
+		name = "verminus_wars_outcome_holds_destroyed"
+		desc = "verminus_wars_outcome_holds_destroyed_desc"
+		trigger = {
+			custom_tooltip = {
+				text = verminus_wars_end_destroyed_tt
+				OR = {
+					NOT = { exists = international_organization:verminus_realms }
+					international_organization:verminus_realms = { total_members < 1 }
+				}
+			}
+		}
 	}
 
 	visible = {
@@ -19,7 +55,6 @@
 	}
 
 	on_start = {
-		verminus_wars_init_timers = yes
 		verminus_wars_reevaluate_contenders = yes
 		international_organization:verminus_realms ?= {
 			every_international_organization_member = {
@@ -39,6 +74,19 @@
 
 	on_monthly = {
 		verminus_wars_reevaluate_contenders = yes
+		verminus_wars_replace_lost_leader = yes
+
+		# Ratticar's majority fires the month the regency actually ends, not on a yearly roll
+		if = {
+			limit = {
+				NOT = { has_global_variable = verminus_ratticar_come_of_age }
+				c:A13 ?= {
+					has_regent = no
+					ruler ?= character:rat_ratticar_the_young
+				}
+			}
+			c:A13 = { trigger_event_non_silently = verminus_wars.11 }
+		}
 
 		random_list = {
 			20 = {
@@ -53,7 +101,7 @@
 			}
 			20 = {
 				trigger = {
-					international_organization:verminus_realms = {
+					international_organization:verminus_realms ?= {
 						any_international_organization_member = {
 							at_war = no
 						}
@@ -67,14 +115,9 @@
 			}
 			5 = {
 				trigger = {
-					current_year >= 1345
-					NOT = { has_global_variable = verminus_ratticar_come_of_age }
+					exists = international_organization:verminus_realms
+					c:A13 ?= { has_regent = yes }
 				}
-				c:A13 ?= {
-					trigger_event_non_silently = verminus_wars.11
-				}
-			}
-			5 = {
 				international_organization:verminus_realms = {
 					random_international_organization_member = {
 						limit = {
@@ -193,28 +236,34 @@
 			}
 		}
 
-		verminus_wars_save_losers_list = yes
-
-		international_organization:verminus_realms ?= {
-			every_international_organization_member = {
-				limit = {
-					this != situation:verminus_wars.var:verminus_wars_winner
-				}
-				trigger_event_non_silently = verminus_wars.21
+		# No winner when every hold is gone or none is independent: the war ends without a coronation
+		if = {
+			limit = {
+				exists = situation:verminus_wars.var:verminus_wars_winner
 			}
-		}
+			verminus_wars_save_losers_list = yes
 
-		situation:verminus_wars.var:verminus_wars_winner ?= {
-			trigger_event_non_silently = verminus_wars.2
-		}
-
-		region:godhand_region = {
-			every_country_with_capital_in_geography = {
-				limit = {
-					is_subject = no
-					NOT = { is_member_of_international_organization = international_organization:verminus_realms }
+			international_organization:verminus_realms ?= {
+				every_international_organization_member = {
+					limit = {
+						this != situation:verminus_wars.var:verminus_wars_winner
+					}
+					trigger_event_non_silently = verminus_wars.21
 				}
-				trigger_event_non_silently = verminus_wars.200
+			}
+
+			situation:verminus_wars.var:verminus_wars_winner = {
+				trigger_event_non_silently = verminus_wars.2
+			}
+
+			region:godhand_region = {
+				every_country_with_capital_in_geography = {
+					limit = {
+						is_subject = no
+						NOT = { is_member_of_international_organization = international_organization:verminus_realms }
+					}
+					trigger_event_non_silently = verminus_wars.200
+				}
 			}
 		}
 

@@ -2,3 +2,7 @@
 	value = -40
 	yearly_decay = 2
 }
+
+io_opinion_verminus_realms = { # required by the engine for every IO type; 0 like vanilla's japanese_shogunate
+	value = 0
+}

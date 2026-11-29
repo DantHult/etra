@@ -7,10 +7,10 @@
  VERMINUS_REALMS_LEADER_FEMALE: "Queen of Rattopaese"
 
  cb_verminus_succession: "$verminus_wars$"
- cb_verminus_succession_desc: "The death of King Vernacius shattered Rattopaese. Every Verminus prince with spears to spare may press his claim against rival holds until one ruler reunites the Lands of the Rat."
+ cb_verminus_succession_desc: "The death of Rattokar the Great shattered Rattopaese. Every Verminus prince with spears to spare may press his claim against rival holds until one ruler reunites the Lands of the Rat."
 
  verminus_realms: "Verminus Realms"
- verminus_realms_desc: "The fractious ratfolk holds of the Lands of the Rat, bound by custom and mutual defense while their princes contest the crown of Rattopaese."
+ verminus_realms_desc: "The fractious ratfolk holds of the Lands of the Rat, bound by custom and Verminus blood while their princes contest the crown of Rattopaese."
  diplomatic_status_verminus_realms_name: "Fellow $verminus_realms$"
  diplomatic_status_verminus_realms_tooltip: "#T Fellow $verminus_realms$#!\nBoth countries are members of the [GetUniqueInternationalOrganization('verminus_realms').GetName]."
  verminus_realms_list_who_tt: "#T $LIST$#!\n$WHO$ is a member of the [GetUniqueInternationalOrganization('verminus_realms').GetName] with $LIST$"
@@ -22,21 +22,21 @@
 
  hint_verminus_wars: "[GetSituationByKey('verminus_wars').GetNameWithNoTooltip]"
  hint_verminus_wars_hint_text: "$hint_verminus_wars_hint_text_1$\n\n$hint_verminus_wars_hint_text_2$"
- hint_verminus_wars_hint_text_1: "The [GetSituationByKey('verminus_wars').GetName] is a [situation_with_icon|e] engulfing the Lands of the Rat. The boy king Ratticar and Queen Regent Cecilia struggle to hold Rattopaese while uncle-kings and petty Verminus princes fight to reunite or replace them."
+ hint_verminus_wars_hint_text_1: "The [GetSituationByKey('verminus_wars').GetName] is a [situation_with_icon|e] engulfing the Lands of the Rat. The boy king Ratticar and Queen Regent [GetCharacter('A13_cecilia').GetNameWithNoTooltip] struggle to hold Rattopaese while uncle-kings and petty Verminus princes fight to reunite or replace them."
  hint_verminus_wars_hint_text_2: "#T Recommended Actions:#!\n@arrow_bonus_tier_3! Use [ShowGenericActionName('verminus_press_claims')] to gain a [casus_belli_with_icon|e] on a neighboring rival hold, or wield the [ShowCasusBelliName('cb_verminus_succession')] against fellow Verminus princes.\n@arrow_bonus_tier_2! As $VERMINUS_REALMS_LEADER_MALE$, defend the regency until Ratticar comes of age.\n@arrow_bonus_tier_1! Conquer enough of the Lands of the Rat to proclaim a unified Rattopaese before the war's end."
 
  verminus_wars.1.title: "The Verminus Succession"
- verminus_wars.1.desc: "The death of King Vernacius left no strong hand on the throne. Rattopaese is ruled in name only by an infant heir, and every Verminus prince now measures his claim in spears and scheming. The Lands of the Rat brace for a generation of war."
+ verminus_wars.1.desc: "The death of Rattokar the Great left no strong hand on the throne. Rattopaese is ruled in name only by an infant heir, and every Verminus prince now measures his claim in spears and scheming. The Lands of the Rat brace for a generation of war."
  verminus_wars.1.desc.crown: "Our regency is beset on every side. Uncle-kings who once bent the knee now treat Rattopaese as just another prize in the succession. If Cecilia and young Ratticar falter, the Verminus line may be extinguished in fratricide."
  verminus_wars.1.a: "We must endure until the boy is king."
  verminus_wars.1.b: "Our claim is as good as any."
 
  verminus_wars.3.title: "The Verminus Succession"
- verminus_wars.3.desc: "War has come to the Lands of the Rat. The death of King Vernacius shattered Rattopaese, and now every Verminus prince with spears to spare marches against his kin. An infant king and his regent hold the capital while uncle-kings circle like vultures. The fratricide among the ratfolk cannot but reach [ShowRegionName('godhand_region')], and we must watch carefully lest the chaos spill across our borders."
+ verminus_wars.3.desc: "War has come to the Lands of the Rat. The death of Rattokar the Great shattered Rattopaese, and now every Verminus prince with spears to spare marches against his kin. An infant king and his regent hold the capital while uncle-kings circle like vultures. The fratricide among the ratfolk cannot but reach [ShowRegionName('godhand_region')], and we must watch carefully lest the chaos spill across our borders."
  verminus_wars.3.a: "The die has been cast."
  verminus_wars_explanation_tooltip1: "The [GetSituationByKey('verminus_wars').GetName] is a [situation_with_icon|e] among the ratfolk holds of the Lands of the Rat.\n"
  verminus_wars_explanation_tooltip2: "Every Verminus prince may press claims on rival holds until one ruler reunites Rattopaese.\n"
- verminus_wars_explanation_tooltip3: "Bordering powers in [ShowRegionNameWithNoTooltip('godhand_region')] may find opportunity in the chaos — or face raids from desperate holds. The situation can be tracked from the Situations panel while we hold land in the region."
+ verminus_wars_explanation_tooltip3: "Bordering powers in [ShowRegionNameWithNoTooltip('godhand_region')] may find opportunity in the chaos. The situation can be tracked from the Situations panel while we hold land in the region."
 
  verminus_wars.2.title: "A Rat King Restored"
  verminus_wars.2.desc: "The War of the Verminus Succession has run its course. [target_country.GetName] now dominates the Lands of the Rat, and the scattered Verminus holds must acknowledge a single ruler once more."
@@ -88,14 +88,20 @@
  verminus_wars.11.a: "They will learn to fear their king."
  verminus_wars.11.b: "We rule in fact if not in name."
 
- SITUATION_VERMINUS_CROWN_PROGRESS: "The $game_concept_military_strength$ of the [GetUniqueInternationalOrganization('verminus_realms').GetName]"
+ SITUATION_VERMINUS_CROWN_PROGRESS: "The $game_concept_military_strength$ of [Country.GetNameWithNoTooltip]"
  SITUATION_VERMINUS_CROWN_PROGRESS_TEXT: "The total [military_strength|e] of [GetUniqueInternationalOrganization('verminus_realms').GetLeaderCountry.GetName] is [GetLandCombatPowerTooltipUI(Country.Self, '(bool)yes')]."
  SITUATION_VERMINUS_CONTENDER_PROGRESS: "The $game_concept_military_strength$ of [Country.GetNameWithNoTooltip]"
  SITUATION_VERMINUS_CONTENDER_PROGRESS_TEXT: "The total [military_strength|e] of the strongest rival hold, [Country.GetName], is [GetLandCombatPowerTooltipUI(Country.Self, '(bool)yes')]."
  VERMINUS_STRONG_CONTENDERS: "Most powerful Verminus claimants in the [GetUniqueInternationalOrganization('verminus_realms').GetName]"
 
- verminus_wars_end_decisive_tt: "At least 10 years have passed since the succession war began, and either only one Verminus hold remains or a claimant controls at least 75% of the Lands of the Rat."
- verminus_wars_end_forced_tt: "25 years have passed since the succession war began. The strongest claimant will be crowned regardless of total conquest."
+ verminus_wars_outcome_decisive: "A Claimant Prevails"
+ verminus_wars_outcome_decisive_desc: "After at least ten years of war, one Verminus prince has crushed or cowed the other holds. The strongest such claimant is crowned King of Rattopaese."
+ verminus_wars_outcome_exhaustion: "The Exhausted Crown"
+ verminus_wars_outcome_exhaustion_desc: "A generation of fratricide has bled the holds dry. After 25 years the strongest independent claimant is crowned, however far his conquests reach."
+ verminus_wars_outcome_holds_destroyed: "The Holds Are No More"
+ verminus_wars_outcome_holds_destroyed_desc: "Foreign powers have swallowed every Verminus hold. No ratfolk prince is left to claim the crown, and the succession ends without a king."
+ verminus_wars_end_decisive_tt: "Only one Verminus hold remains, or an independent claimant and its subjects own at least 75% of the Lands of the Rat"
+ verminus_wars_end_destroyed_tt: "No Verminus hold remains"
  verminus_wars_can_start_tt: "The War of the Verminus Succession begins after 1337, once the Lands of the Rat have fractured among the Verminus princes."
 
  opinion_verminus_succession_friction: "Verminus Succession Friction"

@@ -5,6 +5,7 @@
 	has_leader_country = yes
 	disband_if_no_leader = no
 	expel_members_who_are_targets_of_other_members = no
+	land_ownership_rule = verminus_realms_land_ownership # holds the Lands of the Rat set in setup (areas), which the 75% unification check counts
 	antagonism_modifier_for_taking_land_from_fellow_member = 0.5
 	leader_title_key = "VERMINUS_REALMS_LEADER"
 	leader_type = character
