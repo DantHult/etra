@@ -7,19 +7,20 @@
 
 	potential = {
 		is_elven_country = yes
-		is_member_of_international_organization = international_organization:hre
-		
 	}
 
+	# Commonweal membership is only needed to adopt the reform. allow is checked when a reform
+	# starts, so a Grove Realm that later leaves the Commonweal keeps it.
 	allow = {
 		is_elven_country = yes
+		is_member_of_international_organization = international_organization:hre
 	}
 	
 	
 	country_modifier = {
         global_wild_game_output_modifier = 0.1
-        global_fur_output_modifier = 0.1
-        global_lumber_output_modifier = 0.1
+        # The fur and lumber bonuses moved to the elven heritage as wine, fine cloth and
+        # jewelry output (culture_groups/01_etra_culture_groups.txt).
         government_reform_slots = 1
 	}
 	

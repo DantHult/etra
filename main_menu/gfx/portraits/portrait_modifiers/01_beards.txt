@@ -32,7 +32,11 @@
 			}
 			modifier = {
 				add = 800 # Elves less likely to have beards
-				portrait_clothing_trigger = { CULTURE_FLAG = elven_gfx }
+				OR = {
+					portrait_clothing_trigger = { CULTURE_FLAG = elf_gfx }
+					portrait_clothing_trigger = { CULTURE_FLAG = wood_elf_gfx }
+					portrait_clothing_trigger = { CULTURE_FLAG = dark_elf_gfx }
+				}
 			}
 			modifier = {
 				add = 400 # young adults less likely to have beards

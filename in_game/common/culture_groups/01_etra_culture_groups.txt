@@ -88,6 +88,15 @@ ratfolk_group = {
 }
 
 elven_group = {
+	# Refinement and luxury: elven pops want wine, fine cloth and jewelry, and little beer or liquor.
+	# Multipliers on pop demand, as in vanilla's andean_group and japanese_group.
+	goods_demand_modifier = {
+		wine = 1.5
+		fine_cloth = 1.5
+		jewelry = 1.5
+		beer = 0.5
+		liquor = 0.5
+	}
 	country_modifier = {
 		global_max_literacy = 5.0
 		global_levy_size_modifier = -0.15
