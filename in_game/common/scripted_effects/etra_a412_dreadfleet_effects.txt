@@ -1,0 +1,172 @@
+﻿# The Dreadfleet (events/etra_DHE/flavor_A412_dreadfleet.txt).
+#
+# Country variables on A412:
+#	a412_naufragium_tier		1, 2 or 3: which tier the flagship is, or will rise as
+#	a412_naufragium_risings		how many times it has risen from the seabed (the presence grows up to 3)
+#	a412_naufragium_afloat		set while the flagship sails under A412's flag
+#	a412_naufragium_sunk		set while it lies on the seabed
+#	a412_naufragium_wreck_timer	runs while it lies on the seabed; when it ends, a412_dreadfleet.5 raises it
+#	a412_naufragium_refit_delay	the captain said "not yet" to a refit
+
+# Country scope (A412), from on_game_start. The mutineers' fleet: the stolen flagship and four Liburnae.
+# Also gives A01 its grudge.
+a412_dreadfleet_game_start_effect = {
+	save_scope_as = a412_fleet_owner
+	set_variable = { name = a412_naufragium_tier value = 1 }
+	set_variable = { name = a412_naufragium_risings value = 0 }
+	capital = {
+		while = {
+			count = 4
+			create_sub_unit_with_owner = {
+				type = n_drowned_liburna
+				owner = scope:a412_fleet_owner
+				origin = this
+				culture = culture:novus_moran_culture
+				religion = religion:imperial_creeds
+			}
+		}
+	}
+	a412_spawn_naufragium_effect = yes
+	c:A01 ?= {
+		add_opinion = {
+			target = scope:a412_fleet_owner
+			modifier = opinion_a412_stolen_naufragium
+		}
+	}
+}
+
+# Country scope (A412). Spawns the Naufragium in the capital at the current tier, gives the ruler
+# command of the navy that holds it, and marks it afloat.
+a412_spawn_naufragium_effect = {
+	save_scope_as = a412_fleet_owner
+	if = {
+		limit = { NOT = { has_variable = a412_naufragium_tier } }
+		set_variable = { name = a412_naufragium_tier value = 1 }
+	}
+	if = {
+		limit = { NOT = { has_variable = a412_naufragium_risings } }
+		set_variable = { name = a412_naufragium_risings value = 0 }
+	}
+	if = {
+		limit = { var:a412_naufragium_tier >= 3 }
+		capital = {
+			create_sub_unit_with_owner = {
+				type = n_a412_naufragium_3
+				owner = scope:a412_fleet_owner
+				origin = this
+				culture = culture:novus_moran_culture
+				religion = religion:imperial_creeds
+				experience = 50
+			}
+		}
+	}
+	else_if = {
+		limit = { var:a412_naufragium_tier = 2 }
+		capital = {
+			create_sub_unit_with_owner = {
+				type = n_a412_naufragium_2
+				owner = scope:a412_fleet_owner
+				origin = this
+				culture = culture:novus_moran_culture
+				religion = religion:imperial_creeds
+				experience = 50
+			}
+		}
+	}
+	else = {
+		capital = {
+			create_sub_unit_with_owner = {
+				type = n_a412_naufragium
+				owner = scope:a412_fleet_owner
+				origin = this
+				culture = culture:novus_moran_culture
+				religion = religion:imperial_creeds
+				experience = 50
+			}
+		}
+	}
+	# Eurynor takes the helm.
+	ruler ?= {
+		save_scope_as = a412_captain
+		scope:a412_fleet_owner.capital = {
+			random_unit_in_location = {
+				limit = {
+					any_sub_unit = { a412_is_naufragium_sub_unit = yes }
+				}
+				set_as_commander = scope:a412_captain
+			}
+		}
+	}
+	set_variable = a412_naufragium_afloat
+	if = {
+		limit = { has_variable = a412_naufragium_sunk }
+		remove_variable = a412_naufragium_sunk
+	}
+	if = {
+		limit = { has_country_modifier = a412_naufragium_lost }
+		remove_country_modifier = a412_naufragium_lost
+	}
+	add_country_modifier = {
+		modifier = a412_naufragium_afloat
+		years = -1
+		mode = replace
+	}
+	a412_refresh_naufragium_presence_effect = yes
+}
+
+# Country scope (A412). Puts a412_naufragium_presence on the navy that holds the flagship, and on no other.
+# Run monthly by a412_dreadfleet_monthly_pulse, because fleets split and merge.
+a412_refresh_naufragium_presence_effect = {
+	save_scope_as = a412_fleet_owner
+	every_navy = {
+		remove_unit_modifier = a412_naufragium_presence
+	}
+	if = {
+		limit = { has_variable = a412_naufragium_afloat }
+		every_navy = {
+			limit = {
+				any_sub_unit = { a412_is_naufragium_sub_unit = yes }
+			}
+			add_unit_modifier = {
+				modifier = a412_naufragium_presence
+				years = -1
+				mode = replace
+				size = {
+					value = 1
+					add = {
+						value = scope:a412_fleet_owner.var:a412_naufragium_risings
+						max = 3
+						multiply = 0.25
+					}
+				}
+			}
+		}
+	}
+}
+
+# Country scope (A412). Refits the flagship to the given tier in place, keeping its crew and experience.
+# $type$ = the new unit type, $tier$ = its tier number.
+a412_refit_naufragium_effect = {
+	every_country_sub_unit = {
+		limit = { a412_is_naufragium_sub_unit = yes }
+		change_subunit_type = unit_type:$type$
+	}
+	set_variable = { name = a412_naufragium_tier value = $tier$ }
+}
+
+# Country scope (a captor that is not A412). The dead crew will not serve the living: the captured
+# Naufragium becomes an ordinary ship of its class.
+a412_strip_captured_naufragium_effect = {
+	every_country_sub_unit = {
+		limit = { sub_unit_type = unit_type:n_a412_naufragium }
+		change_subunit_type = unit_type:n_traditional_galley
+	}
+	every_country_sub_unit = {
+		limit = { sub_unit_type = unit_type:n_a412_naufragium_2 }
+		change_subunit_type = unit_type:n_carrack
+	}
+	every_country_sub_unit = {
+		limit = { sub_unit_type = unit_type:n_a412_naufragium_3 }
+		change_subunit_type = unit_type:n_twodecker
+	}
+}

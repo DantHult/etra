@@ -1,0 +1,288 @@
+﻿namespace = a412_dreadfleet
+
+# The Dreadfleet: A412's stolen flagship, the Naufragium.
+#
+# Ships: unit_types/3_etra_dreadfleet_ships.txt. Variables, spawning and refits:
+# scripted_effects/etra_a412_dreadfleet_effects.txt. Triggers: scripted_triggers/etra_a412_dreadfleet_triggers.txt.
+#
+# on_game_start (_hardcoded.txt) runs a412_dreadfleet_game_start_effect: the flagship and four Liburnae.
+# a412_dreadfleet_monthly_pulse (on_action/etra_a412_dreadfleet.txt) moves the flagship's presence
+# and fires .4 (it went down) and .5 (it rises). a412_dreadfleet_yearly_pulse fires the refits .2 and .3.
+# .6 and .7 go to whoever captured it.
+
+# The Mutiny's Prize: the story of the stolen flagship, shown once early in the game.
+a412_dreadfleet.1 = {
+	type = country_event
+	title = a412_dreadfleet.1.title
+	desc = a412_dreadfleet.1.desc
+	outcome = positive
+	image = "gfx/interface/illustrations/units/navy_galley.dds"
+
+	fire_only_once = yes
+	dynamic_historical_event = {
+		tag = A412
+		from = 1337.1.1
+		to = 1340.1.1
+		monthly_chance = 100
+	}
+
+	trigger = {
+		has_variable = a412_naufragium_afloat
+	}
+
+	immediate = {
+		ruler ?= { save_scope_as = target_character }
+	}
+
+	option = {
+		name = a412_dreadfleet.1.a
+		add_navy_tradition = navy_tradition_mild_bonus
+	}
+}
+
+# Iron for the Naufragium: refit to tier II once heavy ships of the age can be built.
+a412_dreadfleet.2 = {
+	type = country_event
+	title = a412_dreadfleet.2.title
+	desc = a412_dreadfleet.2.desc
+	outcome = positive
+	image = "gfx/interface/illustrations/units/navy_heavy_ship_3.dds"
+
+	trigger = {
+		has_or_had_tag = A412
+		var:a412_naufragium_tier = 1
+		a412_has_naufragium = yes
+		has_advance = unlock_carrack_advance
+		NOT = { has_variable = a412_naufragium_refit_delay }
+	}
+
+	immediate = {
+		ruler ?= { save_scope_as = target_character }
+	}
+
+	option = { # Drowned oak and new iron
+		name = a412_dreadfleet.2.a
+		add_gold = {
+			value = a412_naufragium_refit_cost
+			multiply = -1
+		}
+		a412_refit_naufragium_effect = { type = n_a412_naufragium_2 tier = 2 }
+		ai_chance = {
+			factor = 100
+			modifier = {
+				factor = 0
+				gold < a412_naufragium_refit_cost
+			}
+		}
+	}
+	option = { # Not yet
+		name = a412_dreadfleet.2.b
+		set_variable = {
+			name = a412_naufragium_refit_delay
+			years = 2
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+
+# Black Iron: refit to tier III once two-deckers can be built.
+a412_dreadfleet.3 = {
+	type = country_event
+	title = a412_dreadfleet.3.title
+	desc = a412_dreadfleet.3.desc
+	outcome = positive
+	image = "gfx/interface/illustrations/units/navy_heavy_ship_5.dds"
+
+	trigger = {
+		has_or_had_tag = A412
+		var:a412_naufragium_tier = 2
+		a412_has_naufragium = yes
+		has_advance = unlock_twodecker_advance
+		NOT = { has_variable = a412_naufragium_refit_delay }
+	}
+
+	immediate = {
+		ruler ?= { save_scope_as = target_character }
+	}
+
+	option = { # Black iron over drowned oak
+		name = a412_dreadfleet.3.a
+		add_gold = {
+			value = a412_naufragium_refit_cost
+			multiply = -1
+		}
+		a412_refit_naufragium_effect = { type = n_a412_naufragium_3 tier = 3 }
+		ai_chance = {
+			factor = 100
+			modifier = {
+				factor = 0
+				gold < a412_naufragium_refit_cost
+			}
+		}
+	}
+	option = { # Not yet
+		name = a412_dreadfleet.3.b
+		set_variable = {
+			name = a412_naufragium_refit_delay
+			years = 2
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+
+# The Naufragium Goes Down: the flagship is no longer in any A412 navy (sunk or captured).
+a412_dreadfleet.4 = {
+	type = country_event
+	title = a412_dreadfleet.4.title
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { exists = scope:a412_naufragium_captor }
+				desc = a412_dreadfleet.4.desc_captured
+			}
+			desc = a412_dreadfleet.4.desc
+		}
+	}
+	outcome = negative
+	image = "gfx/interface/illustrations/units/navy_heavy_ship.dds"
+
+	trigger = {
+		has_or_had_tag = A412
+		has_variable = a412_naufragium_afloat
+		a412_has_naufragium = no
+	}
+
+	immediate = {
+		save_scope_as = a412_drowned_fleet
+		ruler ?= { save_scope_as = target_character }
+		remove_variable = a412_naufragium_afloat
+		set_variable = a412_naufragium_sunk
+		set_variable = {
+			name = a412_naufragium_wreck_timer
+			years = 4
+		}
+		if = {
+			limit = { has_country_modifier = a412_naufragium_afloat }
+			remove_country_modifier = a412_naufragium_afloat
+		}
+		add_country_modifier = {
+			modifier = a412_naufragium_lost
+			years = -1
+			mode = replace
+		}
+		a412_refresh_naufragium_presence_effect = yes
+		random_country = {
+			limit = {
+				NOT = { this = scope:a412_drowned_fleet }
+				a412_has_naufragium = yes
+			}
+			save_scope_as = a412_naufragium_captor
+		}
+		scope:a412_naufragium_captor ?= {
+			if = {
+				limit = { has_or_had_tag = A01 }
+				trigger_event_non_silently = a412_dreadfleet.7
+			}
+			else = {
+				trigger_event_non_silently = a412_dreadfleet.6
+			}
+		}
+	}
+
+	option = { # He walks out of the sea
+		name = a412_dreadfleet.4.a
+		custom_tooltip = a412_dreadfleet.4.a.tt
+		ai_chance = { factor = 50 }
+	}
+	option = { # Pay the drowned to dive for her
+		name = a412_dreadfleet.4.b
+		add_gold = {
+			value = a412_naufragium_dredge_cost
+			multiply = -1
+		}
+		set_variable = {
+			name = a412_naufragium_wreck_timer
+			years = 1
+		}
+		custom_tooltip = a412_dreadfleet.4.b.tt
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0
+				gold < a412_naufragium_dredge_cost
+			}
+		}
+	}
+}
+
+# The Sea Gives Back: the Naufragium rises from the seabed, a little more ghostly each time.
+a412_dreadfleet.5 = {
+	type = country_event
+	title = a412_dreadfleet.5.title
+	desc = a412_dreadfleet.5.desc
+	outcome = positive
+	image = "gfx/interface/illustrations/units/navy_galley_2.dds"
+
+	trigger = {
+		has_or_had_tag = A412
+		has_variable = a412_naufragium_sunk
+		NOT = { has_variable = a412_naufragium_wreck_timer }
+	}
+
+	immediate = {
+		ruler ?= { save_scope_as = target_character }
+		change_variable = {
+			name = a412_naufragium_risings
+			add = 1
+		}
+		a412_spawn_naufragium_effect = yes
+	}
+
+	option = {
+		name = a412_dreadfleet.5.a
+		add_navy_tradition = navy_tradition_weak_bonus
+	}
+}
+
+# The Dead Will Not Serve: to whoever captured the Naufragium (not A01).
+a412_dreadfleet.6 = {
+	type = country_event
+	title = a412_dreadfleet.6.title
+	desc = a412_dreadfleet.6.desc
+	outcome = neutral
+	image = "gfx/interface/illustrations/units/navy_heavy_ship.dds"
+
+	immediate = {
+		a412_strip_captured_naufragium_effect = yes
+	}
+
+	option = {
+		name = a412_dreadfleet.6.a
+		add_prestige = prestige_mild_bonus
+	}
+}
+
+# The Naufragium Returns: A01 takes back the flagship the mutineers stole.
+a412_dreadfleet.7 = {
+	type = country_event
+	title = a412_dreadfleet.7.title
+	desc = a412_dreadfleet.7.desc
+	outcome = positive
+	image = "gfx/interface/illustrations/units/navy_heavy_ship_3.dds"
+
+	immediate = {
+		a412_strip_captured_naufragium_effect = yes
+		scope:a412_drowned_fleet ?= {
+			add_opinion = {
+				target = root
+				modifier = opinion_a412_naufragium_retaken
+			}
+		}
+	}
+
+	option = {
+		name = a412_dreadfleet.7.a
+		add_prestige = prestige_severe_bonus
+		add_navy_tradition = navy_tradition_mild_bonus
+	}
+}

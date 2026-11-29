@@ -1,0 +1,11 @@
+﻿# A01's grudge against A412 for the stolen Naufragium (events/etra_DHE/flavor_A412_dreadfleet.txt).
+# No decay: the Imperium does not forget a mutiny.
+opinion_a412_stolen_naufragium = {
+	value = -40
+}
+
+# A01 took the Naufragium back (a412_dreadfleet.7).
+opinion_a412_naufragium_retaken = {
+	value = -25
+	yearly_decay = 1
+}

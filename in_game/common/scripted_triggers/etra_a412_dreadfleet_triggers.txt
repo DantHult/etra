@@ -1,0 +1,21 @@
+﻿# The Dreadfleet (unit_types/3_etra_dreadfleet_ships.txt, events/etra_DHE/flavor_A412_dreadfleet.txt).
+
+# Country scope. Who may build the Drowned line: a pirate nation of the undead.
+etra_is_undead_pirate_nation = {
+	has_reform = government_reform:pirate_brethren_reform
+	culture = { has_culture_group = culture_group:undead_group }
+}
+
+# Sub-unit scope. Is this ship the Naufragium, at any tier?
+a412_is_naufragium_sub_unit = {
+	OR = {
+		sub_unit_type = unit_type:n_a412_naufragium
+		sub_unit_type = unit_type:n_a412_naufragium_2
+		sub_unit_type = unit_type:n_a412_naufragium_3
+	}
+}
+
+# Country scope. Does this country have the Naufragium in one of its navies?
+a412_has_naufragium = {
+	any_country_sub_unit = { a412_is_naufragium_sub_unit = yes }
+}

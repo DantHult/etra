@@ -8060,8 +8060,14 @@ countries = {
 			}
 			include = "expl_western_aduna"
 			include = "drowned_fleet_republic"
-			government = { ruler = A412_eurynor }
+			government = {
+				ruler = A412_eurynor
+				# Captain since the mutiny. Without a term he counts as 0 years ruling, and the game strips his ruler trait.
+				ruler_term = { character = A412_eurynor start_date = 1317.1.1 regnal_number = 1 }
+			}
 			country_rank = rank_duchy
+			# The pirate stronghold in Rhelea only works in the capital.
+			capital = etra2108
 		}
 		A413 = { 
 			own_control_core = { 

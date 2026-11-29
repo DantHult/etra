@@ -1,0 +1,220 @@
+﻿# The Dreadfleet: ships of the drowned dead.
+#
+# The Drowned line can be built by any undead pirate nation (etra_is_undead_pirate_nation,
+# scripted_triggers/etra_a412_dreadfleet_triggers.txt). Advances in advances/etra_dreadfleet_advances.txt
+# unlock each type. All four share the drowned_fleet family, whose cap is drowned_fleet_unit_limit
+# (unit_families/etra_unit_families.txt, script_values/etra_a412_dreadfleet_values.txt).
+#
+# The Naufragium is A412's flagship, stolen from Moran by Eurynor's mutineers. It is never built.
+# Events spawn it, refit it and raise it again (events/etra_DHE/flavor_A412_dreadfleet.txt).
+# Its three tiers share the a412_naufragium family, whose cap is 1.
+#
+# With copy_from, the stats below ADD to the vanilla age template (00_age_templates_navy.txt).
+#
+# The dead crew, shared by every ship here:
+#	crew_size			about 30% less: the dead man the oars, so fewer living sailors are needed
+#	food_storage_per_strength	double the category's storage: the dead eat little
+#	attrition_loss		-25%
+#	morale_damage_taken	the dead do not break
+#	strength_damage_taken	rotten hulls (Drowned line only; the Naufragium is better kept)
+#	cannons				fewer than vanilla: dead gunners are poor shots
+
+######################
+# The Drowned line
+######################
+
+# Age 1 galley raider. Template: speed 4, hull 6, cannons 8, crew 0.03, blockade 0.1.
+n_drowned_liburna = {
+	is_special = yes
+	category = navy_galley
+	copy_from = n_age_1_traditions_galley
+	buildable = yes
+	age = "age_1_traditions"
+	family = drowned_fleet
+	upgrades_to = n_drowned_corvus
+
+	movement_speed = 1
+	cannons = -2
+	crew_size = -0.01
+	blockade_capacity = 0.15
+	food_storage_per_strength = 0.5
+
+	attrition_loss = -0.25
+	morale_damage_taken = -0.15
+	strength_damage_taken = 0.10
+
+	country_potential = {
+		etra_is_undead_pirate_nation = yes
+	}
+
+	gfx_tags = { mediterranean_galley_tag }
+}
+
+# Age 2 boarding galley, named for the Roman boarding bridge.
+# Template: speed 4, hull 7, cannons 9, crew 0.06, blockade 0.2.
+n_drowned_corvus = {
+	is_special = yes
+	category = navy_galley
+	copy_from = n_age_2_renaissance_galley
+	buildable = yes
+	age = "age_2_renaissance"
+	family = drowned_fleet
+	upgrades_to = n_war_galley
+
+	hull_size = 1
+	cannons = -2
+	crew_size = -0.02
+	blockade_capacity = 0.2
+	food_storage_per_strength = 0.5
+
+	attrition_loss = -0.25
+	morale_damage_done = 0.20
+	morale_damage_taken = -0.15
+	strength_damage_taken = 0.10
+
+	country_potential = {
+		etra_is_undead_pirate_nation = yes
+	}
+
+	gfx_tags = { mediterranean_galley_tag }
+}
+
+# Age 2 light raider that runs in fog. Template: speed 10, hull 6, cannons 8, crew 0.05, blockade 1.0.
+n_drowned_umbra = {
+	is_special = yes
+	category = navy_light_ship
+	copy_from = n_age_2_renaissance_light_ship
+	buildable = yes
+	age = "age_2_renaissance"
+	family = drowned_fleet
+	upgrades_to = n_caravel
+
+	movement_speed = 1
+	cannons = -2
+	crew_size = -0.015
+	blockade_capacity = 0.5
+	food_storage_per_strength = 1.0
+
+	attrition_loss = -0.25
+	morale_damage_taken = -0.15
+	strength_damage_taken = 0.10
+
+	country_potential = {
+		etra_is_undead_pirate_nation = yes
+	}
+}
+
+# Age 4 heavy ship: the first Drowned ship that can stand in a line of battle.
+# Template: speed 7, hull 30, cannons 60, crew 0.45, blockade 1.0.
+n_drowned_sepulchre_galleon = {
+	is_special = yes
+	category = navy_heavy_ship
+	copy_from = n_age_4_reformation_heavy_ship
+	buildable = yes
+	age = "age_4_reformation"
+	family = drowned_fleet
+	upgrades_to = n_twodecker
+
+	hull_size = 2
+	cannons = -6
+	crew_size = -0.135
+	food_storage_per_strength = 2.0
+
+	attrition_loss = -0.25
+	morale_damage_taken = -0.15
+	strength_damage_taken = 0.10
+
+	country_potential = {
+		etra_is_undead_pirate_nation = yes
+	}
+}
+
+######################
+# The Naufragium (A412 flagship)
+######################
+
+# Tier I: the Moran war-galley Eurynor stole. Stronger than any age-1 ship, but one hull:
+# three heavy ships beat it. Template: speed 4, hull 6, cannons 8, crew 0.03, blockade 0.1.
+# Result: hull 18 (an age-1 heavy ship has 15), cannons 24 (a heavy has 30).
+n_a412_naufragium = {
+	is_special = yes
+	category = navy_galley
+	copy_from = n_age_1_traditions_galley
+	buildable = no
+	use_ship_names = no
+	age = "age_1_traditions"
+	family = a412_naufragium
+
+	hull_size = 12
+	cannons = 16
+	crew_size = 0.05
+	blockade_capacity = 0.4
+	food_storage_per_strength = 0.5
+
+	attrition_loss = -0.25
+	morale_damage_done = 0.25
+	morale_damage_taken = -0.30
+	strength_damage_taken = -0.20
+
+	maintenance_demand = heavy_ship_1_maintenance
+	construction_demand = heavy_ship_1_construction
+	repair_demand = heavy_ship_1_repair
+
+	country_potential = {
+		has_or_had_tag = A412
+	}
+
+	gfx_tags = { mediterranean_galley_tag }
+}
+
+# Tier II: the drowned-oak refit (a412_dreadfleet.2, age 3).
+# Template: speed 6.5, hull 25, cannons 50, crew 0.3, blockade 0.75.
+n_a412_naufragium_2 = {
+	is_special = yes
+	category = navy_heavy_ship
+	copy_from = n_age_3_discovery_heavy_ship
+	buildable = no
+	use_ship_names = no
+	age = "age_3_discovery"
+	family = a412_naufragium
+
+	hull_size = 10
+	cannons = 10
+	blockade_capacity = 0.5
+	food_storage_per_strength = 2.0
+
+	attrition_loss = -0.25
+	morale_damage_done = 0.25
+	morale_damage_taken = -0.30
+	strength_damage_taken = -0.20
+
+	country_potential = {
+		has_or_had_tag = A412
+	}
+}
+
+# Tier III: the black-iron refit (a412_dreadfleet.3, age 5).
+# Template: speed 8, hull 50, cannons 100, crew 0.75, blockade 1.25.
+n_a412_naufragium_3 = {
+	is_special = yes
+	category = navy_heavy_ship
+	copy_from = n_age_5_absolutism_heavy_ship
+	buildable = no
+	use_ship_names = no
+	age = "age_5_absolutism"
+	family = a412_naufragium
+
+	hull_size = 15
+	cannons = 20
+	blockade_capacity = 0.75
+	food_storage_per_strength = 2.0
+
+	attrition_loss = -0.25
+	morale_damage_done = 0.25
+	morale_damage_taken = -0.30
+	strength_damage_taken = -0.20
+
+	country_potential = {
+		has_or_had_tag = A412
+	}
+}

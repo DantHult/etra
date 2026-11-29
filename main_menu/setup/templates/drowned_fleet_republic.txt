@@ -56,8 +56,9 @@ government = {
 		cultural_traditions_law = civil_society
 		marriage_law = monogamous_marriage
 		heir_religion_law = heir_same_religion
-		legal_code_law = civil_law_policy
-		maritime_law = protect_trade_routes
+		# Vanilla pirate-nation policies (as in pirate_events.2). The rest of that set unlocks with later advances.
+		legal_code_law = articles_of_agreement
+		maritime_law = smugglers_haven
 		piracy_law = state_piracy_policy
 		distribution_of_power_law = dop_traditional_distribution_of_power
 		immigration_law = open_borders_law

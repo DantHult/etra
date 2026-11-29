@@ -1,0 +1,30 @@
+﻿# The Dreadfleet. See in_game/events/etra_DHE/flavor_A412_dreadfleet.txt.
+
+# On the A412 navy that carries the Naufragium. a412_dreadfleet_monthly_pulse moves it to whichever
+# navy holds the flagship. Its size grows each time the flagship rises (a412_naufragium_presence_size).
+a412_naufragium_presence = {
+	game_data = {
+		category = unit
+	}
+	naval_damage_done = 0.10
+	naval_damage_taken = -0.05
+	blockade_efficiency = 0.25
+}
+
+# While the Naufragium is afloat under A412's flag.
+a412_naufragium_afloat = {
+	game_data = {
+		category = country
+	}
+	ship_capture_chance = 0.05
+	monthly_navy_tradition = 0.05
+}
+
+# While the Naufragium lies on the seabed.
+a412_naufragium_lost = {
+	game_data = {
+		category = country
+	}
+	naval_morale_modifier = -0.10
+	monthly_prestige = -0.1
+}

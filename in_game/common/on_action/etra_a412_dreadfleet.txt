@@ -1,0 +1,29 @@
+﻿# The Dreadfleet (events/etra_DHE/flavor_A412_dreadfleet.txt).
+# Hooked into monthly_country_pulse (country_monthly.txt) and yearly_country_pulse (country_yearly.txt).
+
+# Moves the flagship's presence to the navy that holds it. Fires .4 when it is gone and .5 when it rises.
+a412_dreadfleet_monthly_pulse = {
+	trigger = { has_or_had_tag = A412 }
+	effect = {
+		if = {
+			limit = {
+				has_variable = a412_naufragium_afloat
+				a412_has_naufragium = yes
+			}
+			a412_refresh_naufragium_presence_effect = yes
+		}
+	}
+	events = {
+		a412_dreadfleet.4
+		a412_dreadfleet.5
+	}
+}
+
+# The flagship refits: .2 to tier II, .3 to tier III.
+a412_dreadfleet_yearly_pulse = {
+	trigger = { has_or_had_tag = A412 }
+	events = {
+		a412_dreadfleet.2
+		a412_dreadfleet.3
+	}
+}

@@ -2,3 +2,13 @@
 ynarheimian_custodes = {
 	limit = ynarheimian_custodes_unit_limit
 }
+
+# The Drowned line, any undead pirate nation (unit_types/3_etra_dreadfleet_ships.txt)
+drowned_fleet = {
+	limit = drowned_fleet_unit_limit
+}
+
+# A412's flagship Naufragium, all three tiers. There is only ever one.
+a412_naufragium = {
+	limit = 1
+}

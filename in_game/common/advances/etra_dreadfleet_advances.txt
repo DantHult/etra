@@ -1,0 +1,36 @@
+﻿# The Drowned line (unit_types/3_etra_dreadfleet_ships.txt), for any undead pirate nation.
+# Each advance requires the vanilla advance that unlocks the same category of ship in that age.
+
+# A412's template starts at technology level 3, so it begins with this one.
+drowned_liburna_advance = {
+	age = age_1_traditions
+	potential = { etra_is_undead_pirate_nation = yes }
+	requires = unlock_traditional_galley_advance
+	starting_technology_level = 3
+	unlock_unit = n_drowned_liburna
+	allow_children = no
+}
+
+drowned_corvus_advance = {
+	age = age_2_renaissance
+	potential = { etra_is_undead_pirate_nation = yes }
+	requires = unlock_m_galley_advance
+	unlock_unit = n_drowned_corvus
+	allow_children = no
+}
+
+drowned_umbra_advance = {
+	age = age_2_renaissance
+	potential = { etra_is_undead_pirate_nation = yes }
+	requires = unlock_barque_advance
+	unlock_unit = n_drowned_umbra
+	allow_children = no
+}
+
+drowned_sepulchre_galleon_advance = {
+	age = age_4_reformation
+	potential = { etra_is_undead_pirate_nation = yes }
+	requires = unlock_galleon_advance
+	unlock_unit = n_drowned_sepulchre_galleon
+	allow_children = no
+}

@@ -1,0 +1,31 @@
+﻿# The Dreadfleet (unit_types/3_etra_dreadfleet_ships.txt, events/etra_DHE/flavor_A412_dreadfleet.txt).
+
+# Shared cap of the drowned_fleet family: 4, plus 2 for every port. A412 starts with 6 ports, so 16.
+drowned_fleet_unit_limit = {
+	add = {
+		value = 4
+		desc = "SUBUNIT_LIMIT_BASE"
+	}
+	add = {
+		value = num_of_ports
+		multiply = 2
+		desc = "DROWNED_FLEET_LIMIT_PORTS"
+	}
+}
+
+# The size of a412_naufragium_presence (1, plus 0.25 per rising, up to 3 risings) is computed inline in
+# a412_refresh_naufragium_presence_effect, because it is applied in unit scope but read from the country.
+
+# Refit cost: a year of income.
+a412_naufragium_refit_cost = {
+	value = monthly_income_total
+	multiply = 12
+	min = 50
+}
+
+# Paying the drowned to dive for the wreck: half a year of income.
+a412_naufragium_dredge_cost = {
+	value = monthly_income_total
+	multiply = 6
+	min = 25
+}

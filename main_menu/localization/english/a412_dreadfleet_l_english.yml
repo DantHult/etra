@@ -1,0 +1,76 @@
+﻿l_english:
+ ###Ships###
+ n_drowned_liburna: "Drowned Liburna"
+ n_drowned_liburna_desc: "A light Moran war-galley, its benches rowed by the dead. The drowned need no rest, no water and very little bread, so a Liburna stays at sea long after a living crew would have mutinied. Its gunners are poor shots, and its timbers rot, but nothing aboard it has ever broken and run."
+ n_drowned_corvus: "Corvus Galley"
+ n_drowned_corvus_desc: "Named for the boarding bridge of the old legions. The Corvus drops its iron beak onto an enemy deck and sends the drowned across. Few living crews hold their nerve when the dead come over the rail."
+ n_drowned_umbra: "Umbra"
+ n_drowned_umbra_desc: "A low, dark-hulled runner that keeps to the fog banks. The merchants of the Tethynic Sea say you never see an Umbra until its crew is already climbing your anchor chain."
+ n_drowned_sepulchre_galleon: "Sepulchre Galleon"
+ n_drowned_sepulchre_galleon_desc: "A floating tomb of black oak and green bronze, built to stand in the line of battle. Its gun decks are crewed by the dead of a hundred wrecks, and its hold smells of the seabed."
+ n_a412_naufragium: "Naufragium"
+ n_a412_naufragium_desc: "Once the pride of the Mortemarum Imperium's war-fleet, until Prefect Eurynor and his crew turned their oars against the Senate and took her to sea under a black flag. The Imperium struck her name from its rolls. Her crew gave her a new one: Naufragium, the Shipwreck. She has gone down before. She has always come back."
+ n_a412_naufragium_2: "Naufragium"
+ n_a412_naufragium_2_desc: "$n_a412_naufragium_desc$\n\nRebuilt on a hull of drowned oak and new iron, she now carries the guns of a great ship of the line."
+ n_a412_naufragium_3: "Naufragium"
+ n_a412_naufragium_3_desc: "$n_a412_naufragium_desc$\n\nSheathed in black iron over drowned oak, she is now a fortress of the dead that no living navy can ignore."
+ drowned_fleet: "Drowned Ships"
+ a412_naufragium: "Naufragium"
+ DROWNED_FLEET_LIMIT_PORTS: "Ports"
+
+ ###Advances###
+ drowned_liburna_advance: "Drowned Liburnae"
+ drowned_liburna_advance_desc: "The dead row without rest. Every galley a drowned crew takes becomes a Liburna of the deep."
+ drowned_corvus_advance: "The Corvus"
+ drowned_corvus_advance_desc: "The old legions won the sea by turning naval battle into a land battle. The drowned have relearned the trick, with an iron beak and a crew that cannot be killed twice."
+ drowned_umbra_advance: "Fog-Runners"
+ drowned_umbra_advance_desc: "Light hulls, dark sails and a crew that needs no lanterns. The Umbra hunts where the fog is thickest."
+ drowned_sepulchre_galleon_advance: "Sepulchre Galleons"
+ drowned_sepulchre_galleon_advance_desc: "A navy of raiders cannot hold the sea forever. The drowned have begun to build tombs that float, and that fight in the line."
+
+ ###Modifiers###
+ STATIC_MODIFIER_NAME_a412_naufragium_presence: "The Naufragium Sails With Us"
+ STATIC_MODIFIER_DESC_a412_naufragium_presence: "This fleet sails under the flagship of the Drowned Fleet. Each time the Naufragium has risen from the seabed, the dread she carries has grown."
+ STATIC_MODIFIER_NAME_a412_naufragium_afloat: "The Naufragium Afloat"
+ STATIC_MODIFIER_DESC_a412_naufragium_afloat: "Our stolen flagship flies the black flag. While she sails, every crew in the fleet fights to be noticed by the Captain."
+ STATIC_MODIFIER_NAME_a412_naufragium_lost: "The Naufragium on the Seabed"
+ STATIC_MODIFIER_DESC_a412_naufragium_lost: "Our flagship lies on the bottom of the sea. The crews whisper that she will rise again. Until she does, they fight without heart."
+
+ ###Opinions###
+ opinion_a412_stolen_naufragium: "Stole the Naufragium"
+ opinion_a412_naufragium_retaken: "Took Back the Naufragium"
+
+ ###Events###
+ a412_dreadfleet.1.title: "The Mutiny's Prize"
+ a412_dreadfleet.1.desc: "Twenty years ago [target_character.GetName] was a prefect of the fleet of [GetCountry('A01').GetName], loyal to the Senate in Moras. Then the Senate sent his crews to die for nothing, and he answered them with a mutiny.\n\nHis men threw the loyal officers to the sea, took the great war-galley they rowed, and sailed her out of the Imperium's harbour under a black flag. They took the island of Ethes for a lair and its elves for thralls. The Imperium struck the ship's name from its rolls. Her crew gave her a new one: Naufragium, the Shipwreck.\n\nShe still flies the purple beneath the black. Every captain in the Drowned Fleet knows what that means. The Captain has not forgotten Moras, and Moras has not forgotten him."
+ a412_dreadfleet.1.a: "Run out the oars."
+
+ a412_dreadfleet.2.title: "Iron for the Naufragium"
+ a412_dreadfleet.2.desc: "The shipwrights of the living now build great ships that carry more guns than the Naufragium has oars. [target_character.GetName] has walked her decks for a night and a day, and has given his order: she will be rebuilt. Her old benches will come out, and a new hull of drowned oak and iron will go in.\n\nIt will cost a great deal of gold. The Captain does not ask whether we can pay it."
+ a412_dreadfleet.2.a: "Rebuild her."
+ a412_dreadfleet.2.b: "Not yet. She has served well enough as she is."
+
+ a412_dreadfleet.3.title: "Black Iron"
+ a412_dreadfleet.3.desc: "The living now build ships with two gun decks, and the Naufragium is no longer the most dreadful thing on the sea. [target_character.GetName] will not allow that. He has ordered her sheathed in black iron over her drowned oak, and given guns enough to break a line of battle."
+ a412_dreadfleet.3.a: "Sheathe her in iron."
+ a412_dreadfleet.3.b: "Not yet."
+
+ a412_dreadfleet.4.title: "The Naufragium Goes Down"
+ a412_dreadfleet.4.desc: "The Naufragium is gone. She went down burning, and the sea closed over her.\n\nTwo days later [target_character.GetName] walked out of the surf at Rhelea, water pouring from his armour, and called for a boat. The crews say she will rise again, as she has before. The Captain says nothing, and the crews take that as a yes."
+ a412_dreadfleet.4.desc_captured: "The Naufragium has been taken. The crews of [a412_naufragium_captor.GetName] boarded her and carried her off as a prize.\n\nThey will not keep her long. Her drowned crew will not serve the living, and they took the ship's heart with them when they went over the side. Whatever [a412_naufragium_captor.GetName] has towed into harbour, it is only a hulk now. The real Naufragium lies on the seabed, waiting for us."
+ a412_dreadfleet.4.a: "The sea will give her back."
+ a412_dreadfleet.4.a.tt: "The Naufragium rises again in about 4 years."
+ a412_dreadfleet.4.b: "Pay the drowned to dive for her."
+ a412_dreadfleet.4.b.tt: "The Naufragium rises again in about a year."
+
+ a412_dreadfleet.5.title: "The Sea Gives Back"
+ a412_dreadfleet.5.desc: "On a still night the water off Rhelea began to boil. By dawn the Naufragium was riding at anchor in the harbour as if she had never left, weed hanging from her oars and the sea draining from her gun ports.\n\nHer crew is already aboard. Nobody saw them climb on. [target_character.GetName] has taken the helm, and the fleet is cheering."
+ a412_dreadfleet.5.a: "Nothing that drowns stays dead."
+
+ a412_dreadfleet.6.title: "The Dead Will Not Serve"
+ a412_dreadfleet.6.desc: "The great black galley our sailors took from the Drowned Fleet has proven a poor prize. On the first night in harbour her drowned crew went over the side, every one of them, and walked away along the bottom of the sea. Whatever drove her is gone with them. What remains is a fine hull and nothing more."
+ a412_dreadfleet.6.a: "A fine hull is still a fine hull."
+
+ a412_dreadfleet.7.title: "The Naufragium Returns"
+ a412_dreadfleet.7.desc: "The great war-galley the mutineers stole from the Imperium has been taken back. Her drowned crew deserted her rather than return to the service of Moras, and she is only a ship again. But she flies our standard, and every senator in Moras has heard the news.\n\nEurynor will want her back. Let him come and try."
+ a412_dreadfleet.7.a: "Strike the black flag."
