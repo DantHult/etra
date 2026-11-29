@@ -1,0 +1,97 @@
+﻿# A01 Roman rites (in_game/common/generic_actions/etra_moran_roman_rites.txt).
+# Observe the Feriae: one festival per month, each lasting a year.
+# Parentalia (February) and Lemuria (May), the Roman festivals of the dead, take the places
+# of vanilla's Lupercalia and Mercuralia.
+
+moran_feriae_compitalia_modifier = { # January: the Lares of the crossroads keep the quarters in order
+	game_data = {
+		category = country
+	}
+	stability_cost_efficiency = 0.1
+}
+
+moran_feriae_parentalia_modifier = { # February: the living honour the ancestral dead
+	game_data = {
+		category = country
+	}
+	monthly_legitimacy = 0.05
+}
+
+moran_feriae_quinquatria_modifier = { # March: Minerva and the craftsmen
+	game_data = {
+		category = country
+	}
+	global_production_efficiency = medium_production_efficiency_bonus
+}
+
+moran_feriae_fordicidia_modifier = { # April: the fertility of the fields
+	game_data = {
+		category = country
+	}
+	global_monthly_food_modifier = monthly_food_productivity_mild_bonus
+}
+
+moran_feriae_lemuria_modifier = { # May: the restless and wandering dead are laid to rest
+	game_data = {
+		category = country
+	}
+	pop_join_rebel_threshold = -0.03
+}
+
+moran_feriae_vestalia_modifier = { # June: Vesta and the hearth
+	game_data = {
+		category = country
+	}
+	global_population_growth = 0.001
+}
+
+moran_feriae_neptunalia_modifier = { # July: Neptune and the sea
+	game_data = {
+		category = country
+	}
+	global_maritime_presence_modifier = 0.02
+}
+
+moran_feriae_vinalia_modifier = { # August: the vintage
+	game_data = {
+		category = country
+	}
+	global_wine_output_modifier = 0.2
+}
+
+moran_feriae_ludi_romani_modifier = { # September: the great Roman games
+	game_data = {
+		category = country
+	}
+	global_estate_target_satisfaction = small_permanent_target_satisfaction
+}
+
+moran_feriae_equus_october_modifier = { # October: the October Horse is given to Mars
+	game_data = {
+		category = country
+	}
+	land_morale_modifier = 0.05
+}
+
+moran_feriae_ludi_plebeii_modifier = { # November: the games of the plebs
+	game_data = {
+		category = country
+	}
+	peasants_estate_target_satisfaction = medium_privilege_target_satisfaction
+}
+
+moran_feriae_saturnalia_modifier = { # December: the world turned upside down
+	game_data = {
+		category = country
+	}
+	cultural_influence_modifier = 0.2
+}
+
+# Hold the Ludi Magni: Moras for a year after the games
+moran_ludi_magni_location_modifier = {
+	game_data = {
+		category = location
+	}
+	local_monthly_prosperity = 0.1
+	local_migration_attraction = 0.1
+}

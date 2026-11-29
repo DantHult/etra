@@ -187,3 +187,33 @@ option=yes
 pausepopup=no
 message_category = diplomacy
 }
+
+PERFORM_moran_grant_triumph_ACTION={
+log=yes
+onmap=no
+popup=yes
+idle=no
+option=yes
+pausepopup=no
+message_category = society
+}
+
+PERFORM_moran_hold_feriae_ACTION={
+log=yes
+onmap=no
+popup=yes
+idle=no
+option=yes
+pausepopup=no
+message_category = society
+}
+
+PERFORM_moran_hold_ludi_magni_ACTION={
+log=yes
+onmap=no
+popup=yes
+idle=no
+option=yes
+pausepopup=no
+message_category = society
+}

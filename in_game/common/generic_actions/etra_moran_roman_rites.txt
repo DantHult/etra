@@ -1,0 +1,322 @@
+﻿# A01 Roman rites: Grant a Triumph, Observe the Feriae and Hold the Ludi Magni.
+# Rebuilt for the Mortemarum Imperium from base-game systems only. Vanilla's grant_a_triumph,
+# roman_festivals and host_olympiad need the Fate of the Phoenix DLC and Hellenism; these use
+# their own prices (prices/etra_moran_roman_rites_prices.txt), their own modifiers
+# (static_modifiers/etra_moran_roman_rites.txt) and the base-game action icons.
+# Imperial Creeds has no religious influence, so the prices use gold and army tradition instead.
+#
+# scope:actor = country, scope:recipient = religion
+
+#Grant a Triumph: after a won war, parade a general through Moras
+moran_grant_triumph = {
+	type = religious
+	icon = grant_a_triumph
+	sound = UI_action_religion_generic
+
+	potential = {
+		scope:actor = {
+			has_or_had_tag = A01
+			religion = religion:imperial_creeds
+		}
+		scope:recipient ?= religion:imperial_creeds
+	}
+
+	allow = {
+		scope:actor = {
+			custom_tooltip = {
+				text = moran_grant_triumph_won_war_tt
+				has_variable = moran_triumph_earned # set for 5 years by on_winning_war (on_action/_hardcoded.txt)
+			}
+		}
+	}
+
+	ai_tick = monthly
+	ai_tick_frequency = 12
+
+	automation_tick = monthly
+	automation_tick_frequency = 12
+	player_automated_category = religiousdoctrines
+
+	price = price:moran_grant_triumph_price
+
+	cooldown = {
+		type = moran_grant_triumph
+		years = 1
+	}
+
+	select_trigger = {
+		looking_for_a = religion
+		source = actor
+		target_flag = recipient
+		name = "choose_religion"
+		column = { data = name }
+	}
+
+	select_trigger = {
+		looking_for_a = character
+		source = actor
+		target_flag = target_character
+		name = "choose_character"
+		none_available_msg_key = "moran_grant_triumph_no_generals"
+		column = { data = character_info }
+		visible = {
+			is_alive = yes
+			is_adult = yes
+			is_general = yes
+			modifier:blocked_from_character_interactions = no
+			NOT = { has_trait = triumphant }
+		}
+	}
+
+	effect = {
+		scope:actor = {
+			add_prestige = prestige_extreme_bonus
+			add_legitimacy = legitimacy_weak_bonus
+			hidden_effect = {
+				remove_variable = moran_triumph_earned
+			}
+		}
+		custom_tooltip = {
+			text = moran_grant_triumph_general_tt
+			scope:target_character ?= {
+				if = { # triumphant is a general trait, so it takes the place of the current one
+					limit = { num_of_traits > 0 }
+					remove_traits_of_category = general
+				}
+				add_trait = trait:triumphant
+			}
+		}
+	}
+
+	ai_will_do = {
+		value = 100
+		add = "scope:actor.currency_utility(prestige|prestige_mild_bonus)"
+	}
+}
+
+#Observe the Feriae: a festival whose blessing depends on the month
+moran_hold_feriae = {
+	type = religious
+	icon = roman_festivals
+	sound = UI_action_religion_generic
+
+	potential = {
+		scope:actor = {
+			has_or_had_tag = A01
+			religion = religion:imperial_creeds
+		}
+		scope:recipient ?= religion:imperial_creeds
+	}
+
+	ai_tick = monthly
+	ai_tick_frequency = 6
+
+	automation_tick = monthly
+	automation_tick_frequency = 1
+	player_automated_category = religiousdoctrines
+
+	price = price:moran_hold_feriae_price
+
+	cooldown = {
+		type = moran_hold_feriae
+		years = 1
+	}
+
+	select_trigger = {
+		looking_for_a = religion
+		source = actor
+		target_flag = recipient
+		name = "choose_religion"
+		column = { data = name }
+	}
+
+	effect = {
+		scope:actor = {
+			custom_tooltip = { text = moran_feriae_explanation_tt }
+			if = {
+				limit = { time_of_year = { min = 1.1 max = 1.31 } }
+				custom_tooltip = { text = moran_feriae_compitalia_tt }
+				add_country_modifier = { modifier = moran_feriae_compitalia_modifier years = 1 mode = add_and_extend }
+			}
+			else_if = {
+				limit = { time_of_year = { min = 2.1 max = 2.28 } }
+				custom_tooltip = { text = moran_feriae_parentalia_tt }
+				add_country_modifier = { modifier = moran_feriae_parentalia_modifier years = 1 mode = add_and_extend }
+			}
+			else_if = {
+				limit = { time_of_year = { min = 3.1 max = 3.31 } }
+				custom_tooltip = { text = moran_feriae_quinquatria_tt }
+				add_country_modifier = { modifier = moran_feriae_quinquatria_modifier years = 1 mode = add_and_extend }
+			}
+			else_if = {
+				limit = { time_of_year = { min = 4.1 max = 4.30 } }
+				custom_tooltip = { text = moran_feriae_fordicidia_tt }
+				add_country_modifier = { modifier = moran_feriae_fordicidia_modifier years = 1 mode = add_and_extend }
+			}
+			else_if = {
+				limit = { time_of_year = { min = 5.1 max = 5.31 } }
+				custom_tooltip = { text = moran_feriae_lemuria_tt }
+				add_country_modifier = { modifier = moran_feriae_lemuria_modifier years = 1 mode = add_and_extend }
+			}
+			else_if = {
+				limit = { time_of_year = { min = 6.1 max = 6.30 } }
+				custom_tooltip = { text = moran_feriae_vestalia_tt }
+				add_country_modifier = { modifier = moran_feriae_vestalia_modifier years = 1 mode = add_and_extend }
+			}
+			else_if = {
+				limit = { time_of_year = { min = 7.1 max = 7.31 } }
+				custom_tooltip = { text = moran_feriae_neptunalia_tt }
+				add_country_modifier = { modifier = moran_feriae_neptunalia_modifier years = 1 mode = add_and_extend }
+			}
+			else_if = {
+				limit = { time_of_year = { min = 8.1 max = 8.31 } }
+				custom_tooltip = { text = moran_feriae_vinalia_tt }
+				add_country_modifier = { modifier = moran_feriae_vinalia_modifier years = 1 mode = add_and_extend }
+			}
+			else_if = {
+				limit = { time_of_year = { min = 9.1 max = 9.30 } }
+				custom_tooltip = { text = moran_feriae_ludi_romani_tt }
+				add_country_modifier = { modifier = moran_feriae_ludi_romani_modifier years = 1 mode = add_and_extend }
+			}
+			else_if = {
+				limit = { time_of_year = { min = 10.1 max = 10.31 } }
+				custom_tooltip = { text = moran_feriae_equus_october_tt }
+				add_country_modifier = { modifier = moran_feriae_equus_october_modifier years = 1 mode = add_and_extend }
+			}
+			else_if = {
+				limit = { time_of_year = { min = 11.1 max = 11.30 } }
+				custom_tooltip = { text = moran_feriae_ludi_plebeii_tt }
+				add_country_modifier = { modifier = moran_feriae_ludi_plebeii_modifier years = 1 mode = add_and_extend }
+			}
+			else_if = {
+				limit = { time_of_year = { min = 12.1 max = 12.31 } }
+				custom_tooltip = { text = moran_feriae_saturnalia_tt }
+				add_country_modifier = { modifier = moran_feriae_saturnalia_modifier years = 1 mode = add_and_extend }
+			}
+		}
+	}
+
+	ai_will_do = {
+		if = {
+			limit = { time_of_year = { min = 1.1 max = 1.31 } }
+			add = "scope:actor.add_static_modifier_utility(moran_feriae_compitalia_modifier)"
+		}
+		else_if = {
+			limit = { time_of_year = { min = 2.1 max = 2.28 } }
+			add = "scope:actor.add_static_modifier_utility(moran_feriae_parentalia_modifier)"
+		}
+		else_if = {
+			limit = { time_of_year = { min = 3.1 max = 3.31 } }
+			add = "scope:actor.add_static_modifier_utility(moran_feriae_quinquatria_modifier)"
+		}
+		else_if = {
+			limit = { time_of_year = { min = 4.1 max = 4.30 } }
+			add = "scope:actor.add_static_modifier_utility(moran_feriae_fordicidia_modifier)"
+		}
+		else_if = {
+			limit = { time_of_year = { min = 5.1 max = 5.31 } }
+			add = "scope:actor.add_static_modifier_utility(moran_feriae_lemuria_modifier)"
+		}
+		else_if = {
+			limit = { time_of_year = { min = 6.1 max = 6.30 } }
+			add = "scope:actor.add_static_modifier_utility(moran_feriae_vestalia_modifier)"
+		}
+		else_if = {
+			limit = { time_of_year = { min = 7.1 max = 7.31 } }
+			add = "scope:actor.add_static_modifier_utility(moran_feriae_neptunalia_modifier)"
+		}
+		else_if = {
+			limit = { time_of_year = { min = 8.1 max = 8.31 } }
+			add = "scope:actor.add_static_modifier_utility(moran_feriae_vinalia_modifier)"
+		}
+		else_if = {
+			limit = { time_of_year = { min = 9.1 max = 9.30 } }
+			add = "scope:actor.add_static_modifier_utility(moran_feriae_ludi_romani_modifier)"
+		}
+		else_if = {
+			limit = { time_of_year = { min = 10.1 max = 10.31 } }
+			add = "scope:actor.add_static_modifier_utility(moran_feriae_equus_october_modifier)"
+		}
+		else_if = {
+			limit = { time_of_year = { min = 11.1 max = 11.30 } }
+			add = "scope:actor.add_static_modifier_utility(moran_feriae_ludi_plebeii_modifier)"
+		}
+		else_if = {
+			limit = { time_of_year = { min = 12.1 max = 12.31 } }
+			add = "scope:actor.add_static_modifier_utility(moran_feriae_saturnalia_modifier)"
+		}
+	}
+}
+
+#Hold the Ludi Magni: four-yearly games in the Amphitheatrum of Moras
+moran_hold_ludi_magni = {
+	type = religious
+	icon = host_olympiad
+	sound = UI_action_religion_generic
+
+	potential = {
+		scope:actor = {
+			has_or_had_tag = A01
+			religion = religion:imperial_creeds
+		}
+		scope:recipient ?= religion:imperial_creeds
+	}
+
+	allow = {
+		scope:actor = {
+			custom_tooltip = {
+				text = moran_ludi_magni_amphitheatrum_tt
+				owns = location:eternalcity1
+				location:eternalcity1 = { has_building = building_type:the_amphitheatrum }
+			}
+		}
+	}
+
+	ai_tick = monthly
+	ai_tick_frequency = 24
+
+	automation_tick = monthly
+	automation_tick_frequency = 6
+	player_automated_category = religiousdoctrines
+
+	price = price:moran_hold_ludi_magni_price
+
+	cooldown = {
+		type = moran_hold_ludi_magni
+		years = 4
+	}
+
+	select_trigger = {
+		looking_for_a = religion
+		source = actor
+		target_flag = recipient
+		name = "choose_religion"
+		column = { data = name }
+	}
+
+	effect = {
+		location:eternalcity1 = {
+			add_location_modifier = {
+				modifier = moran_ludi_magni_location_modifier
+				mode = replace
+				days = 365
+			}
+		}
+		scope:actor = {
+			add_estate_satisfaction = {
+				type = estate_type:peasants_estate
+				value = estate_satisfaction_mild_bonus
+			}
+			add_estate_satisfaction = {
+				type = estate_type:clergy_estate
+				value = estate_satisfaction_weak_bonus
+			}
+			add_prestige = prestige_mild_bonus
+			add_legitimacy = legitimacy_weak_bonus
+		}
+	}
+
+	ai_will_do = {
+		add = 100
+	}
+}

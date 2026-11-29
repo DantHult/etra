@@ -1,0 +1,11 @@
+﻿# A01 Roman rites (generic_actions/etra_moran_roman_rites.txt): only A01 needs to evaluate them.
+moran_roman_rites_list = {
+	potential = {
+		has_or_had_tag = A01
+	}
+	actions = {
+		moran_grant_triumph
+		moran_hold_feriae
+		moran_hold_ludi_magni
+	}
+}

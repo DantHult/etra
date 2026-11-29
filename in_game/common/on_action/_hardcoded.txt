@@ -1420,6 +1420,16 @@ on_civil_war_won = {
 #root = country, scope:winner = country, scope:loser = country, scope:war = war
 on_winning_war = {
 	effect = {
+		# A01 may Grant a Triumph for 5 years after winning a war (generic_actions/etra_moran_roman_rites.txt).
+		# Replaces vanilla's recently_won_a_war below, which needs the Fate of the Phoenix DLC.
+		if = {
+			limit = {
+				scope:winner ?= { has_or_had_tag = A01 }
+			}
+			scope:winner = {
+				set_variable = { name = moran_triumph_earned years = 5 }
+			}
+		}
 		# if = {
 			# limit = {
 				# has_dlc = "d008_fate_of_the_phoenix"

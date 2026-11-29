@@ -6,3 +6,12 @@ num_of_ynarheimian_units = {
 	positive = "gfx/interface/icons/modifier_types/can_recruit_regiment_in_this_location_positive.dds"
 	negative = "gfx/interface/icons/modifier_types/can_recruit_regiment_in_this_location_positive.dds"
 }
+moran_grant_triumph_price_cost_modifier = {
+	positive = "gfx/interface/icons/modifier_types/d008_grant_a_triumph_cost_modifier.dds"
+}
+moran_hold_feriae_price_cost_modifier = {
+	positive = "gfx/interface/icons/modifier_types/d008_roman_festivals_cost_modifier.dds"
+}
+moran_hold_ludi_magni_price_cost_modifier = {
+	positive = "gfx/interface/icons/modifier_types/d008_host_olympiad.dds"
+}

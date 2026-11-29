@@ -1,0 +1,22 @@
+﻿# A01 Roman rites (generic_actions/etra_moran_roman_rites.txt).
+# Imperial Creeds has no religious influence, so vanilla's religious influence cost is replaced:
+# the Triumph spends army tradition, and the Feriae cost a little more gold.
+
+moran_grant_triumph_price = {
+	army_tradition = 10
+	gold = 5
+	scaled_gold = 7
+
+	max_scale = 1500
+}
+
+moran_hold_feriae_price = {
+	scaled_gold = 5
+}
+
+moran_hold_ludi_magni_price = {
+	gold = 20
+	scaled_gold = 5
+
+	max_scale = 1000
+}

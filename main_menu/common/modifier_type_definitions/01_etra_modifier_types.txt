@@ -78,3 +78,28 @@ verminus_press_claims_price_cost_modifier={
 		category=country
 	}
 }
+
+# A01 Roman rites prices (in_game/common/prices/etra_moran_roman_rites_prices.txt)
+moran_grant_triumph_price_cost_modifier={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+moran_hold_feriae_price_cost_modifier={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+moran_hold_ludi_magni_price_cost_modifier={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
