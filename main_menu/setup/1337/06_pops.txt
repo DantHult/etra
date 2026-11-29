@@ -31722,13 +31722,6 @@ etra1871 = {
 	define_pop = { type = nobles	size = 0.006	culture = abashvan_culture	religion = shia }
 }
 
-	etra1872 = {
-		define_pop = { type = clergy size = 0.043 culture = abashvan_culture religion = manyfold }
-		define_pop = { type = peasants size = 6.204 culture = abashvan_culture religion = manyfold }
-		define_pop = { type = peasants size = 1.551 culture = archonian_culture religion = manyfold }
-		define_pop = { type = tribesmen size = 1.702 culture = abashvan_culture religion = manyfold }
-	}
-
 	etra1873 = {
 		define_pop = { type = clergy size = 0.114 culture = abashvan_culture religion = manyfold }
 		define_pop = { type = peasants size = 7.032 culture = nephion_tieflings_culture religion = manyfold }

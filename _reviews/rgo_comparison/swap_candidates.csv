@@ -1,0 +1,216 @@
+location,area,current_good,current_price,candidate_good,candidate_price,price_gain,terrain,coastal,has_river,candidate_vanilla_share_min,current_share_diff_pp,candidate_share_diff_pp,current_off_pattern
+etra1868,adnkhala_area_2,olives,1.0,millet,1.0,0.0,flatland/woods/continental,no,no,0.254,3.9,-5.1,rare in vanilla: climate=continental
+etra2113,adnkhala_area_3,fish,1.0,millet,1.0,0.0,plateau/sparse/arid,no,no,0.066,3.8,-5.1,"rare in vanilla: topography=plateau; fish with no sea, lake or river"
+etra1814,adnkhala_area_1,lumber,1.5,millet,1.0,-0.5,flatland/woods/mediterranean,no,yes,0.022,5.7,-5.1,rare in vanilla: climate=mediterranean
+etra1835,adnkhala_area_1,lumber,1.5,millet,1.0,-0.5,flatland/woods/mediterranean,yes,no,0.022,5.7,-5.1,rare in vanilla: climate=mediterranean
+etra1836,adnkhala_area_2,lumber,1.5,millet,1.0,-0.5,flatland/woods/mediterranean,yes,no,0.022,5.7,-5.1,rare in vanilla: climate=mediterranean
+etra1839,adnkhala_area_2,lumber,1.5,millet,1.0,-0.5,flatland/woods/mediterranean,no,no,0.022,5.7,-5.1,rare in vanilla: climate=mediterranean
+etra2012,adnkhala_area_2,lumber,1.5,millet,1.0,-0.5,hills/woods/mediterranean,no,no,0.022,5.7,-5.1,rare in vanilla: climate=mediterranean
+etra2065,adnkhala_area_2,lumber,1.5,millet,1.0,-0.5,hills/woods/mediterranean,no,no,0.022,5.7,-5.1,rare in vanilla: climate=mediterranean
+etra2125,adnkhala_area_5,lumber,1.5,millet,1.0,-0.5,flatland/sparse/continental,no,no,0.112,5.7,-5.1,rare in vanilla: vegetation=sparse; fails location_potential on vegetation
+etra1894,adnkhala_area_2,wine,2.0,millet,1.0,-1.0,hills/woods/arid,no,yes,0.066,2.6,-5.1,rare in vanilla: climate=arid
+etra1819,adnkhala_area_1,olives,1.0,millet,1.0,0.0,flatland/woods/mediterranean,no,no,0.022,3.9,-5.1,
+etra1825,adnkhala_area_1,olives,1.0,millet,1.0,0.0,flatland/woods/mediterranean,yes,no,0.022,3.9,-5.1,
+etra1831,adnkhala_area_1,olives,1.0,millet,1.0,0.0,flatland/woods/mediterranean,no,yes,0.022,3.9,-5.1,
+etra1832,adnkhala_area_1,olives,1.0,millet,1.0,0.0,flatland/farmland/mediterranean,yes,yes,0.022,3.9,-5.1,
+etra1840,adnkhala_area_2,olives,1.0,millet,1.0,0.0,flatland/woods/mediterranean,yes,yes,0.022,3.9,-5.1,
+etra1843,adnkhala_area_2,olives,1.0,millet,1.0,0.0,hills/woods/mediterranean,no,yes,0.022,3.9,-5.1,
+etra1862,adnkhala_area_2,olives,1.0,millet,1.0,0.0,flatland/woods/mediterranean,no,no,0.022,3.9,-5.1,
+etra2126,adnkhala_area_2,olives,1.0,millet,1.0,0.0,hills/woods/mediterranean,no,no,0.022,3.9,-5.1,
+etra1923,adnkhala_area_4,lumber,1.5,millet,1.0,-0.5,hills/woods/continental,no,yes,0.175,5.7,-5.1,
+etra2081,adnkhala_area_2,lumber,1.5,millet,1.0,-0.5,plateau/woods/continental,no,no,0.109,5.7,-5.1,
+adune157,adnkhala_area_2,wine,2.0,millet,1.0,-1.0,hills/woods/mediterranean,no,yes,0.022,2.6,-5.1,
+etra1816,adnkhala_area_1,wine,2.0,millet,1.0,-1.0,flatland/woods/mediterranean,no,yes,0.022,2.6,-5.1,
+etra1837,adnkhala_area_2,wine,2.0,millet,1.0,-1.0,flatland/woods/mediterranean,yes,no,0.022,2.6,-5.1,
+etra1838,adnkhala_area_2,wine,2.0,millet,1.0,-1.0,hills/woods/mediterranean,yes,no,0.022,2.6,-5.1,
+etra1861,adnkhala_area_2,wine,2.0,millet,1.0,-1.0,hills/woods/continental,no,no,0.175,2.6,-5.1,
+etra1922,adnkhala_area_4,wine,2.0,millet,1.0,-1.0,hills/woods/continental,no,yes,0.175,2.6,-5.1,
+etra2082,adnkhala_area_2,wine,2.0,millet,1.0,-1.0,flatland/grasslands/mediterranean,yes,no,0.022,2.6,-5.1,
+etra1812,adnkhala_area_1,olives,1.0,legumes,1.0,0.0,flatland/forest/mediterranean,no,yes,0.024,3.9,-5.0,fails location_potential on vegetation
+etra1813,adnkhala_area_1,fish,1.0,legumes,1.0,0.0,flatland/forest/mediterranean,no,no,0.024,3.8,-5.0,"fish with no sea, lake or river"
+etra1866,adnkhala_area_2,fish,1.0,legumes,1.0,0.0,flatland/grasslands/hot_semi_arid,no,yes,0.048,3.8,-5.0,rare in vanilla: climate=hot_semi_arid
+etra1868,adnkhala_area_2,olives,1.0,legumes,1.0,0.0,flatland/woods/continental,no,no,0.275,3.9,-5.0,rare in vanilla: climate=continental
+etra1880,adnkhala_area_2,fish,1.0,legumes,1.0,0.0,flatland/grasslands/hot_semi_arid,no,yes,0.048,3.8,-5.0,rare in vanilla: climate=hot_semi_arid
+etra2113,adnkhala_area_3,fish,1.0,legumes,1.0,0.0,plateau/sparse/arid,no,no,0.04,3.8,-5.0,"rare in vanilla: topography=plateau; fish with no sea, lake or river"
+etra2118,adnkhala_area_5,fish,1.0,legumes,1.0,0.0,wetlands/woods/hot_semi_arid,no,yes,0.048,3.8,-5.0,rare in vanilla: climate=hot_semi_arid
+etra2155,adnkhala_area_4,fish,1.0,legumes,1.0,0.0,wetlands/grasslands/hot_semi_arid,no,yes,0.048,3.8,-5.0,rare in vanilla: climate=hot_semi_arid
+etra1814,adnkhala_area_1,lumber,1.5,legumes,1.0,-0.5,flatland/woods/mediterranean,no,yes,0.024,5.7,-5.0,rare in vanilla: climate=mediterranean
+etra1818,adnkhala_area_1,lumber,1.5,legumes,1.0,-0.5,flatland/forest/mediterranean,no,no,0.024,5.7,-5.0,rare in vanilla: climate=mediterranean
+etra1835,adnkhala_area_1,lumber,1.5,legumes,1.0,-0.5,flatland/woods/mediterranean,yes,no,0.024,5.7,-5.0,rare in vanilla: climate=mediterranean
+etra1836,adnkhala_area_2,lumber,1.5,legumes,1.0,-0.5,flatland/woods/mediterranean,yes,no,0.024,5.7,-5.0,rare in vanilla: climate=mediterranean
+etra1839,adnkhala_area_2,lumber,1.5,legumes,1.0,-0.5,flatland/woods/mediterranean,no,no,0.024,5.7,-5.0,rare in vanilla: climate=mediterranean
+etra1912,adnkhala_area_4,lumber,1.5,legumes,1.0,-0.5,flatland/woods/hot_semi_arid,no,yes,0.048,5.7,-5.0,rare in vanilla: climate=hot_semi_arid
+etra1915,adnkhala_area_4,lumber,1.5,legumes,1.0,-0.5,flatland/woods/hot_semi_arid,no,no,0.048,5.7,-5.0,rare in vanilla: climate=hot_semi_arid
+etra1918,adnkhala_area_4,lumber,1.5,legumes,1.0,-0.5,flatland/grasslands/hot_semi_arid,no,yes,0.048,5.7,-5.0,rare in vanilla: vegetation=grasslands climate=hot_semi_arid; fails location_potential on vegetation
+etra2012,adnkhala_area_2,lumber,1.5,legumes,1.0,-0.5,hills/woods/mediterranean,no,no,0.024,5.7,-5.0,rare in vanilla: climate=mediterranean
+etra2065,adnkhala_area_2,lumber,1.5,legumes,1.0,-0.5,hills/woods/mediterranean,no,no,0.024,5.7,-5.0,rare in vanilla: climate=mediterranean
+etra2125,adnkhala_area_5,lumber,1.5,legumes,1.0,-0.5,flatland/sparse/continental,no,no,0.095,5.7,-5.0,rare in vanilla: vegetation=sparse; fails location_potential on vegetation
+etra2128,adnkhala_area_4,lumber,1.5,legumes,1.0,-0.5,wetlands/grasslands/hot_semi_arid,no,no,0.048,5.7,-5.0,rare in vanilla: vegetation=grasslands climate=hot_semi_arid; fails location_potential on vegetation
+etra2154,adnkhala_area_5,lumber,1.5,legumes,1.0,-0.5,hills/woods/hot_semi_arid,no,yes,0.048,5.7,-5.0,rare in vanilla: climate=hot_semi_arid
+etra1817,adnkhala_area_1,wine,2.0,legumes,1.0,-1.0,hills/forest/continental,no,no,0.176,2.6,-5.0,fails location_potential on vegetation
+etra1894,adnkhala_area_2,wine,2.0,legumes,1.0,-1.0,hills/woods/arid,no,yes,0.04,2.6,-5.0,rare in vanilla: climate=arid
+etra1819,adnkhala_area_1,olives,1.0,legumes,1.0,0.0,flatland/woods/mediterranean,no,no,0.024,3.9,-5.0,
+etra1825,adnkhala_area_1,olives,1.0,legumes,1.0,0.0,flatland/woods/mediterranean,yes,no,0.024,3.9,-5.0,
+etra1831,adnkhala_area_1,olives,1.0,legumes,1.0,0.0,flatland/woods/mediterranean,no,yes,0.024,3.9,-5.0,
+etra1832,adnkhala_area_1,olives,1.0,legumes,1.0,0.0,flatland/farmland/mediterranean,yes,yes,0.024,3.9,-5.0,
+etra1840,adnkhala_area_2,olives,1.0,legumes,1.0,0.0,flatland/woods/mediterranean,yes,yes,0.024,3.9,-5.0,
+etra1843,adnkhala_area_2,olives,1.0,legumes,1.0,0.0,hills/woods/mediterranean,no,yes,0.024,3.9,-5.0,
+etra1862,adnkhala_area_2,olives,1.0,legumes,1.0,0.0,flatland/woods/mediterranean,no,no,0.024,3.9,-5.0,
+etra1892,adnkhala_area_4,fish,1.0,legumes,1.0,0.0,wetlands/farmland/arid,no,yes,0.04,3.8,-5.0,
+etra1913,adnkhala_area_4,olives,1.0,legumes,1.0,0.0,flatland/grasslands/hot_semi_arid,no,no,0.048,3.9,-5.0,
+etra1919,adnkhala_area_4,olives,1.0,legumes,1.0,0.0,flatland/grasslands/hot_semi_arid,no,yes,0.048,3.9,-5.0,
+etra1950,adnkhala_area_4,rice,1.0,legumes,1.0,0.0,flatland/farmland/hot_semi_arid,no,yes,0.045,2.5,-5.0,
+etra2107,adnkhala_area_4,rice,1.0,legumes,1.0,0.0,wetlands/farmland/hot_semi_arid,no,yes,0.045,2.5,-5.0,
+etra2126,adnkhala_area_2,olives,1.0,legumes,1.0,0.0,hills/woods/mediterranean,no,no,0.024,3.9,-5.0,
+etra2142,adnkhala_area_4,rice,1.0,legumes,1.0,0.0,wetlands/grasslands/hot_semi_arid,no,yes,0.048,2.5,-5.0,
+etra2144,adnkhala_area_4,rice,1.0,legumes,1.0,0.0,wetlands/farmland/hot_semi_arid,no,yes,0.045,2.5,-5.0,
+etra2152,adnkhala_area_4,rice,1.0,legumes,1.0,0.0,wetlands/grasslands/hot_semi_arid,no,no,0.048,2.5,-5.0,
+etra2153,adnkhala_area_2,olives,1.0,legumes,1.0,0.0,hills/sparse/cold_semi_arid,no,yes,0.081,3.9,-5.0,
+etra2157,adnkhala_area_4,rice,1.0,legumes,1.0,0.0,wetlands/grasslands/hot_semi_arid,no,yes,0.048,2.5,-5.0,
+etra1923,adnkhala_area_4,lumber,1.5,legumes,1.0,-0.5,hills/woods/continental,no,yes,0.204,5.7,-5.0,
+etra1933,adnkhala_area_5,lumber,1.5,legumes,1.0,-0.5,mountains/woods/continental,no,yes,0.088,5.7,-5.0,
+etra1981,adnkhala_area_4,lumber,1.5,legumes,1.0,-0.5,mountains/woods/continental,no,no,0.088,5.7,-5.0,
+etra2081,adnkhala_area_2,lumber,1.5,legumes,1.0,-0.5,plateau/woods/continental,no,no,0.107,5.7,-5.0,
+etra2101,adnkhala_area_4,lumber,1.5,legumes,1.0,-0.5,mountains/forest/continental,no,no,0.088,5.7,-5.0,
+adune157,adnkhala_area_2,wine,2.0,legumes,1.0,-1.0,hills/woods/mediterranean,no,yes,0.024,2.6,-5.0,
+etra1816,adnkhala_area_1,wine,2.0,legumes,1.0,-1.0,flatland/woods/mediterranean,no,yes,0.024,2.6,-5.0,
+etra1837,adnkhala_area_2,wine,2.0,legumes,1.0,-1.0,flatland/woods/mediterranean,yes,no,0.024,2.6,-5.0,
+etra1838,adnkhala_area_2,wine,2.0,legumes,1.0,-1.0,hills/woods/mediterranean,yes,no,0.024,2.6,-5.0,
+etra1861,adnkhala_area_2,wine,2.0,legumes,1.0,-1.0,hills/woods/continental,no,no,0.204,2.6,-5.0,
+etra1922,adnkhala_area_4,wine,2.0,legumes,1.0,-1.0,hills/woods/continental,no,yes,0.204,2.6,-5.0,
+etra2082,adnkhala_area_2,wine,2.0,legumes,1.0,-1.0,flatland/grasslands/mediterranean,yes,no,0.024,2.6,-5.0,
+etra1812,adnkhala_area_1,olives,1.0,clay,0.5,-0.5,flatland/forest/mediterranean,no,yes,0.036,3.9,-3.4,fails location_potential on vegetation
+etra1813,adnkhala_area_1,fish,1.0,clay,0.5,-0.5,flatland/forest/mediterranean,no,no,0.036,3.8,-3.4,"fish with no sea, lake or river"
+etra1866,adnkhala_area_2,fish,1.0,clay,0.5,-0.5,flatland/grasslands/hot_semi_arid,no,yes,0.053,3.8,-3.4,rare in vanilla: climate=hot_semi_arid
+etra1868,adnkhala_area_2,olives,1.0,clay,0.5,-0.5,flatland/woods/continental,no,no,0.249,3.9,-3.4,rare in vanilla: climate=continental
+etra1880,adnkhala_area_2,fish,1.0,clay,0.5,-0.5,flatland/grasslands/hot_semi_arid,no,yes,0.053,3.8,-3.4,rare in vanilla: climate=hot_semi_arid
+etra2113,adnkhala_area_3,fish,1.0,clay,0.5,-0.5,plateau/sparse/arid,no,no,0.057,3.8,-3.4,"rare in vanilla: topography=plateau; fish with no sea, lake or river"
+etra2118,adnkhala_area_5,fish,1.0,clay,0.5,-0.5,wetlands/woods/hot_semi_arid,no,yes,0.053,3.8,-3.4,rare in vanilla: climate=hot_semi_arid
+etra2155,adnkhala_area_4,fish,1.0,clay,0.5,-0.5,wetlands/grasslands/hot_semi_arid,no,yes,0.053,3.8,-3.4,rare in vanilla: climate=hot_semi_arid
+etra1814,adnkhala_area_1,lumber,1.5,clay,0.5,-1.0,flatland/woods/mediterranean,no,yes,0.036,5.7,-3.4,rare in vanilla: climate=mediterranean
+etra1818,adnkhala_area_1,lumber,1.5,clay,0.5,-1.0,flatland/forest/mediterranean,no,no,0.036,5.7,-3.4,rare in vanilla: climate=mediterranean
+etra1835,adnkhala_area_1,lumber,1.5,clay,0.5,-1.0,flatland/woods/mediterranean,yes,no,0.036,5.7,-3.4,rare in vanilla: climate=mediterranean
+etra1836,adnkhala_area_2,lumber,1.5,clay,0.5,-1.0,flatland/woods/mediterranean,yes,no,0.036,5.7,-3.4,rare in vanilla: climate=mediterranean
+etra1839,adnkhala_area_2,lumber,1.5,clay,0.5,-1.0,flatland/woods/mediterranean,no,no,0.036,5.7,-3.4,rare in vanilla: climate=mediterranean
+etra1912,adnkhala_area_4,lumber,1.5,clay,0.5,-1.0,flatland/woods/hot_semi_arid,no,yes,0.053,5.7,-3.4,rare in vanilla: climate=hot_semi_arid
+etra1915,adnkhala_area_4,lumber,1.5,clay,0.5,-1.0,flatland/woods/hot_semi_arid,no,no,0.053,5.7,-3.4,rare in vanilla: climate=hot_semi_arid
+etra1918,adnkhala_area_4,lumber,1.5,clay,0.5,-1.0,flatland/grasslands/hot_semi_arid,no,yes,0.053,5.7,-3.4,rare in vanilla: vegetation=grasslands climate=hot_semi_arid; fails location_potential on vegetation
+etra2012,adnkhala_area_2,lumber,1.5,clay,0.5,-1.0,hills/woods/mediterranean,no,no,0.036,5.7,-3.4,rare in vanilla: climate=mediterranean
+etra2065,adnkhala_area_2,lumber,1.5,clay,0.5,-1.0,hills/woods/mediterranean,no,no,0.036,5.7,-3.4,rare in vanilla: climate=mediterranean
+etra2125,adnkhala_area_5,lumber,1.5,clay,0.5,-1.0,flatland/sparse/continental,no,no,0.127,5.7,-3.4,rare in vanilla: vegetation=sparse; fails location_potential on vegetation
+etra2128,adnkhala_area_4,lumber,1.5,clay,0.5,-1.0,wetlands/grasslands/hot_semi_arid,no,no,0.053,5.7,-3.4,rare in vanilla: vegetation=grasslands climate=hot_semi_arid; fails location_potential on vegetation
+etra2154,adnkhala_area_5,lumber,1.5,clay,0.5,-1.0,hills/woods/hot_semi_arid,no,yes,0.053,5.7,-3.4,rare in vanilla: climate=hot_semi_arid
+etra1817,adnkhala_area_1,wine,2.0,clay,0.5,-1.5,hills/forest/continental,no,no,0.161,2.6,-3.4,fails location_potential on vegetation
+etra1894,adnkhala_area_2,wine,2.0,clay,0.5,-1.5,hills/woods/arid,no,yes,0.057,2.6,-3.4,rare in vanilla: climate=arid
+etra1819,adnkhala_area_1,olives,1.0,clay,0.5,-0.5,flatland/woods/mediterranean,no,no,0.036,3.9,-3.4,
+etra1825,adnkhala_area_1,olives,1.0,clay,0.5,-0.5,flatland/woods/mediterranean,yes,no,0.036,3.9,-3.4,
+etra1831,adnkhala_area_1,olives,1.0,clay,0.5,-0.5,flatland/woods/mediterranean,no,yes,0.036,3.9,-3.4,
+etra1832,adnkhala_area_1,olives,1.0,clay,0.5,-0.5,flatland/farmland/mediterranean,yes,yes,0.036,3.9,-3.4,
+etra1840,adnkhala_area_2,olives,1.0,clay,0.5,-0.5,flatland/woods/mediterranean,yes,yes,0.036,3.9,-3.4,
+etra1843,adnkhala_area_2,olives,1.0,clay,0.5,-0.5,hills/woods/mediterranean,no,yes,0.036,3.9,-3.4,
+etra1862,adnkhala_area_2,olives,1.0,clay,0.5,-0.5,flatland/woods/mediterranean,no,no,0.036,3.9,-3.4,
+etra1892,adnkhala_area_4,fish,1.0,clay,0.5,-0.5,wetlands/farmland/arid,no,yes,0.044,3.8,-3.4,
+etra1913,adnkhala_area_4,olives,1.0,clay,0.5,-0.5,flatland/grasslands/hot_semi_arid,no,no,0.053,3.9,-3.4,
+etra1919,adnkhala_area_4,olives,1.0,clay,0.5,-0.5,flatland/grasslands/hot_semi_arid,no,yes,0.053,3.9,-3.4,
+etra1950,adnkhala_area_4,rice,1.0,clay,0.5,-0.5,flatland/farmland/hot_semi_arid,no,yes,0.044,2.5,-3.4,
+etra2107,adnkhala_area_4,rice,1.0,clay,0.5,-0.5,wetlands/farmland/hot_semi_arid,no,yes,0.044,2.5,-3.4,
+etra2126,adnkhala_area_2,olives,1.0,clay,0.5,-0.5,hills/woods/mediterranean,no,no,0.036,3.9,-3.4,
+etra2142,adnkhala_area_4,rice,1.0,clay,0.5,-0.5,wetlands/grasslands/hot_semi_arid,no,yes,0.053,2.5,-3.4,
+etra2144,adnkhala_area_4,rice,1.0,clay,0.5,-0.5,wetlands/farmland/hot_semi_arid,no,yes,0.044,2.5,-3.4,
+etra2152,adnkhala_area_4,rice,1.0,clay,0.5,-0.5,wetlands/grasslands/hot_semi_arid,no,no,0.053,2.5,-3.4,
+etra2153,adnkhala_area_2,olives,1.0,clay,0.5,-0.5,hills/sparse/cold_semi_arid,no,yes,0.074,3.9,-3.4,
+etra2157,adnkhala_area_4,rice,1.0,clay,0.5,-0.5,wetlands/grasslands/hot_semi_arid,no,yes,0.053,2.5,-3.4,
+etra1923,adnkhala_area_4,lumber,1.5,clay,0.5,-1.0,hills/woods/continental,no,yes,0.161,5.7,-3.4,
+etra1933,adnkhala_area_5,lumber,1.5,clay,0.5,-1.0,mountains/woods/continental,no,yes,0.042,5.7,-3.4,
+etra1981,adnkhala_area_4,lumber,1.5,clay,0.5,-1.0,mountains/woods/continental,no,no,0.042,5.7,-3.4,
+etra2081,adnkhala_area_2,lumber,1.5,clay,0.5,-1.0,plateau/woods/continental,no,no,0.101,5.7,-3.4,
+etra2101,adnkhala_area_4,lumber,1.5,clay,0.5,-1.0,mountains/forest/continental,no,no,0.042,5.7,-3.4,
+adune157,adnkhala_area_2,wine,2.0,clay,0.5,-1.5,hills/woods/mediterranean,no,yes,0.036,2.6,-3.4,
+etra1816,adnkhala_area_1,wine,2.0,clay,0.5,-1.5,flatland/woods/mediterranean,no,yes,0.036,2.6,-3.4,
+etra1837,adnkhala_area_2,wine,2.0,clay,0.5,-1.5,flatland/woods/mediterranean,yes,no,0.036,2.6,-3.4,
+etra1838,adnkhala_area_2,wine,2.0,clay,0.5,-1.5,hills/woods/mediterranean,yes,no,0.036,2.6,-3.4,
+etra1861,adnkhala_area_2,wine,2.0,clay,0.5,-1.5,hills/woods/continental,no,no,0.161,2.6,-3.4,
+etra1922,adnkhala_area_4,wine,2.0,clay,0.5,-1.5,hills/woods/continental,no,yes,0.161,2.6,-3.4,
+etra2082,adnkhala_area_2,wine,2.0,clay,0.5,-1.5,flatland/grasslands/mediterranean,yes,no,0.036,2.6,-3.4,
+etra1812,adnkhala_area_1,olives,1.0,beeswax,2.0,1.0,flatland/forest/mediterranean,no,yes,0.046,3.9,-2.3,fails location_potential on vegetation
+etra1813,adnkhala_area_1,fish,1.0,beeswax,2.0,1.0,flatland/forest/mediterranean,no,no,0.046,3.8,-2.3,"fish with no sea, lake or river"
+etra1866,adnkhala_area_2,fish,1.0,beeswax,2.0,1.0,flatland/grasslands/hot_semi_arid,no,yes,0.049,3.8,-2.3,rare in vanilla: climate=hot_semi_arid
+etra1868,adnkhala_area_2,olives,1.0,beeswax,2.0,1.0,flatland/woods/continental,no,no,0.208,3.9,-2.3,rare in vanilla: climate=continental
+etra1880,adnkhala_area_2,fish,1.0,beeswax,2.0,1.0,flatland/grasslands/hot_semi_arid,no,yes,0.049,3.8,-2.3,rare in vanilla: climate=hot_semi_arid
+etra2113,adnkhala_area_3,fish,1.0,beeswax,2.0,1.0,plateau/sparse/arid,no,no,0.042,3.8,-2.3,"rare in vanilla: topography=plateau; fish with no sea, lake or river"
+etra2118,adnkhala_area_5,fish,1.0,beeswax,2.0,1.0,wetlands/woods/hot_semi_arid,no,yes,0.044,3.8,-2.3,rare in vanilla: climate=hot_semi_arid
+etra2155,adnkhala_area_4,fish,1.0,beeswax,2.0,1.0,wetlands/grasslands/hot_semi_arid,no,yes,0.044,3.8,-2.3,rare in vanilla: climate=hot_semi_arid
+etra1814,adnkhala_area_1,lumber,1.5,beeswax,2.0,0.5,flatland/woods/mediterranean,no,yes,0.046,5.7,-2.3,rare in vanilla: climate=mediterranean
+etra1818,adnkhala_area_1,lumber,1.5,beeswax,2.0,0.5,flatland/forest/mediterranean,no,no,0.046,5.7,-2.3,rare in vanilla: climate=mediterranean
+etra1835,adnkhala_area_1,lumber,1.5,beeswax,2.0,0.5,flatland/woods/mediterranean,yes,no,0.046,5.7,-2.3,rare in vanilla: climate=mediterranean
+etra1836,adnkhala_area_2,lumber,1.5,beeswax,2.0,0.5,flatland/woods/mediterranean,yes,no,0.046,5.7,-2.3,rare in vanilla: climate=mediterranean
+etra1839,adnkhala_area_2,lumber,1.5,beeswax,2.0,0.5,flatland/woods/mediterranean,no,no,0.046,5.7,-2.3,rare in vanilla: climate=mediterranean
+etra1912,adnkhala_area_4,lumber,1.5,beeswax,2.0,0.5,flatland/woods/hot_semi_arid,no,yes,0.049,5.7,-2.3,rare in vanilla: climate=hot_semi_arid
+etra1915,adnkhala_area_4,lumber,1.5,beeswax,2.0,0.5,flatland/woods/hot_semi_arid,no,no,0.049,5.7,-2.3,rare in vanilla: climate=hot_semi_arid
+etra1918,adnkhala_area_4,lumber,1.5,beeswax,2.0,0.5,flatland/grasslands/hot_semi_arid,no,yes,0.049,5.7,-2.3,rare in vanilla: vegetation=grasslands climate=hot_semi_arid; fails location_potential on vegetation
+etra2012,adnkhala_area_2,lumber,1.5,beeswax,2.0,0.5,hills/woods/mediterranean,no,no,0.046,5.7,-2.3,rare in vanilla: climate=mediterranean
+etra2065,adnkhala_area_2,lumber,1.5,beeswax,2.0,0.5,hills/woods/mediterranean,no,no,0.046,5.7,-2.3,rare in vanilla: climate=mediterranean
+etra2125,adnkhala_area_5,lumber,1.5,beeswax,2.0,0.5,flatland/sparse/continental,no,no,0.093,5.7,-2.3,rare in vanilla: vegetation=sparse; fails location_potential on vegetation
+etra2128,adnkhala_area_4,lumber,1.5,beeswax,2.0,0.5,wetlands/grasslands/hot_semi_arid,no,no,0.044,5.7,-2.3,rare in vanilla: vegetation=grasslands climate=hot_semi_arid; fails location_potential on vegetation
+etra2154,adnkhala_area_5,lumber,1.5,beeswax,2.0,0.5,hills/woods/hot_semi_arid,no,yes,0.049,5.7,-2.3,rare in vanilla: climate=hot_semi_arid
+etra1817,adnkhala_area_1,wine,2.0,beeswax,2.0,0.0,hills/forest/continental,no,no,0.185,2.6,-2.3,fails location_potential on vegetation
+etra1894,adnkhala_area_2,wine,2.0,beeswax,2.0,0.0,hills/woods/arid,no,yes,0.042,2.6,-2.3,rare in vanilla: climate=arid
+etra1819,adnkhala_area_1,olives,1.0,beeswax,2.0,1.0,flatland/woods/mediterranean,no,no,0.046,3.9,-2.3,
+etra1825,adnkhala_area_1,olives,1.0,beeswax,2.0,1.0,flatland/woods/mediterranean,yes,no,0.046,3.9,-2.3,
+etra1831,adnkhala_area_1,olives,1.0,beeswax,2.0,1.0,flatland/woods/mediterranean,no,yes,0.046,3.9,-2.3,
+etra1832,adnkhala_area_1,olives,1.0,beeswax,2.0,1.0,flatland/farmland/mediterranean,yes,yes,0.028,3.9,-2.3,
+etra1840,adnkhala_area_2,olives,1.0,beeswax,2.0,1.0,flatland/woods/mediterranean,yes,yes,0.046,3.9,-2.3,
+etra1843,adnkhala_area_2,olives,1.0,beeswax,2.0,1.0,hills/woods/mediterranean,no,yes,0.046,3.9,-2.3,
+etra1862,adnkhala_area_2,olives,1.0,beeswax,2.0,1.0,flatland/woods/mediterranean,no,no,0.046,3.9,-2.3,
+etra1892,adnkhala_area_4,fish,1.0,beeswax,2.0,1.0,wetlands/farmland/arid,no,yes,0.028,3.8,-2.3,
+etra1913,adnkhala_area_4,olives,1.0,beeswax,2.0,1.0,flatland/grasslands/hot_semi_arid,no,no,0.049,3.9,-2.3,
+etra1919,adnkhala_area_4,olives,1.0,beeswax,2.0,1.0,flatland/grasslands/hot_semi_arid,no,yes,0.049,3.9,-2.3,
+etra1950,adnkhala_area_4,rice,1.0,beeswax,2.0,1.0,flatland/farmland/hot_semi_arid,no,yes,0.028,2.5,-2.3,
+etra2107,adnkhala_area_4,rice,1.0,beeswax,2.0,1.0,wetlands/farmland/hot_semi_arid,no,yes,0.028,2.5,-2.3,
+etra2126,adnkhala_area_2,olives,1.0,beeswax,2.0,1.0,hills/woods/mediterranean,no,no,0.046,3.9,-2.3,
+etra2142,adnkhala_area_4,rice,1.0,beeswax,2.0,1.0,wetlands/grasslands/hot_semi_arid,no,yes,0.044,2.5,-2.3,
+etra2144,adnkhala_area_4,rice,1.0,beeswax,2.0,1.0,wetlands/farmland/hot_semi_arid,no,yes,0.028,2.5,-2.3,
+etra2152,adnkhala_area_4,rice,1.0,beeswax,2.0,1.0,wetlands/grasslands/hot_semi_arid,no,no,0.044,2.5,-2.3,
+etra2153,adnkhala_area_2,olives,1.0,beeswax,2.0,1.0,hills/sparse/cold_semi_arid,no,yes,0.074,3.9,-2.3,
+etra2157,adnkhala_area_4,rice,1.0,beeswax,2.0,1.0,wetlands/grasslands/hot_semi_arid,no,yes,0.044,2.5,-2.3,
+etra1923,adnkhala_area_4,lumber,1.5,beeswax,2.0,0.5,hills/woods/continental,no,yes,0.208,5.7,-2.3,
+etra1933,adnkhala_area_5,lumber,1.5,beeswax,2.0,0.5,mountains/woods/continental,no,yes,0.132,5.7,-2.3,
+etra1981,adnkhala_area_4,lumber,1.5,beeswax,2.0,0.5,mountains/woods/continental,no,no,0.132,5.7,-2.3,
+etra2081,adnkhala_area_2,lumber,1.5,beeswax,2.0,0.5,plateau/woods/continental,no,no,0.139,5.7,-2.3,
+etra2101,adnkhala_area_4,lumber,1.5,beeswax,2.0,0.5,mountains/forest/continental,no,no,0.132,5.7,-2.3,
+adune157,adnkhala_area_2,wine,2.0,beeswax,2.0,0.0,hills/woods/mediterranean,no,yes,0.046,2.6,-2.3,
+etra1816,adnkhala_area_1,wine,2.0,beeswax,2.0,0.0,flatland/woods/mediterranean,no,yes,0.046,2.6,-2.3,
+etra1837,adnkhala_area_2,wine,2.0,beeswax,2.0,0.0,flatland/woods/mediterranean,yes,no,0.046,2.6,-2.3,
+etra1838,adnkhala_area_2,wine,2.0,beeswax,2.0,0.0,hills/woods/mediterranean,yes,no,0.046,2.6,-2.3,
+etra1861,adnkhala_area_2,wine,2.0,beeswax,2.0,0.0,hills/woods/continental,no,no,0.208,2.6,-2.3,
+etra1922,adnkhala_area_4,wine,2.0,beeswax,2.0,0.0,hills/woods/continental,no,yes,0.208,2.6,-2.3,
+etra2082,adnkhala_area_2,wine,2.0,beeswax,2.0,0.0,flatland/grasslands/mediterranean,yes,no,0.046,2.6,-2.3,
+etra1814,adnkhala_area_1,lumber,1.5,cotton,3.0,1.5,flatland/woods/mediterranean,no,yes,0.061,5.7,-2.0,rare in vanilla: climate=mediterranean
+etra1835,adnkhala_area_1,lumber,1.5,cotton,3.0,1.5,flatland/woods/mediterranean,yes,no,0.061,5.7,-2.0,rare in vanilla: climate=mediterranean
+etra1836,adnkhala_area_2,lumber,1.5,cotton,3.0,1.5,flatland/woods/mediterranean,yes,no,0.061,5.7,-2.0,rare in vanilla: climate=mediterranean
+etra1839,adnkhala_area_2,lumber,1.5,cotton,3.0,1.5,flatland/woods/mediterranean,no,no,0.061,5.7,-2.0,rare in vanilla: climate=mediterranean
+etra1819,adnkhala_area_1,olives,1.0,cotton,3.0,2.0,flatland/woods/mediterranean,no,no,0.061,3.9,-2.0,
+etra1825,adnkhala_area_1,olives,1.0,cotton,3.0,2.0,flatland/woods/mediterranean,yes,no,0.061,3.9,-2.0,
+etra1831,adnkhala_area_1,olives,1.0,cotton,3.0,2.0,flatland/woods/mediterranean,no,yes,0.061,3.9,-2.0,
+etra1832,adnkhala_area_1,olives,1.0,cotton,3.0,2.0,flatland/farmland/mediterranean,yes,yes,0.061,3.9,-2.0,
+etra1840,adnkhala_area_2,olives,1.0,cotton,3.0,2.0,flatland/woods/mediterranean,yes,yes,0.061,3.9,-2.0,
+etra1862,adnkhala_area_2,olives,1.0,cotton,3.0,2.0,flatland/woods/mediterranean,no,no,0.061,3.9,-2.0,
+etra1816,adnkhala_area_1,wine,2.0,cotton,3.0,1.0,flatland/woods/mediterranean,no,yes,0.061,2.6,-2.0,
+etra1837,adnkhala_area_2,wine,2.0,cotton,3.0,1.0,flatland/woods/mediterranean,yes,no,0.061,2.6,-2.0,
+etra2082,adnkhala_area_2,wine,2.0,cotton,3.0,1.0,flatland/grasslands/mediterranean,yes,no,0.061,2.6,-2.0,
+etra1812,adnkhala_area_1,olives,1.0,sugar,3.0,2.0,flatland/forest/mediterranean,no,yes,0.114,3.9,-1.6,fails location_potential on vegetation
+etra1813,adnkhala_area_1,fish,1.0,sugar,3.0,2.0,flatland/forest/mediterranean,no,no,0.114,3.8,-1.6,"fish with no sea, lake or river"
+etra1814,adnkhala_area_1,lumber,1.5,sugar,3.0,1.5,flatland/woods/mediterranean,no,yes,0.122,5.7,-1.6,rare in vanilla: climate=mediterranean
+etra1818,adnkhala_area_1,lumber,1.5,sugar,3.0,1.5,flatland/forest/mediterranean,no,no,0.114,5.7,-1.6,rare in vanilla: climate=mediterranean
+etra1835,adnkhala_area_1,lumber,1.5,sugar,3.0,1.5,flatland/woods/mediterranean,yes,no,0.122,5.7,-1.6,rare in vanilla: climate=mediterranean
+etra1836,adnkhala_area_2,lumber,1.5,sugar,3.0,1.5,flatland/woods/mediterranean,yes,no,0.122,5.7,-1.6,rare in vanilla: climate=mediterranean
+etra1839,adnkhala_area_2,lumber,1.5,sugar,3.0,1.5,flatland/woods/mediterranean,no,no,0.122,5.7,-1.6,rare in vanilla: climate=mediterranean
+etra1819,adnkhala_area_1,olives,1.0,sugar,3.0,2.0,flatland/woods/mediterranean,no,no,0.122,3.9,-1.6,
+etra1825,adnkhala_area_1,olives,1.0,sugar,3.0,2.0,flatland/woods/mediterranean,yes,no,0.122,3.9,-1.6,
+etra1831,adnkhala_area_1,olives,1.0,sugar,3.0,2.0,flatland/woods/mediterranean,no,yes,0.122,3.9,-1.6,
+etra1832,adnkhala_area_1,olives,1.0,sugar,3.0,2.0,flatland/farmland/mediterranean,yes,yes,0.122,3.9,-1.6,
+etra1840,adnkhala_area_2,olives,1.0,sugar,3.0,2.0,flatland/woods/mediterranean,yes,yes,0.122,3.9,-1.6,
+etra1862,adnkhala_area_2,olives,1.0,sugar,3.0,2.0,flatland/woods/mediterranean,no,no,0.122,3.9,-1.6,
+etra1816,adnkhala_area_1,wine,2.0,sugar,3.0,1.0,flatland/woods/mediterranean,no,yes,0.122,2.6,-1.6,
+etra1837,adnkhala_area_2,wine,2.0,sugar,3.0,1.0,flatland/woods/mediterranean,yes,no,0.122,2.6,-1.6,
+etra2082,adnkhala_area_2,wine,2.0,sugar,3.0,1.0,flatland/grasslands/mediterranean,yes,no,0.122,2.6,-1.6,

@@ -23,7 +23,7 @@
 			climate = subtropical
 			climate = mediterranean
 		}
-		NOR = {
+		# NOR = {  # vanilla region exclusions; these regions do not exist in Etra
 			# region = region:bengal_region
 			# region = region:western_india_region
 			# # area = area:mozambique_area
@@ -44,7 +44,7 @@
 			# # area = area:mayaab_area
 			# # area = area:puuk_area
 			# # area = area:chactemal_area
-		}
+		# }
 	}
 	demand_add = {
 		nobles = 0.1
@@ -81,7 +81,7 @@ TRY_REPLACE:tobacco = {
 			climate = oceanic
 			climate = continental
 		}
-		NOR = {
+		# NOR = {  # vanilla region exclusions; these regions do not exist in Etra
 			# region = region:scandinavian_region
 			# region = region:north_atlantic_islands_region
 			# region = region:great_britain_region
@@ -121,7 +121,7 @@ TRY_REPLACE:tobacco = {
 			# region = region:chaco_region
 			# region = region:australia_region
 			# region = region:new_zealand_region
-		}
+		# }
 	}
 
 	demand_add = {
