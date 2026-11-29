@@ -31,6 +31,16 @@ A01_expand_ynarheimian_guard_advance = {
 	requires = gunpowder_advance
 }
 
+# Ynarheimian Custodes upgrades, one per age (unit_types/1_etra_ynarheimian_custodes.txt).
+# Each requires the same advance as that age's vanilla heavy infantry unlock.
+A01_custodes_renaissance_advance = {
+	age = age_2_renaissance
+	potential = { has_or_had_tag = A01 }
+	unlock_unit = a_ynarheimian_2
+	requires = armory_advance
+	allow_children = no
+}
+
 A01_the_new_forging = {
 	age = age_2_renaissance
 	potential = { 
@@ -103,6 +113,14 @@ A01_bread_and_circuses = {
 
 }
 
+A01_custodes_discovery_advance = {
+	age = age_3_discovery
+	potential = { has_or_had_tag = A01 }
+	unlock_unit = a_ynarheimian_3
+	requires = training_fields_advance
+	allow_children = no
+}
+
 
 
 #Age of Reformation#
@@ -117,8 +135,30 @@ A01_wandering_scribe = {
 	global_institution_growth_modifier = 0.2
 }
 
+A01_custodes_reformation_advance = {
+	age = age_4_reformation
+	potential = { has_or_had_tag = A01 }
+	unlock_unit = a_ynarheimian_4
+	requires = barracks_advance
+	allow_children = no
+}
+
 
 #Age of Absolutism#
+A01_custodes_absolutism_advance = {
+	age = age_5_absolutism
+	potential = { has_or_had_tag = A01 }
+	unlock_unit = a_ynarheimian_5
+	requires = unlock_hunters_advance
+	allow_children = no
+}
 
 #Age of Revolutions#
+A01_custodes_revolutions_advance = {
+	age = age_6_revolutions
+	potential = { has_or_had_tag = A01 }
+	unlock_unit = a_ynarheimian_6
+	requires = conscription_center_advance
+	allow_children = no
+}
 

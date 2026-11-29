@@ -1,0 +1,194 @@
+﻿# A01 Ynarheimian Custodes: giant-blooded foreign bodyguards of the patricians of Moras.
+# One tier per age, each upgrading to the next, built like vanilla's base-game Janissaries.
+# The Age 1 tier is buildable from the start; tiers 2 to 6 are unlocked by A01 advances
+# (advances/country_A01_Moran.txt). All tiers share the ynarheimian_custodes family, whose cap is
+# 1 + num_of_ynarheimian_units (unit_families/etra_unit_families.txt).
+#
+# Living giants, not undead: they lack the undead morale resistance, but take less morale damage
+# than ordinary troops (as vanilla knights do), shrug off losses, hit hard and fight best in the hills
+# and mountains of their frozen homeland.
+
+a_ynarheimian = {
+	content_priority = 500
+	copy_from = a_age_1_traditions_heavy_infantry
+	is_special = yes
+
+	max_strength = 0.1
+	strength_damage_done = 0.25
+	morale_damage_done = 0.3
+	strength_damage_taken = -0.15
+	morale_damage_taken = -0.25
+
+	combat = {
+		mountains = 0.15
+		hills = 0.10
+	}
+
+	upgrades_to_only = a_ynarheimian_2
+
+	location_potential = {
+		is_capital = yes
+	}
+
+	country_potential = {
+		has_or_had_tag = A01
+	}
+
+	buildable = yes
+	family = ynarheimian_custodes
+
+	gfx_tags = { axe_tag heavy_tag }
+}
+
+a_ynarheimian_2 = {
+	copy_from = a_age_2_renaissance_heavy_infantry
+	is_special = yes
+
+	max_strength = 0.1
+	strength_damage_done = 0.25
+	morale_damage_done = 0.3
+	strength_damage_taken = -0.15
+	morale_damage_taken = -0.25
+
+	combat = {
+		mountains = 0.15
+		hills = 0.10
+	}
+
+	upgrades_to_only = a_ynarheimian_3
+
+	location_potential = {
+		is_capital = yes
+	}
+
+	country_potential = {
+		has_or_had_tag = A01
+	}
+
+	buildable = yes
+	family = ynarheimian_custodes
+
+	gfx_tags = { axe_tag heavy_tag }
+}
+
+a_ynarheimian_3 = {
+	copy_from = a_age_3_discovery_heavy_infantry
+	is_special = yes
+
+	max_strength = 0.1
+	strength_damage_done = 0.25
+	morale_damage_done = 0.3
+	strength_damage_taken = -0.15
+	morale_damage_taken = -0.25
+
+	combat = {
+		mountains = 0.15
+		hills = 0.10
+	}
+
+	upgrades_to_only = a_ynarheimian_4
+
+	location_potential = {
+		is_capital = yes
+	}
+
+	country_potential = {
+		has_or_had_tag = A01
+	}
+
+	buildable = yes
+	family = ynarheimian_custodes
+
+	gfx_tags = { axe_tag heavy_tag }
+}
+
+a_ynarheimian_4 = {
+	copy_from = a_age_4_reformation_heavy_infantry
+	is_special = yes
+
+	max_strength = 0.1
+	strength_damage_done = 0.25
+	morale_damage_done = 0.3
+	strength_damage_taken = -0.15
+	morale_damage_taken = -0.25
+
+	combat = {
+		mountains = 0.15
+		hills = 0.10
+	}
+
+	upgrades_to_only = a_ynarheimian_5
+
+	location_potential = {
+		is_capital = yes
+	}
+
+	country_potential = {
+		has_or_had_tag = A01
+	}
+
+	buildable = yes
+	family = ynarheimian_custodes
+
+	gfx_tags = { axe_tag heavy_tag }
+}
+
+a_ynarheimian_5 = {
+	copy_from = a_age_5_absolutism_heavy_infantry
+	is_special = yes
+
+	max_strength = 0.1
+	strength_damage_done = 0.25
+	morale_damage_done = 0.3
+	strength_damage_taken = -0.15
+	morale_damage_taken = -0.25
+
+	combat = {
+		mountains = 0.15
+		hills = 0.10
+	}
+
+	upgrades_to_only = a_ynarheimian_6
+
+	location_potential = {
+		is_capital = yes
+	}
+
+	country_potential = {
+		has_or_had_tag = A01
+	}
+
+	buildable = yes
+	family = ynarheimian_custodes
+
+	gfx_tags = { axe_tag heavy_tag }
+}
+
+a_ynarheimian_6 = {
+	copy_from = a_age_6_revolutions_heavy_infantry
+	is_special = yes
+
+	max_strength = 0.1
+	strength_damage_done = 0.25
+	morale_damage_done = 0.3
+	strength_damage_taken = -0.15
+	morale_damage_taken = -0.25
+
+	combat = {
+		mountains = 0.15
+		hills = 0.10
+	}
+
+	location_potential = {
+		is_capital = yes
+	}
+
+	country_potential = {
+		has_or_had_tag = A01
+	}
+
+	buildable = yes
+	family = ynarheimian_custodes
+
+	gfx_tags = { axe_tag heavy_tag }
+}

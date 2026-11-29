@@ -1,0 +1,9 @@
+﻿# How many Ynarheimian Custodes regiments A01 may have, across all ages
+# (unit_families/etra_unit_families.txt). Built like vanilla's varangians_unit_limit.
+ynarheimian_custodes_unit_limit = {
+	add = {
+		value = 1
+		desc = "SUBUNIT_LIMIT_BASE"
+	}
+	add = modifier:num_of_ynarheimian_units
+}

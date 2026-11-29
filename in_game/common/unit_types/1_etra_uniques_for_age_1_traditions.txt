@@ -228,35 +228,8 @@ INJECT:a_steppe_horse_archers = {
 
 
 
-
-a_ynarheimian = {
-	content_priority = 500
-	copy_from = a_age_1_traditions_heavy_infantry
-	is_special = yes
-		
-	max_strength = 0.1
-	strength_damage_done = 0.2
-	morale_damage_done = 0.2
-
-	location_potential = {
-		is_capital = yes
-	}
-
-	country_potential = {
-		has_or_had_tag = A01
-	}
-	
-	buildable = yes
-	limit = {
-		value = {
-			value = 1
-			desc = "SUBUNIT_LIMIT_BASE"
-		}
-		add = modifier:num_of_ynarheimian_units
-	}
-
-	gfx_tags = { axe_tag heavy_tag }
-}
+# a_ynarheimian (A01's Ynarheimian Custodes) and its upgrades for every age are in
+# 1_etra_ynarheimian_custodes.txt.
 
 a_legionary_levy = {
 	category = army_heavy_infantry

@@ -1,3 +1,8 @@
 ﻿is_undead_modifier = {
 	positive = "gfx/interface/icons/modifier_types/local_hellenism_religion_movement_impact_modifier.dds"
 }
+# Base-game icons (main_menu/gfx/interface/icons/modifier_types), not DLC files
+num_of_ynarheimian_units = {
+	positive = "gfx/interface/icons/modifier_types/can_recruit_regiment_in_this_location_positive.dds"
+	negative = "gfx/interface/icons/modifier_types/can_recruit_regiment_in_this_location_positive.dds"
+}
