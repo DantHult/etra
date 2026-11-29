@@ -1,0 +1,23 @@
+﻿# Undead (undead_group cultures) are immune to disease.
+# Pops: specific_pop_type_effect entries at the end of every file in common/diseases/.
+# Characters: the allow blocks in common/traits/zz_etra_injects.txt stop the disease traits.
+# Hooked into monthly_country_pulse (country_monthly.txt) as a backup, in case the engine
+# adds a disease trait without checking allow: it removes any that an undead character holds.
+etra_remove_undead_disease_traits = {
+	effect = {
+		every_character = {
+			limit = {
+				has_any_disease_trait = yes
+				character_is_undead = yes
+			}
+			if = {
+				limit = { has_trait = bubonic_plague_trait }
+				remove_trait = trait:bubonic_plague_trait
+			}
+			if = {
+				limit = { has_trait = smallpox_trait }
+				remove_trait = trait:smallpox_trait
+			}
+		}
+	}
+}

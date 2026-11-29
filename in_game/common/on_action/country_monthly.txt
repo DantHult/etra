@@ -20,6 +20,7 @@ monthly_country_pulse = {
 		issarsiya_diarchy_monthly
 		oligarchic_capture_potential_tracker
 		crisis_of_faith_potential_tracker
+		etra_remove_undead_disease_traits # undead cannot hold disease traits (etra_undead_disease_immunity.txt)
 	}
 	
 	random_events = {

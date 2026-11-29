@@ -1,0 +1,16 @@
+﻿# Etra: undead (undead_group cultures) are immune to disease, so they can never hold a disease trait.
+# These are the only traits vanilla diseases give through character_trait (common/diseases/).
+# Backup: etra_remove_undead_disease_traits in the monthly country pulse removes them if the engine
+# adds them without checking allow.
+
+INJECT:bubonic_plague_trait = {
+	allow = {
+		NOT = { character_is_undead = yes }
+	}
+}
+
+INJECT:smallpox_trait = {
+	allow = {
+		NOT = { character_is_undead = yes }
+	}
+}

@@ -72,6 +72,9 @@ is_beastfolk_modifier = {
 }
 
 #Undead don't need to eat, but cannot reproduce
+#Undead are immune to disease. That is set per pop (specific_pop_type_effect in every
+#common/diseases/ file), not here: local_disease_resistance is location-wide and the engine
+#caps it at NDisease.MAX_INTRINSIC_DISEASE_RESISTANCE (0.6).
 
 undead_majority = {
 	game_data = { category = location }
@@ -80,7 +83,6 @@ undead_majority = {
 	# -0.9, not -1: country-wide cuts (global_pop_food_consumption, up to -0.1 in vanilla)
 	# add to this, and nothing in the game files shows what a total below -100% does.
 	local_pop_food_consumption = -0.9
-	local_disease_resistance = 1 #immune to disease
 }
 
 
@@ -88,14 +90,12 @@ undead_large_minority = {
 	game_data = { category = location }
 	local_pop_food_consumption = -0.5
 	local_population_growth = -0.003
-	local_disease_resistance = 0.66
 }
 
 undead_minority = {
 	game_data = { category = location }
 	local_pop_food_consumption = -0.25
 	local_population_growth = -0.002
-	local_disease_resistance = 0.33
 }
 
 #humans adaptable

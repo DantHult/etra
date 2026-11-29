@@ -156,4 +156,11 @@
 			value = rgb { 100  120  188 }
 		}
 	}
+
+	# Etra: undead pops never catch or die of disease. One entry per undead_group culture
+	# (in_game/common/cultures/morans.txt); add new undead cultures here and in every other disease file.
+	specific_pop_type_effect = { culture = late_moran_culture multiplier = 0 }
+	specific_pop_type_effect = { culture = early_moran_culture multiplier = 0 }
+	specific_pop_type_effect = { culture = high_moran_culture multiplier = 0 }
+	specific_pop_type_effect = { culture = novus_moran_culture multiplier = 0 }
 }

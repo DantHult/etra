@@ -1,5 +1,5 @@
 ﻿character_is_undead = {
-	culture = { has_culture_group = culture_group:undead_group }
+	culture ?= { has_culture_group = culture_group:undead_group }
 }
 
 etra_has_racial_trait = {

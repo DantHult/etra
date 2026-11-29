@@ -1,6 +1,7 @@
 ﻿# Etra: vanilla dynastic.txt override.
 # Child/bastard events blocked for undead rulers via character_is_undead:
 # dynastic.1, dynastic.5, dynastic.6, dynastic.6001, dynastic.8
+# Fever deaths skip undead (immune to disease): dynastic.2 (heir), dynastic.7 (child)
 namespace = dynastic
 dynastic.1 = {
 	type = country_event
@@ -86,6 +87,7 @@ dynastic.2 = {
 			age_in_years > 10
 			age_in_years < 20
 			owner = root
+			NOT = { character_is_undead = yes }
 		}
 		has_regent = no
 		government_type = government_type:monarchy
@@ -583,6 +585,7 @@ dynastic.7 = {
 				is_alive = yes
 				age_in_years < 15
 				owner = root
+				NOT = { character_is_undead = yes }
 			}
 		}
 		government_type = government_type:monarchy
@@ -595,6 +598,7 @@ dynastic.7 = {
 					is_alive = yes
 					age_in_years < 15
 					owner = root
+					NOT = { character_is_undead = yes }
 				}
 				save_scope_as = target_child
 			}
