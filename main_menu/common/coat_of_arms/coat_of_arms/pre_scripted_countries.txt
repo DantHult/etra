@@ -7045,6 +7045,85 @@ A410 = { # Issariya
 			
 }
 
+A411 = { # Khaladim: the sun rising from an offering bowl
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 27 80 130 }
+	color2 = white
+	color3 = yellow
+
+	# Sunburst behind the sun
+	colored_emblem = {
+		texture = "ce_gironny_16.dds"
+		color1 = rgb { 27 80 130 }
+		color2 = rgb { 38 92 141 }
+		instance = { position = { 0.5 0.35 } scale = { 1.6 1.6 } }
+	}
+
+	# Sun
+	colored_emblem = {
+		texture = "ce_sun_radiant.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.5 0.35 } scale = { 0.6531 0.6531 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = white
+		instance = { position = { 0.5 0.35 } scale = { 0.4949 0.4949 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = blue_light
+		instance = { position = { 0.5 0.35 } scale = { 0.4437 0.4437 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_star_08.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.5 0.35 } scale = { 0.2734 0.2734 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = white
+		instance = { position = { 0.5 0.35 } scale = { 0.0768 0.0768 } }
+	}
+
+	# Offering bowl
+	colored_emblem = {
+		texture = "ce_mena_bottom_chalice.dds"
+		color1 = white
+		color2 = white
+		color3 = white
+		instance = { position = { 0.5 0.6715 } scale = { 0.7703 0.7703 } }
+	}
+
+	# Leaf frieze along the bottom
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = yellow
+		instance = { position = { 0.5 0.92 } scale = { 1 0.18 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = white
+		instance = { position = { 0.5 0.926 } scale = { 1 0.148 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_native_american_stripe_leaves.dds"
+		color1 = blue_light
+		color2 = yellow
+		instance = { position = { 0.5 0.926 } scale = { 1 1 } }
+	}
+}
+
 A412 = {
 	# Drowned Fleet
 	pattern = "pattern_solid.dds"
@@ -7230,5 +7309,105 @@ A422 = {
 		color3 = red
         instance = {    position = { 0.5 0.5 }    scale = { 1.2 1.1 }}
     }
+
+}
+
+A413 = {
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 112 4 4 } # Crimson flag field, visible through transparency.
+
+    colored_emblem = {
+        texture = "ce_etra_tiefling_border.dds"
+        color1 = rgb { 224 174 22 } # Blue marker: antique gold.
+        color2 = rgb { 188 0 6 }    # Green marker: red skin and robes.
+        color3 = rgb { 0 0 0 }     # Magenta marker: black disc and outlines.
+        instance = {
+            position = { 0.5 0.5 }
+            scale = { 1.0 1.0 }
+        }
+    }
+
+    colored_emblem = {
+        texture = "ce_etra_tiefling_center.dds"
+        color1 = rgb { 224 174 22 } # Blue marker: antique gold.
+        color2 = rgb { 188 0 6 }    # Green marker: red skin and robes.
+        color3 = rgb { 0 0 0 }     # Magenta marker: black disc and outlines.
+        instance = {
+            position = { 0.5 0.5 }
+            scale = { 1.0 1.0 }
+        }
+    }
+
+    # Independent purple preserves the four-color artwork with three-slot masks.
+    # Draw this layer after the center layer; keep its transform unchanged.
+    colored_emblem = {
+        texture = "ce_etra_tiefling_tablet.dds"
+        color1 = rgb { 75 7 88 } # Blue marker: purple tablet surface.
+        color2 = rgb { 75 7 88 }
+        color3 = rgb { 75 7 88 }
+        instance = {
+            position = { 0.5 0.5 }
+            scale = { 1.0 1.0 }
+        }
+    }
+}
+
+
+A419 = {
+	pattern="pattern_solid.dds"
+	color1=red
+	color2=yellow
+	color3=white
+	color4=white
+	colored_emblem={
+		color1=white
+		color2=white
+		color3=white
+		texture="ce_column.dds"
+		instance={
+			position={ 0.75 0.580000 }
+			scale={ 1.25 0.830000 }
+			depth=2.010000
+		}
+
+		instance={
+			position={ 0.25 0.58 }
+			scale={ 1.25 0.830000 }
+			depth=3.010000
+		}
+
+	}
+
+
+	colored_emblem={
+		color1=white
+		color2=white
+		color3=yellow
+		texture="ce_column.dds"
+		instance={
+			depth=9.010000
+			scale={ 1.5 1.0 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow
+		color2=white
+		color3=white
+		texture="ce_mena_key.dds"
+		instance={
+			position={ 0.75 0.580000 }
+			scale={ 0.25 0.70 }
+			depth=2.010000
+		}
+
+		instance={
+			position={ 0.25 0.58 }
+			scale={ -0.25 0.70 }
+			depth=3.010000
+		}
+
+	}
 
 }
