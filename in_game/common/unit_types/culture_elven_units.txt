@@ -80,7 +80,7 @@ a_elven_horsemen = {
 	upgrades_to = a_elven_cavalrymen
 
 	country_potential = {
-		culture ?= { has_culture_group = culture_group:elven_group }
+		uses_elven_cavalry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -100,7 +100,7 @@ a_elven_armored_horsemen = {
 	copy_from = a_age_1_traditions_elven_heavy_cavalry
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_cavalry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -228,7 +228,7 @@ a_elven_cavalrymen = {
 	upgrades_to = a_elven_light_lancers
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_cavalry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -248,7 +248,7 @@ a_elven_heavy_cavalrymen = {
 	copy_from = a_age_2_renaissance_elven_heavy_cavalry
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_cavalry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -322,7 +322,7 @@ a_elven_light_lancers = {
 	upgrades_to = a_elven_pistoleers
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_cavalry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -342,7 +342,7 @@ a_elven_lancers = {
 	copy_from = a_age_3_discovery_elven_heavy_cavalry
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_cavalry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -417,7 +417,7 @@ a_elven_pistoleers = {
 	upgrades_to = a_elven_hussars
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_cavalry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -433,7 +433,7 @@ a_elven_heavy_lancers = {
 	copy_from = a_age_4_reformation_elven_heavy_cavalry
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_cavalry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -509,7 +509,7 @@ a_elven_hussars = {
 	upgrades_to = a_elven_light_dragoons
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_cavalry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -525,7 +525,7 @@ a_elven_gallop_cavalry = {
 	copy_from = a_age_5_absolutism_elven_heavy_cavalry
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_cavalry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -610,7 +610,7 @@ a_elven_light_dragoons = {
 	copy_from = a_age_6_revolutions_elven_light_cavalry
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_cavalry_line = yes
 	}
 }
 
@@ -619,7 +619,7 @@ a_elven_cuirassiers = {
 	copy_from = a_age_6_revolutions_elven_heavy_cavalry
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_cavalry_line = yes
 	}
 
 	gfx_tags = { cuirassier_tag heavy_tag }

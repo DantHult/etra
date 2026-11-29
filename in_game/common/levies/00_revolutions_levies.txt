@@ -1,4 +1,31 @@
 ﻿# Unique Levies
+# Sarusthari dinosaur cavalry levies (units in unit_types/culture_sarusthari_units.txt).
+# Listed first so they win over the elven and vanilla levies below: three-horns from
+# Sarusthari nobles in any Sarusthari country, raptors from every other Sarusthari pop
+# in a Sarusthari steppe horde.
+levy_sarusthari_heavy_cavalry_6 = {
+	size = levy_generic_noble_cavalry_size
+	allowed_pop_type = nobles
+	country_allow = {
+		is_sarusthari_country = yes
+	}
+	allow = {
+		culture = culture:sarusthari_culture
+	}
+	unit = a_sarusthari_heavy_cavalry_levy_6
+}
+
+levy_sarusthari_light_cavalry_6 = {
+	size = levy_generic_infantry_size
+	country_allow = {
+		government_type = government_type:steppe_horde
+		is_sarusthari_country = yes
+	}
+	allow = {
+		culture = culture:sarusthari_culture
+	}
+	unit = a_sarusthari_light_cavalry_levy_6
+}
 
 levy_a_elven_conscripts = {
 	size = levy_generic_infantry_size

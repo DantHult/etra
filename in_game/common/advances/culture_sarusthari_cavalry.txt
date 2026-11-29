@@ -1,0 +1,81 @@
+﻿# Sarusthari dinosaur cavalry unlocks, one per age (units in unit_types/culture_sarusthari_units.txt).
+# Mirrors vanilla unlock_camel_N_advance: each unlocks the light (raptor) and heavy (three-horn)
+# unit of its age and their levies, with the same prerequisites as the camel chain.
+
+#Age of Traditions#
+unlock_sarusthari_cavalry_1_advance = {
+	age = age_1_traditions
+	potential = {
+		is_sarusthari_country = yes
+	}
+	unlock_unit = a_sarusthari_light_cavalry_1
+	unlock_levy = levy_sarusthari_light_cavalry_1
+	unlock_unit = a_sarusthari_heavy_cavalry_1
+	unlock_levy = levy_sarusthari_heavy_cavalry_1
+	requires = horse_riding_advance
+}
+
+#Age of Renaissance#
+unlock_sarusthari_cavalry_2_advance = {
+	age = age_2_renaissance
+	potential = {
+		is_sarusthari_country = yes
+	}
+	unlock_unit = a_sarusthari_light_cavalry_2
+	unlock_levy = levy_sarusthari_light_cavalry_2
+	unlock_unit = a_sarusthari_heavy_cavalry_2
+	unlock_levy = levy_sarusthari_heavy_cavalry_2
+	requires = correct_box_advance_renaissance
+}
+
+#Age of Discovery#
+unlock_sarusthari_cavalry_3_advance = {
+	age = age_3_discovery
+	potential = {
+		is_sarusthari_country = yes
+	}
+	unlock_unit = a_sarusthari_light_cavalry_3
+	unlock_levy = levy_sarusthari_light_cavalry_3
+	unlock_unit = a_sarusthari_heavy_cavalry_3
+	unlock_levy = levy_sarusthari_heavy_cavalry_3
+	requires = matchlock_gun
+}
+
+#Age of Reformation#
+unlock_sarusthari_cavalry_4_advance = {
+	age = age_4_reformation
+	potential = {
+		is_sarusthari_country = yes
+	}
+	unlock_unit = a_sarusthari_light_cavalry_4
+	unlock_levy = levy_sarusthari_light_cavalry_4
+	unlock_unit = a_sarusthari_heavy_cavalry_4
+	unlock_levy = levy_sarusthari_heavy_cavalry_4
+	requires = flintlock_gun
+}
+
+#Age of Absolutism#
+unlock_sarusthari_cavalry_5_advance = {
+	age = age_5_absolutism
+	potential = {
+		is_sarusthari_country = yes
+	}
+	unlock_unit = a_sarusthari_light_cavalry_5
+	unlock_levy = levy_sarusthari_light_cavalry_5
+	unlock_unit = a_sarusthari_heavy_cavalry_5
+	unlock_levy = levy_sarusthari_heavy_cavalry_5
+	requires = regimental_camp_advance
+}
+
+#Age of Revolutions#
+unlock_sarusthari_cavalry_6_advance = {
+	age = age_6_revolutions
+	potential = {
+		is_sarusthari_country = yes
+	}
+	unlock_unit = a_sarusthari_light_cavalry_6
+	unlock_levy = levy_sarusthari_light_cavalry_6
+	unlock_unit = a_sarusthari_heavy_cavalry_6
+	unlock_levy = levy_sarusthari_heavy_cavalry_6
+	requires = conscription_center_advance
+}

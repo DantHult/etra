@@ -4,6 +4,19 @@
 
 }
 
+# Sarusthari (steppe elves) use the generic elven tree, but all their cavalry is the
+# dinosaur line in unit_types/culture_sarusthari_units.txt.
+is_sarusthari_country = {
+	culture = culture:sarusthari_culture
+}
+
+# Elven countries that use the generic elven cavalry line (culture_elven_units.txt).
+# Add cultures here when they get a cavalry line of their own.
+uses_elven_cavalry_line = {
+	culture ?= { has_culture_group = culture_group:elven_group }
+	NOT = { is_sarusthari_country = yes }
+}
+
 # False for kindreds that use a parallel infantry/cavalry line instead of vanilla.
 # Add new culture groups here when introducing another alternate army set.
 can_use_generic_line_infantry_cavalry = {

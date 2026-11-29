@@ -7,6 +7,8 @@ sarusthari_steppe_host = {
 	potential = {
 		culture = culture:sarusthari_culture
 	}
-	army_light_cavalry_power = 0.15
+	# Heavy, not light: the Saurethii faith already boosts light cavalry (raptors),
+	# so the Black Sheep boosts the three-horns.
+	army_heavy_cavalry_power = 0.15
 	requires = typheraii_the_first_murder
 }

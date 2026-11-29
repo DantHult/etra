@@ -217,17 +217,15 @@ INJECT:a_conscripts = {
 	}
 }
 
+# Sarusthari countries field the dinosaur cavalry line instead of vanilla horse archers.
+# The vanilla horde levy (a_steppe_horde) stays open: non-Sarusthari pops in a Sarusthari
+# horde raise it, while Sarusthari pops pick the raptor levy listed before it.
 INJECT:a_steppe_horse_archers = {
 	country_potential = {
-		NOT = { has_or_had_tag = A330 }
+		NOT = { is_sarusthari_country = yes }
 	}
 }
 
-INJECT:a_steppe_horde = {
-	country_potential = {
-		NOT = { has_or_had_tag = A330 }
-	}
-}
 
 
 
@@ -371,51 +369,5 @@ a_elven_early_longbowmen = {
 	gfx_tags = { longbow_tag archer_tag light_tag }
 }
 
-a_a330_steppe_horse_archers = {
-	is_special = yes
-	category = army_light_cavalry
-	copy_from = a_age_1_traditions_light_cavalry
-	max_strength = 0.4
-	morale_damage_done = 0.2
-	initiative = 5
-	movement_speed = 1.0
-
-	combat = {
-		grasslands = 0.2
-		sparse = 0.2
-	}
-
-	maintenance_demand = a330_steppe_horse_archers_maintenance
-	construction_demand = a330_steppe_horse_archers_construction
-
-	country_potential = {
-		has_or_had_tag = A330
-	}
-
-	gfx_tags = { archer_tag light_tag }
-}
-
-a_a330_steppe_horde = {
-	is_special = yes
-	category = army_light_cavalry
-	copy_from = a_age_1_traditions_light_cavalry
-	max_strength = 0.15
-	movement_speed = 1
-	initiative = 2
-	buildable = no
-	levy = yes
-
-	combat = {
-		grasslands = 0.15
-		sparse = 0.15
-	}
-
-	maintenance_demand = a330_steppe_horse_archers_maintenance
-	construction_demand = a330_steppe_horse_archers_construction
-
-	country_potential = {
-		has_or_had_tag = A330
-	}
-
-	gfx_tags = { spear_tag light_tag }
-}
+# A330's old Three-Horn Trialed and Raptorback units are replaced by the Sarusthari
+# dinosaur cavalry line in culture_sarusthari_units.txt.

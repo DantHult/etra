@@ -1,0 +1,487 @@
+﻿# Sarusthari (steppe elves) dinosaur cavalry.
+# Replaces the generic elven cavalry line for Sarusthari countries (is_sarusthari_country;
+# the elven line uses uses_elven_cavalry_line). The rest of their army is the generic elven line.
+#
+# Structure follows vanilla camel cavalry (3_camel_units.txt): one light and one heavy unit per
+# age, a levy per tier that copies its unit, unlocked by unlock_sarusthari_cavalry_N_advance
+# (advances/culture_sarusthari_cavalry.txt). Levies are in the levy file for each age.
+#
+# Stats sit on the elven cavalry templates: half the human regiment size, the same strength.
+#   Light line: raptors (dromaeosaurs), the steppe horse-archer role. Bonuses mirror vanilla
+#               a_steppe_horse_archers, plus flanking from Age 3.
+#   Heavy line: three-horns (ceratopsians), the shock role.
+#
+# No mercenaries_per_location: these units have no location_potential, so mercenary companies
+# of them would otherwise spawn anywhere in the world.
+
+########################
+# Light line: raptors
+########################
+
+a_sarusthari_light_cavalry_1 = {
+	is_special = yes
+	buildable = yes
+	category = army_light_cavalry
+	copy_from = a_age_1_traditions_elven_light_cavalry
+	upgrades_to = a_sarusthari_light_cavalry_2
+
+	# Half of vanilla a_steppe_horse_archers (0.4); vanilla hordes get the same oversized Age 1 regiment.
+	max_strength = 0.2
+
+	morale_damage_done = 0.2
+	initiative = 3
+	movement_speed = 1.0
+
+	combat = {
+		grasslands = 0.2
+		sparse = 0.2
+		inland = 0.10
+		coastal = -0.15
+	}
+
+	country_potential = {
+		is_sarusthari_country = yes
+	}
+
+	maintenance_demand = sarusthari_raptor_early_maintenance
+	construction_demand = sarusthari_raptor_early_construction
+
+	gfx_tags = { archer_tag light_tag }
+}
+
+a_sarusthari_light_cavalry_levy_1 = {
+	category = army_light_cavalry
+	copy_from = a_sarusthari_light_cavalry_1
+	upgrades_to = a_sarusthari_light_cavalry_levy_2
+	buildable = no
+	levy = yes
+	gfx_tags = { archer_tag light_tag }
+}
+
+a_sarusthari_light_cavalry_2 = {
+	is_special = yes
+	buildable = yes
+	category = army_light_cavalry
+	copy_from = a_age_2_renaissance_elven_light_cavalry
+	upgrades_to = a_sarusthari_light_cavalry_3
+
+	morale_damage_done = 0.2
+	initiative = 3
+	movement_speed = 1.0
+
+	combat = {
+		grasslands = 0.2
+		sparse = 0.2
+		inland = 0.10
+		coastal = -0.15
+	}
+
+	country_potential = {
+		is_sarusthari_country = yes
+	}
+
+	maintenance_demand = sarusthari_raptor_early_maintenance
+	construction_demand = sarusthari_raptor_early_construction
+
+	gfx_tags = { archer_tag light_tag }
+}
+
+a_sarusthari_light_cavalry_levy_2 = {
+	category = army_light_cavalry
+	copy_from = a_sarusthari_light_cavalry_2
+	upgrades_to = a_sarusthari_light_cavalry_levy_3
+	buildable = no
+	levy = yes
+	gfx_tags = { archer_tag light_tag }
+}
+
+a_sarusthari_light_cavalry_3 = {
+	is_special = yes
+	buildable = yes
+	category = army_light_cavalry
+	copy_from = a_age_3_discovery_elven_light_cavalry
+	upgrades_to = a_sarusthari_light_cavalry_4
+
+	morale_damage_done = 0.2
+	initiative = 3
+	movement_speed = 1.0
+	flanking_ability = 0.10
+
+	combat = {
+		grasslands = 0.2
+		sparse = 0.2
+		inland = 0.10
+		coastal = -0.15
+	}
+
+	country_potential = {
+		is_sarusthari_country = yes
+	}
+
+	maintenance_demand = sarusthari_raptor_early_maintenance
+	construction_demand = sarusthari_raptor_early_construction
+
+	gfx_tags = { spear_tag medium_tag }
+}
+
+a_sarusthari_light_cavalry_levy_3 = {
+	category = army_light_cavalry
+	copy_from = a_sarusthari_light_cavalry_3
+	upgrades_to = a_sarusthari_light_cavalry_levy_4
+	buildable = no
+	levy = yes
+	gfx_tags = { spear_tag medium_tag }
+}
+
+a_sarusthari_light_cavalry_4 = {
+	is_special = yes
+	buildable = yes
+	category = army_light_cavalry
+	copy_from = a_age_4_reformation_elven_light_cavalry
+	upgrades_to = a_sarusthari_light_cavalry_5
+
+	morale_damage_done = 0.2
+	initiative = 3
+	movement_speed = 1.0
+	flanking_ability = 0.10
+
+	combat = {
+		grasslands = 0.2
+		sparse = 0.2
+		inland = 0.10
+		coastal = -0.15
+	}
+
+	country_potential = {
+		is_sarusthari_country = yes
+	}
+
+	maintenance_demand = sarusthari_raptor_late_maintenance
+	construction_demand = sarusthari_raptor_late_construction
+
+	gfx_tags = { pistol_tag medium_tag }
+}
+
+a_sarusthari_light_cavalry_levy_4 = {
+	category = army_light_cavalry
+	copy_from = a_sarusthari_light_cavalry_4
+	upgrades_to = a_sarusthari_light_cavalry_levy_5
+	buildable = no
+	levy = yes
+	gfx_tags = { pistol_tag medium_tag }
+}
+
+a_sarusthari_light_cavalry_5 = {
+	is_special = yes
+	buildable = yes
+	category = army_light_cavalry
+	copy_from = a_age_5_absolutism_elven_light_cavalry
+	upgrades_to = a_sarusthari_light_cavalry_6
+
+	morale_damage_done = 0.2
+	initiative = 3
+	movement_speed = 1.0
+	flanking_ability = 0.15
+
+	combat = {
+		grasslands = 0.2
+		sparse = 0.2
+		inland = 0.10
+		coastal = -0.15
+	}
+
+	country_potential = {
+		is_sarusthari_country = yes
+	}
+
+	maintenance_demand = sarusthari_raptor_late_maintenance
+	construction_demand = sarusthari_raptor_late_construction
+
+	gfx_tags = { medium_tag }
+}
+
+a_sarusthari_light_cavalry_levy_5 = {
+	category = army_light_cavalry
+	copy_from = a_sarusthari_light_cavalry_5
+	upgrades_to = a_sarusthari_light_cavalry_levy_6
+	buildable = no
+	levy = yes
+	gfx_tags = { medium_tag }
+}
+
+a_sarusthari_light_cavalry_6 = {
+	is_special = yes
+	buildable = yes
+	category = army_light_cavalry
+	copy_from = a_age_6_revolutions_elven_light_cavalry
+
+	morale_damage_done = 0.2
+	initiative = 3
+	movement_speed = 1.0
+	flanking_ability = 0.20
+
+	combat = {
+		grasslands = 0.2
+		sparse = 0.2
+		inland = 0.10
+		coastal = -0.15
+	}
+
+	country_potential = {
+		is_sarusthari_country = yes
+	}
+
+	maintenance_demand = sarusthari_raptor_late_maintenance
+	construction_demand = sarusthari_raptor_late_construction
+
+	gfx_tags = { medium_tag }
+}
+
+a_sarusthari_light_cavalry_levy_6 = {
+	category = army_light_cavalry
+	copy_from = a_sarusthari_light_cavalry_6
+	buildable = no
+	levy = yes
+	gfx_tags = { medium_tag }
+}
+
+########################
+# Heavy line: three-horns
+########################
+# The combat blocks restate the base heavy-cavalry terrain penalties (jungle, wetlands,
+# mountains, river) in case a unit's own combat block replaces the inherited one.
+
+a_sarusthari_heavy_cavalry_1 = {
+	is_special = yes
+	buildable = yes
+	category = army_heavy_cavalry
+	copy_from = a_age_1_traditions_elven_heavy_cavalry
+	upgrades_to = a_sarusthari_heavy_cavalry_2
+
+	strength_damage_done = 0.10
+	morale_damage_taken = -0.10
+
+	combat = {
+		grasslands = 0.10
+		forest = -0.10
+		woods = -0.05
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		river = -0.10
+	}
+
+	country_potential = {
+		is_sarusthari_country = yes
+	}
+
+	maintenance_demand = sarusthari_three_horn_early_maintenance
+	construction_demand = sarusthari_three_horn_early_construction
+
+	gfx_tags = { heavy_tag }
+}
+
+a_sarusthari_heavy_cavalry_levy_1 = {
+	category = army_heavy_cavalry
+	copy_from = a_sarusthari_heavy_cavalry_1
+	upgrades_to = a_sarusthari_heavy_cavalry_levy_2
+	buildable = no
+	levy = yes
+	gfx_tags = { heavy_tag }
+}
+
+a_sarusthari_heavy_cavalry_2 = {
+	is_special = yes
+	buildable = yes
+	category = army_heavy_cavalry
+	copy_from = a_age_2_renaissance_elven_heavy_cavalry
+	upgrades_to = a_sarusthari_heavy_cavalry_3
+
+	strength_damage_done = 0.10
+	morale_damage_taken = -0.10
+
+	combat = {
+		grasslands = 0.10
+		forest = -0.10
+		woods = -0.05
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		river = -0.10
+	}
+
+	country_potential = {
+		is_sarusthari_country = yes
+	}
+
+	maintenance_demand = sarusthari_three_horn_early_maintenance
+	construction_demand = sarusthari_three_horn_early_construction
+
+	gfx_tags = { heavy_tag }
+}
+
+a_sarusthari_heavy_cavalry_levy_2 = {
+	category = army_heavy_cavalry
+	copy_from = a_sarusthari_heavy_cavalry_2
+	upgrades_to = a_sarusthari_heavy_cavalry_levy_3
+	buildable = no
+	levy = yes
+	gfx_tags = { heavy_tag }
+}
+
+a_sarusthari_heavy_cavalry_3 = {
+	is_special = yes
+	buildable = yes
+	category = army_heavy_cavalry
+	copy_from = a_age_3_discovery_elven_heavy_cavalry
+	upgrades_to = a_sarusthari_heavy_cavalry_4
+
+	strength_damage_done = 0.10
+	morale_damage_taken = -0.10
+
+	combat = {
+		grasslands = 0.10
+		forest = -0.10
+		woods = -0.05
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		river = -0.10
+	}
+
+	country_potential = {
+		is_sarusthari_country = yes
+	}
+
+	maintenance_demand = sarusthari_three_horn_early_maintenance
+	construction_demand = sarusthari_three_horn_early_construction
+
+	gfx_tags = { spear_tag heavy_tag }
+}
+
+a_sarusthari_heavy_cavalry_levy_3 = {
+	category = army_heavy_cavalry
+	copy_from = a_sarusthari_heavy_cavalry_3
+	upgrades_to = a_sarusthari_heavy_cavalry_levy_4
+	buildable = no
+	levy = yes
+	gfx_tags = { spear_tag heavy_tag }
+}
+
+a_sarusthari_heavy_cavalry_4 = {
+	is_special = yes
+	buildable = yes
+	category = army_heavy_cavalry
+	copy_from = a_age_4_reformation_elven_heavy_cavalry
+	upgrades_to = a_sarusthari_heavy_cavalry_5
+
+	strength_damage_done = 0.10
+	morale_damage_taken = -0.10
+	strength_damage_taken = -0.05
+
+	combat = {
+		grasslands = 0.10
+		forest = -0.10
+		woods = -0.05
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		river = -0.10
+	}
+
+	country_potential = {
+		is_sarusthari_country = yes
+	}
+
+	maintenance_demand = sarusthari_three_horn_late_maintenance
+	construction_demand = sarusthari_three_horn_late_construction
+
+	gfx_tags = { spear_tag heavy_tag }
+}
+
+a_sarusthari_heavy_cavalry_levy_4 = {
+	category = army_heavy_cavalry
+	copy_from = a_sarusthari_heavy_cavalry_4
+	upgrades_to = a_sarusthari_heavy_cavalry_levy_5
+	buildable = no
+	levy = yes
+	gfx_tags = { spear_tag heavy_tag }
+}
+
+a_sarusthari_heavy_cavalry_5 = {
+	is_special = yes
+	buildable = yes
+	category = army_heavy_cavalry
+	copy_from = a_age_5_absolutism_elven_heavy_cavalry
+	upgrades_to = a_sarusthari_heavy_cavalry_6
+
+	strength_damage_done = 0.10
+	morale_damage_taken = -0.10
+	strength_damage_taken = -0.05
+
+	combat = {
+		grasslands = 0.10
+		forest = -0.10
+		woods = -0.05
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		river = -0.10
+	}
+
+	country_potential = {
+		is_sarusthari_country = yes
+	}
+
+	maintenance_demand = sarusthari_three_horn_late_maintenance
+	construction_demand = sarusthari_three_horn_late_construction
+
+	gfx_tags = { heavy_tag }
+}
+
+a_sarusthari_heavy_cavalry_levy_5 = {
+	category = army_heavy_cavalry
+	copy_from = a_sarusthari_heavy_cavalry_5
+	upgrades_to = a_sarusthari_heavy_cavalry_levy_6
+	buildable = no
+	levy = yes
+	gfx_tags = { heavy_tag }
+}
+
+a_sarusthari_heavy_cavalry_6 = {
+	is_special = yes
+	buildable = yes
+	category = army_heavy_cavalry
+	copy_from = a_age_6_revolutions_elven_heavy_cavalry
+
+	strength_damage_done = 0.10
+	morale_damage_taken = -0.10
+	strength_damage_taken = -0.05
+
+	combat = {
+		grasslands = 0.10
+		forest = -0.10
+		woods = -0.05
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		river = -0.10
+	}
+
+	country_potential = {
+		is_sarusthari_country = yes
+	}
+
+	maintenance_demand = sarusthari_three_horn_late_maintenance
+	construction_demand = sarusthari_three_horn_late_construction
+
+	gfx_tags = { cuirassier_tag heavy_tag }
+}
+
+a_sarusthari_heavy_cavalry_levy_6 = {
+	category = army_heavy_cavalry
+	copy_from = a_sarusthari_heavy_cavalry_6
+	buildable = no
+	levy = yes
+	gfx_tags = { cuirassier_tag heavy_tag }
+}
