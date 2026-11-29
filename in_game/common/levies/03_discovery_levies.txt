@@ -27,6 +27,16 @@ levy_sarusthari_light_cavalry_3 = {
 	unit = a_sarusthari_light_cavalry_levy_3
 }
 
+# Listed above the generic elven peasant-tier levy so Vexvec peasants raise Gloom Stalkers.
+levy_a_a331_gloom_stalker_3 = {
+	size = levy_generic_infantry_size
+	allowed_pop_type = peasants
+	country_allow = {
+		has_or_had_tag = A331
+	}
+	unit = a_a331_gloom_stalker_3
+}
+
 levy_a_elven_matchlock_levy = {
 	size = levy_generic_infantry_size
 	unit = a_elven_matchlock_levy
@@ -79,27 +89,6 @@ levy_a_moran_matchlock_levy = {
 
 }
 
-
-levy_a_a331_gloom_stalker_3 = {
-	size = levy_generic_infantry_size
-	allowed_pop_type = peasants
-	country_allow = {
-		has_or_had_tag = A331
-	}
-	unit = a_a331_gloom_stalker_3
-}
-
-levy_a_elven_late_longbowmen = {
-	size = levy_generic_infantry_size
-	allowed_pop_type = peasants
-	country_allow = {
-		NOT = { has_or_had_tag = A331 }
-	}
-	allow = {
-		culture = { has_culture_group = culture_group:elven_group }
-	}
-	unit = a_elven_late_longbowmen
-}
 
 levy_a_late_longbowmen = {
 	size = levy_generic_infantry_size

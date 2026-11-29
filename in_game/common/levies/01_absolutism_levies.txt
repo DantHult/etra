@@ -112,6 +112,16 @@ levy_a_militiamen = {
 	allowed_pop_type = burghers
 }
 
+# Elven-scaled provincial cavalry for elven noble pops (unlocked with levy_provincial_cavalry).
+levy_elven_provincial_cavalry = {
+	size = levy_generic_noble_cavalry_size
+	allowed_pop_type = nobles
+	allow = {
+		culture = { has_culture_group = culture_group:elven_group }
+	}
+	unit = a_elven_provincial_cavalry
+}
+
 levy_provincial_cavalry = {
 	size = levy_generic_noble_cavalry_size
 	

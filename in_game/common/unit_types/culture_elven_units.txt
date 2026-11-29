@@ -561,6 +561,44 @@ a_elven_sharpshooters = {
 	color = unit_rifle_green
 }
 
+# Elven-scaled copy of vanilla a_experimental_riflemen (unlocked by elven_experimental_riflemen)
+a_elven_experimental_riflemen = {
+	category = army_light_infantry
+	copy_from = a_age_6_revolutions_elven_light_infantry
+	is_special = yes
+	buildable = yes
+
+	maintenance_demand = rifle_infantry_maintenance
+	construction_demand = rifle_infantry_construction
+
+	initiative = 5
+	flanking_ability = 0.25
+
+	country_potential = {
+		culture ?= { has_culture_group = culture_group:elven_group }
+	}
+
+	limit = {
+		value = {
+			value = 10
+			desc = "SUBUNIT_LIMIT_MAX"
+		}
+		multiply = {
+			value = societal_value:quality_vs_quantity
+			multiply = -1
+			multiply = 0.01
+			desc = "SUBUNIT_LIMIT_SCALE_WITH_QUALITY"
+		}
+		min = {
+			value = 1
+			desc = "SUBUNIT_LIMIT_MIN"
+		}
+	}
+
+	gfx_tags = { rifle_tag medium_tag }
+	color = unit_rifle_green
+}
+
 a_elven_fusiliers = {
 	category = army_heavy_infantry
 	copy_from = a_age_6_revolutions_elven_heavy_infantry
@@ -626,4 +664,69 @@ a_elven_cuirassiers = {
 
 	maintenance_demand = heavy_cavalry_maintenance
 	construction_demand = heavy_cavalry_construction
+}
+
+########################
+# Noble cavalry levies
+########################
+# Elven-scaled copies of vanilla a_mailed_knights, a_noble_cavalry and a_provincial_cavalry.
+# Raised from elven noble pops (levies are pop-scoped), so elven nobles no longer raise
+# human-sized horse levies. Sarusthari nobles in Sarusthari countries raise three-horn
+# levies instead, which are listed first in each levy file.
+
+a_elven_mailed_knights = {
+	category = army_heavy_cavalry
+	copy_from = a_age_1_traditions_elven_heavy_cavalry
+
+	strength_damage_taken = -0.25
+	morale_damage_taken = -0.25
+
+	buildable = no
+	levy = yes
+
+	combat = {
+		grasslands = 0.10
+		wetlands = -0.10
+	}
+
+	gfx_tags = { heavy_tag }
+}
+
+a_elven_noble_cavalry = {
+	category = army_heavy_cavalry
+	copy_from = a_age_1_traditions_elven_heavy_cavalry
+
+	strength_damage_taken = -0.1
+	morale_damage_taken = -0.25
+
+	buildable = no
+	levy = yes
+
+	combat = {
+		grasslands = 0.10
+		wetlands = -0.10
+	}
+
+	gfx_tags = { medium_tag }
+}
+
+a_elven_provincial_cavalry = {
+	category = army_heavy_cavalry
+	copy_from = a_age_5_absolutism_elven_heavy_cavalry
+
+	strength_damage_taken = -0.25
+	morale_damage_taken = -0.25
+
+	buildable = no
+	levy = yes
+
+	maintenance_demand = heavy_cavalry_maintenance
+	construction_demand = heavy_cavalry_construction
+
+	combat = {
+		grasslands = 0.10
+		wetlands = -0.10
+	}
+
+	gfx_tags = { heavy_tag }
 }

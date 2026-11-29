@@ -20,19 +20,6 @@ elven_discipline = {
 	requires = feudalism_advance
 }
 
-unlock_elven_early_longbowmen_advance = {
-	age = age_1_traditions
-	icon = glorious_arms
-	requires = city_building_advance
-	potential = {
-		NOT = { has_or_had_tag = A331 }
-	}
-	unlock_levy = levy_a_elven_early_longbowmen
-	#unlock_estate_privilege = peasants_yeomanry
-}
-
-
-
 #Age of renaissance#
 elven_metal_movable_type = {
 	age = age_2_renaissance
@@ -42,16 +29,6 @@ elven_metal_movable_type = {
 	}
 	global_monthly_literacy = 0.01
 	requires = construction_speed_renaissance
-}
-
-unlock_elven_longbowmen_advance = {
-	age = age_2_renaissance
-	icon = glorious_arms
-	requires = unlock_men_at_arms_advance
-	potential = {
-		NOT = { has_or_had_tag = A331 }
-	}
-	unlock_levy = levy_a_elven_longbowmen
 }
 
 #Age of discovery#
@@ -64,16 +41,6 @@ elven_grand_code = {
 	country_cabinet_efficiency = 0.1
 	requires = regulate_court_procedures
 }
-unlock_elven_late_longbowmen_advance = {
-	age = age_3_discovery
-	icon = pike_square
-	requires = unlock_halberdiers_advance
-	potential = {
-		NOT = { has_or_had_tag = A331 }
-	}
-	unlock_levy = levy_a_elven_late_longbowmen
-}
-
 unlock_lutin_bladesinger_advance = {
 	age = age_3_discovery
 	icon = pike_square
@@ -120,5 +87,5 @@ elven_experimental_riflemen = {
 		NOT = { has_or_had_tag = A331 }
 	}
 	
-	unlock_unit = a_experimental_riflemen
+	unlock_unit = a_elven_experimental_riflemen
 }

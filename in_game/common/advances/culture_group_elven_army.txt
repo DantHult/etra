@@ -139,3 +139,21 @@ INJECT:unlock_light_dragoons_advance = {
 INJECT:unlock_cuirassiers_advance = {
 	unlock_unit = a_elven_cuirassiers
 }
+
+######################
+# Noble cavalry levies
+######################
+# Elven-scaled noble levies, unlocked alongside their vanilla counterparts.
+# Recruitment is gated by the levies' pop culture check (elven nobles only).
+
+INJECT:noble_knights = {
+	unlock_levy = levy_elven_mailed_knights
+}
+
+INJECT:horse_riding_advance = {
+	unlock_levy = levy_elven_noble_cavalry
+}
+
+INJECT:noble_resilience = {
+	unlock_levy = levy_elven_provincial_cavalry
+}

@@ -122,18 +122,6 @@ levy_a_a331_gloom_stalker = {
 	unit = a_a331_gloom_stalker
 }
 
-levy_a_elven_early_longbowmen = {
-	size = levy_generic_infantry_size
-	allowed_pop_type = peasants
-	country_allow = {
-		NOT = { has_or_had_tag = A331 }
-	}
-	allow = {
-		culture = { has_culture_group = culture_group:elven_group }
-	}
-	unit = a_elven_early_longbowmen
-}
-
 levy_a_early_longbowmen = {
 	size = levy_generic_infantry_size
 	
@@ -243,6 +231,26 @@ levy_a_almogavars = {
 
 
 # Default Levies
+
+# Elven-scaled mailed knights for elven noble pops (unlocked with levy_mailed_knights).
+levy_elven_mailed_knights = {
+	size = levy_generic_noble_cavalry_size
+	allowed_pop_type = nobles
+	allow = {
+		culture = { has_culture_group = culture_group:elven_group }
+	}
+	unit = a_elven_mailed_knights
+}
+
+# Elven-scaled noble cavalry for elven noble pops (unlocked with levy_noble_cavalry).
+levy_elven_noble_cavalry = {
+	size = levy_generic_noble_cavalry_size
+	allowed_pop_type = nobles
+	allow = {
+		culture = { has_culture_group = culture_group:elven_group }
+	}
+	unit = a_elven_noble_cavalry
+}
 
 levy_mailed_knights = {
 	size = levy_generic_noble_cavalry_size

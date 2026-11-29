@@ -369,7 +369,7 @@ a_age_1_traditions_elven_light_cavalry = {
 	hide = yes
 	buildable = no
 	max_strength = 0.1
-	combat_power = 8
+	combat_power = 5.2
 	
 	age = "age_1_traditions"
 }
@@ -380,7 +380,7 @@ a_age_1_traditions_elven_heavy_cavalry = {
 	hide = yes
 	buildable = no
 	max_strength = 0.1
-	combat_power = 8
+	combat_power = 5.2
 	age = "age_1_traditions"
 }
 
@@ -408,7 +408,7 @@ a_age_2_renaissance_elven_light_cavalry = {
 	hide = yes
 	buildable = no
 	max_strength = 0.2
-	combat_power = 8
+	combat_power = 5.2
 }
 
 a_age_2_renaissance_elven_heavy_cavalry = {
@@ -417,7 +417,7 @@ a_age_2_renaissance_elven_heavy_cavalry = {
 	hide = yes
 	buildable = no
 	max_strength = 0.2
-	combat_power = 8
+	combat_power = 5.2
 }
 
 a_age_3_discovery_elven_light_infantry = {
@@ -444,7 +444,7 @@ a_age_3_discovery_elven_light_cavalry = {
 	hide = yes
 	buildable = no
 	max_strength = 0.3
-	combat_power = 8
+	combat_power = 5.2
 }
 
 a_age_3_discovery_elven_heavy_cavalry = {
@@ -453,7 +453,7 @@ a_age_3_discovery_elven_heavy_cavalry = {
 	hide = yes
 	buildable = no
 	max_strength = 0.3
-	combat_power = 8
+	combat_power = 5.2
 }
 
 a_age_4_reformation_elven_light_infantry = {
@@ -480,7 +480,7 @@ a_age_4_reformation_elven_light_cavalry = {
 	hide = yes
 	buildable = no
 	max_strength = 0.4
-	combat_power = 8
+	combat_power = 5.7
 }
 
 a_age_4_reformation_elven_heavy_cavalry = {
@@ -489,7 +489,7 @@ a_age_4_reformation_elven_heavy_cavalry = {
 	hide = yes
 	buildable = no
 	max_strength = 0.4
-	combat_power = 8
+	combat_power = 5.7
 }
 
 a_age_5_absolutism_elven_light_infantry = {
@@ -516,7 +516,7 @@ a_age_5_absolutism_elven_light_cavalry = {
 	hide = yes
 	buildable = no
 	max_strength = 0.5
-	combat_power = 8
+	combat_power = 6.5
 }
 
 a_age_5_absolutism_elven_heavy_cavalry = {
@@ -525,7 +525,7 @@ a_age_5_absolutism_elven_heavy_cavalry = {
 	hide = yes
 	buildable = no
 	max_strength = 0.5
-	combat_power = 8
+	combat_power = 6.5
 }
 
 a_age_6_revolutions_elven_light_infantry = {
@@ -552,7 +552,7 @@ a_age_6_revolutions_elven_light_cavalry = {
 	hide = yes
 	buildable = no
 	max_strength = 0.6
-	combat_power = 8
+	combat_power = 6.5
 }
 
 a_age_6_revolutions_elven_heavy_cavalry = {
@@ -561,7 +561,7 @@ a_age_6_revolutions_elven_heavy_cavalry = {
 	hide = yes
 	buildable = no
 	max_strength = 0.6
-	combat_power = 8
+	combat_power = 6.5
 }
 
 ##################################################

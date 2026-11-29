@@ -1,9 +1,9 @@
-﻿# Vexvec (A331): Gloom Stalker — replaces elven longbow levy line; excels in subterranean terrain
+﻿# Vexvec (A331): Gloom Stalker — Vexvec's own archer levy line; excels in subterranean terrain
 
 a_a331_gloom_stalker = {
 	is_special = yes
 	category = army_light_infantry
-	copy_from = a_age_1_traditions_light_infantry
+	copy_from = a_age_1_traditions_elven_light_infantry
 	upgrades_to = a_a331_gloom_stalker_2
 
 	initiative = 4
@@ -33,7 +33,7 @@ a_a331_gloom_stalker = {
 a_a331_gloom_stalker_2 = {
 	is_special = yes
 	category = army_light_infantry
-	copy_from = a_age_2_renaissance_light_infantry
+	copy_from = a_age_2_renaissance_elven_light_infantry
 	upgrades_to = a_a331_gloom_stalker_3
 
 	initiative = 4
@@ -64,7 +64,7 @@ a_a331_gloom_stalker_2 = {
 a_a331_gloom_stalker_3 = {
 	is_special = yes
 	category = army_light_infantry
-	copy_from = a_age_3_discovery_light_infantry
+	copy_from = a_age_3_discovery_elven_light_infantry
 	upgrades_to = a_a331_gloom_stalker_4
 
 	initiative = 4
@@ -95,7 +95,7 @@ a_a331_gloom_stalker_3 = {
 a_a331_gloom_stalker_4 = {
 	is_special = yes
 	category = army_light_infantry
-	copy_from = a_age_4_reformation_light_infantry
+	copy_from = a_age_4_reformation_elven_light_infantry
 	upgrades_to = a_a331_gloom_stalker_5
 
 	combat = {
@@ -118,7 +118,7 @@ a_a331_gloom_stalker_4 = {
 a_a331_gloom_stalker_5 = {
 	is_special = yes
 	category = army_light_infantry
-	copy_from = a_age_5_absolutism_light_infantry
+	copy_from = a_age_5_absolutism_elven_light_infantry
 	upgrades_to = a_a331_gloom_stalker_6
 
 	combat = {
@@ -142,7 +142,7 @@ a_a331_gloom_stalker_5 = {
 a_a331_gloom_stalker_6 = {
 	is_special = yes
 	category = army_light_infantry
-	copy_from = a_age_6_revolutions_light_infantry
+	copy_from = a_age_6_revolutions_elven_light_infantry
 	buildable = yes
 
 	initiative = 5
@@ -186,20 +186,3 @@ a_a331_gloom_stalker_6 = {
 	color = unit_rifle_green
 }
 
-INJECT:a_elven_early_longbowmen = {
-	country_potential = {
-		NOT = { has_or_had_tag = A331 }
-	}
-}
-
-INJECT:a_elven_longbowmen = {
-	country_potential = {
-		NOT = { has_or_had_tag = A331 }
-	}
-}
-
-INJECT:a_elven_late_longbowmen = {
-	country_potential = {
-		NOT = { has_or_had_tag = A331 }
-	}
-}

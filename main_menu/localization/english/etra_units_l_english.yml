@@ -74,15 +74,6 @@
  a_moran_conscripts: "Conscripti"
  a_moran_conscripts_desc: ""
 
- a_elven_early_longbowmen: "Elven Warbows"
- a_elven_early_longbowmen_desc: "The yew warbow gained prominence during the Sorrowmarch campaigns when elven archers discovered that the longer draw, enabled by their lankier frames and the simple fact that they had decades to build the necessary muscle memory, could punch bodkin points through plate at ranges that shocked everyone involved, including the archers. The bows are miserable to use: they require a pull weight that leaves your shoulders aching for days when you're learning, and even experienced bowmen develop a characteristic lean to their draw-side. But they work, and now every levy from Caer Sídhil to the Thornwood marks trains with them, badly, once a week after church."
-
- a_elven_longbowmen: "Elven Longbowmen"
- a_elven_longbowmen_desc: "Longbowmen aren't simply archers with bigger bows, they're the ones who survived twenty years of training without ruining their shoulders or getting bored enough to quit. The warbow demands a specific kind of patience: you spend your youth learning to draw, your middle years learning to aim while drawn, and your later years learning to do both while some bastard is charging at you with a poleaxe. Most washouts happen around year seven, when people realize they're dedicating their entire adolescence to becoming very good at one specific thing. Those who remain form the spine of elven archery companies, distinguished less by supernatural grace than by the calluses on their fingers and the fact that they can put six arrows in the air before the first one lands."
-
- a_elven_late_longbowmen: "Reformed Elven Longbowmen"
- a_elven_late_longbowmen_desc: "The reforms were mostly about admitting that individual heroism is less useful than disciplined volleys. Operating in timed rotations, first rank draws while second rank looses while third rank nocks, creating a rhythm of falling arrows that doesn't stop until someone calls halt or the ammunition runs out. Small changes in quiver placement, standardized arrow fletching, and captains who actually understand geometry mean the arrows now fall where they're supposed to instead of wherever the gods feel like putting them. It's not revolutionary, just the culmination of several generations figuring out that coordination beats enthusiasm. Heavy cavalry still breaks through sometimes, but they have to eat considerably more arrows doing it."
-
  a_a331_gloom_stalker: "Early Gloom Stalker"
  a_a331_gloom_stalker_desc: "In the black galleries beneath Auerine, Darothari scouts learned to fight where sunlight never reaches and sound carries strangely. The Gloom Stalkers move through cavern networks with chalked routes and whispered signals, loosing barbed shafts from shadowed alcoves before melting back into the dark. Surface armies stumble in the underdark; these archers were raised in it."
 
@@ -514,6 +505,14 @@
 
  a_elven_sharpshooters: "Elven Sharpshooters"
  a_elven_sharpshooters_desc: "Elite riflemen selected for marksmanship and independent fire."
+ a_elven_experimental_riflemen: "Elven Experimental Riflemen"
+ a_elven_experimental_riflemen_desc: "$elven_experimental_riflemen_desc$"
+ a_elven_mailed_knights: "Elven Mailed Knights"
+ a_elven_mailed_knights_desc: "$a_mailed_knights_desc$"
+ a_elven_noble_cavalry: "Elven Noble Cavalry"
+ a_elven_noble_cavalry_desc: "$a_noble_cavalry_desc$"
+ a_elven_provincial_cavalry: "Elven Provincial Cavalry"
+ a_elven_provincial_cavalry_desc: "$a_provincial_cavalry_desc$"
  a_elven_fusiliers: "Elven Fusiliers"
  a_elven_fusiliers_desc: "Line infantry of the Revolutionary age, the final heavy foot of the elven progression."
  a_elven_grenadiers: "Elven Grenadiers"

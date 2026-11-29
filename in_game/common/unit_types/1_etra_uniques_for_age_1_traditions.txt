@@ -348,26 +348,5 @@ a_accensi_levy = {
 	}
 }
 
-a_elven_early_longbowmen = {
-	is_special = yes
-	category = army_light_infantry
-	copy_from = a_age_1_traditions_light_infantry
-	upgrades_to = a_elven_longbowmen
-
-	initiative = 4
-	buildable = no
-	levy = yes
-
-	maintenance_demand = archer_infantry_maintenance
-	construction_demand = archer_infantry_construction
-
-	mercenaries_per_location = {
-		pop_type = peasants
-		multiply = 0.01
-	}
-
-	gfx_tags = { longbow_tag archer_tag light_tag }
-}
-
 # A330's old Three-Horn Trialed and Raptorback units are replaced by the Sarusthari
 # dinosaur cavalry line in culture_sarusthari_units.txt.
