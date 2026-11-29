@@ -35,7 +35,7 @@
 INJECT:legal_code_law = {
 	lux_aeterna = {
 		potential = {
-			tag = A01
+			has_or_had_tag = A01 # 'tag' errored when the law list was checked without a country
 		}
 		country_modifier = {
 			monthly_towards_centralization = societal_value_monthly_move

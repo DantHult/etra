@@ -2454,6 +2454,11 @@ A376 = { #Lenene
 
 }
 
+A377 = { #Reunited Kingdom - Typheraii formable (A377_f); colour matches map_A377
+	color = rgb { 255 177 52 }
+	culture_definition = hyriovari_culture
+	religion_definition = manyfold
+}
 
 A378 = { #Iboros placeholder - northwest highlands
 	color = rgb { 204 102 0 }

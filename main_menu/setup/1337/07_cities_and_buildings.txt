@@ -185,7 +185,8 @@ locations = {
 	etra1632 = { rank = town 		town_setup	 = maghreb_town }
 	
 	#maitha
-	etra1842 = { rank = city 	town_setup	 = damascus_city }	
+	etra1846 = { rank = city 	town_setup	 = levant_city }	
+	etra2062 = { rank = city 	town_setup	 = levant_city }	
 	etra1841 = { rank = city 	town_setup	 = levant_city }
 	etra2107 = { rank = city 	town_setup	 = levant_city }
 	etra1919 = { rank = city 	town_setup	 = baghdad_city }
@@ -196,6 +197,8 @@ locations = {
 	etra2218 = { rank = city town_setup = tabriz_city }
 	etra2205 = { rank = city town_setup = levant_city }
 	etra2257 = { rank = town town_setup = anatolian_town }
+	etra1950 = { rank = town town_setup = anatolian_town }
+	etra2057 = { rank = town town_setup = anatolian_town }
 
 	# Issarsiya frost heartland. One city and one town, as in the nine-location capitals alkanbren and freehold5.
 	etra2038 = { rank = city town_setup = russian_city }
