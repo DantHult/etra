@@ -14,6 +14,7 @@
 		yearly_flavor_tak_exile_host_pulse # owns etra1513 after Izem fall / founding host
 		yearly_flavor_tak_a409_pulse    # A409 embassy to Iborros (Massin's death fires from on_ruler_death_delayed)
 		yearly_hre_circle_leader_pulse # Circle Leaders for the HRE
+		etra_race_modifiers_yearly_pulse # race share tiers on the country's own locations
 		#yearly_flavor_pol_union_pulse   # in_union_with = c:POL
 		#yearly_flavor_cop_pulse         # Copernicus date window (>= 1520)
 		#yearly_infidel_holds_rome_pulse # catholic + non-Christian owns Rome
@@ -961,5 +962,16 @@ yearly_hre_circle_leader_pulse = {
 
 	events = {
 		imperial_circles.2
+	}
+}
+
+# Race share tiers (majority / large_minority / minority, etra_races.txt) for the country's
+# own locations. Replaces the old four-yearly world-wide refresh (races_event.1). The update
+# only adds or removes a modifier when a location's tier changes.
+etra_race_modifiers_yearly_pulse = {
+	effect = {
+		every_owned_location = {
+			etra_update_location_race_modifiers = yes
+		}
 	}
 }
