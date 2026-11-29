@@ -8,7 +8,7 @@
 		global_var:timur_character = { is_alive = yes }
 	}	
 	can_end = {
-		rise_of_timur_end_conditions = yes
+		always = no # etra: was rise_of_timur_end_conditions = yes, a 1.4.9-removed scripted trigger; this situation can't start on Etra's map
 	}	
 	visible = {
 		OR = {

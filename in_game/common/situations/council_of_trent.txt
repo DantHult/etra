@@ -17,7 +17,7 @@
 	}
 	can_end = {
 		OR = {
-			council_of_trent_end_trigger = yes
+			always = no # etra: was council_of_trent_end_trigger = yes, a 1.4.9-removed scripted trigger; this situation can't start on Etra's map
 			NOT = {
 				exists = international_organization:catholic_church
 			}

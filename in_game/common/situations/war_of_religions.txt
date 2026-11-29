@@ -28,7 +28,7 @@
 	}
 	
 	can_end = { #War never changes but it does need to end
-		war_of_religions_end_trigger = yes
+		always = no # etra: was war_of_religions_end_trigger = yes, a 1.4.9-removed scripted trigger; this situation can't start on Etra's map
 	}
 	visible = {
 		has_presence_in = continent:europe

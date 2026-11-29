@@ -9,7 +9,7 @@
 		}
 	}
 	
-	can_end = { golden_age_of_piracy_end_trigger = yes }
+	can_end = { always = no } # etra: was golden_age_of_piracy_end_trigger = yes, a 1.4.9-removed scripted trigger; this situation can't start on Etra's map
 	
 	visible = {
 		#Natives only care about the situation if they have a reasonable navy

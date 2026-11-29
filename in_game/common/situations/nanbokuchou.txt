@@ -12,7 +12,7 @@
 	}
 	
 	can_end = {
-		nanbokuchou_end_trigger = yes
+		always = no # etra: was nanbokuchou_end_trigger = yes, a 1.4.9-removed scripted trigger; this situation can't start on Etra's map
 	}
 	
 	visible = {
