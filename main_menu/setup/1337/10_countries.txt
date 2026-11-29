@@ -43,7 +43,7 @@ countries = {
 			include = "expl_western_aduna"
 			government = {
 				type = monarchy
-				heir_selection = elective_succession
+				heir_selection = moran_senatorial_acclamation # the Decennalia: in_game/events/etra_DHE/flavor_A01_decennalia.txt
 
 				ruler = A01_decius
 

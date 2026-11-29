@@ -1,0 +1,66 @@
+﻿l_english:
+ ###Heir selection###
+ moran_senatorial_acclamation: "Senatorial Acclamation"
+ moran_senatorial_acclamation_desc: "It is a type of [heir_selection|e] of a [ShowGovernmentTypeName('monarchy')] in which the Senatus Sempiternus holds the Decennalia every ten years and either renews the Imperator's mandate or gives the laurel to another. Undead members of the [ShowEstateTypeName('nobles_estate')] and the [ShowEstateTypeName('clergy_estate')] may stand, and the sitting Imperator may stand again as often as the Senate allows. If the Imperator ever truly dies, the Senate holds an [election|e] at once."
+ MORAN_DECENNALIA_ESTATE_SUPPORT_DESC: "• Backing from their [estate|e], by its [estate_satisfaction|e]"
+ MORAN_DECENNALIA_FAVOR_DESC: "• Canvassed the Senate"
+ MORAN_DECENNALIA_PLOTTING_DESC: "• Plotting rebellion"
+
+ ###The First Decennalia###
+ moran_decennalia.1.title: "A Vote of One"
+ moran_decennalia.1.entry: "$moran_decennalia.1.title$"
+ moran_decennalia.1.desc: "Ten years have passed since [target_character2.GetName] took the laurel, and by the law that ended the War of 37 Imperators the Senatus Sempiternus has met to renew the mandate or to give it to another.\n\nThe count was taken in the old way, each senator rising in turn beneath the painted busts of their own mortal faces. When the last had spoken, [target_character2.GetName] held the laurel by a single vote.\n\n[target_character.GetName] did not wait for the acclamation to end. Rising from the bench, [target_character.GetSheHe] named the count a forgery and the Senate a chorus of the bought, and walked out of the Curia with half the patriciate behind [target_character.GetHerHim]. By nightfall the gates of three mausoleums stood open, and the legions that slept within them were stirring."
+ moran_decennalia.1.desc_no_challenger: "Ten years have passed since [target_character2.GetName] took the laurel, and by the law that ended the War of 37 Imperators the Senatus Sempiternus has met to renew the mandate or to give it to another.\n\nWhen the count was done, [target_character2.GetName] held the laurel by a single vote. No senator rose openly against the result, but the losers of the count did not stay in the Curia to argue. By nightfall the gates of three mausoleums stood open, and the legions that slept within them were stirring."
+ moran_decennalia.1.a: "Then let the legions vote."
+
+ ###The Decennalia Approaches###
+ moran_decennalia.2.title: "The Decennalia Approaches"
+ moran_decennalia.2.desc: "Within the year the Senatus Sempiternus will meet to renew the mandate of [target_character2.GetName], or to give the laurel to another. The strongest voice against [target_character2.GetHerHim] belongs to [target_character.GetName], whose clients already fill the colonnades of the Curia with promises.\n\nA senator who has sat for three centuries does not change a vote lightly. But a senator who has sat for three centuries has also learned the price of everything."
+ moran_decennalia.2.desc_no_challenger: "Within the year the Senatus Sempiternus will meet to renew the mandate of [target_character2.GetName]. No senator has yet declared against [target_character2.GetHerHim], but in Moras silence has never meant consent."
+ moran_decennalia.2.a: "Canvass the Senate."
+ moran_decennalia.2.b: "Promise the patricians a greater share."
+ moran_decennalia.2.c: "Let the Senate decide."
+ moran_decennalia.2.d: "Step aside, and let the laurel pass."
+ moran_decennalia.2.d.tt: "[target_character2.GetName] will not stand. At the vote the laurel passes to the Senate's choice, and the orderly hand-over gains us [legitimacy|e] and [prestige|e]."
+ moran_decennalia_favor_tt: "[target_character2.GetName] gains standing in the Senate for the coming Decennalia."
+
+ ###Ave Imperator###
+ moran_decennalia.4.title: "Ave, Imperator"
+ moran_decennalia.4.desc: "The Senatus Sempiternus has renewed the mandate of [target_character2.GetName] for another ten years. The acclamation rolled through the Curia and out into the streets, where the living cheered and the dead, who no longer need to breathe, cheered louder.\n\n[target_character.GetName] joined the acclamation with every appearance of sincerity. Few in the Curia believed it."
+ moran_decennalia.4.desc_unopposed: "No senator stood against [target_character2.GetName]. The Senatus Sempiternus renewed the mandate for another ten years without a single dissenting voice, a thing so rare in Moras that the scribes recorded it twice."
+ moran_decennalia.4.a: "Ave."
+
+ ###The Laurel Passes###
+ moran_decennalia.5.title: "The Laurel Passes"
+ moran_decennalia.5.desc: "The count is taken, and the Senatus Sempiternus has given the laurel to [target_character.GetName]. By the law that ended the War of 37 Imperators, [target_character2.GetName] must lay down the mandate and return to the senatorial bench.\n\nThe law is clear. The legions, however, still answer to [target_character2.GetName], and the Curia waits in silence to learn whether this Imperator will yield, or will be the thirty-eighth to refuse."
+ moran_decennalia.5.desc_step_aside: "As [target_character2.GetHerHis] mandate ends, [target_character2.GetName] has laid the laurel on the steps of the Curia and declined to stand again. The Senatus Sempiternus has acclaimed [target_character.GetName] in [target_character2.GetHerHis] place.\n\nThe old Imperator leaves the Curia a private senator once more, to an applause that has not been heard in Moras since the Empire-That-Was."
+ moran_decennalia.5.a: "Yield the laurel."
+ moran_decennalia.5.a.tt: "[target_character.GetName] becomes Imperator. [target_character2.GetName] stays at court as Princeps Emeritus."
+ moran_decennalia.5.b: "Refuse to yield."
+
+ ###The Verdict Refused###
+ moran_decennalia.6.title: "The Verdict Refused"
+ moran_decennalia.6.desc: "The Senatus Sempiternus has renewed the mandate of [target_character2.GetName], but by too few votes for [target_character.GetName] to accept it. [target_character.GetSheHe|U] has denounced the count as bought, left the Curia, and summoned the legions loyal to [target_character.GetHerHim].\n\nIt is the oldest sickness of Moras, older than undeath: a rival who will not yield."
+ moran_decennalia.6.a: "Then let the legions vote."
+
+ ###The Decennalia Is Postponed###
+ moran_decennalia.7.title: "The Decennalia Is Postponed"
+ moran_decennalia.7.desc: "The Senatus Sempiternus will not vote on the laurel while the legions are in the field. By old custom the Decennalia waits for peace, and the Imperator's mandate runs on until the war is over."
+ moran_decennalia.7.a: "The vote can wait."
+ moran_decennalia.7.a.tt: "The Decennalia is held once we are at peace, or after five years of war at most."
+
+ ###Tooltips###
+ moran_decennalia_civil_war_begins_tt: "The [ShowDisasterName('moran_civil_war')] [disaster|e] begins, and the senator who refused the vote becomes the pretender."
+ moran_civil_war_contested_tt: "A Decennalia vote of the Senatus Sempiternus has been refused"
+
+ ###Modifiers###
+ STATIC_MODIFIER_NAME_moran_imperial_favor_modifier: "Imperial Favor"
+ STATIC_MODIFIER_DESC_moran_imperial_favor_modifier: "This senator has canvassed the Senatus Sempiternus and gains standing at the coming Decennalia."
+ STATIC_MODIFIER_NAME_moran_aggrieved_modifier: "Aggrieved"
+ STATIC_MODIFIER_DESC_moran_aggrieved_modifier: "This senator lost a Decennalia and has not forgiven it, and is more likely to refuse the next result."
+ STATIC_MODIFIER_NAME_moran_princeps_emeritus_modifier: "Princeps Emeritus"
+ STATIC_MODIFIER_DESC_moran_princeps_emeritus_modifier: "A former Imperator who handed the laurel to the Senate's choice and returned to the senatorial bench."
+ STATIC_MODIFIER_NAME_moran_acclaimed_modifier: "Acclaimed by the Senate"
+ STATIC_MODIFIER_DESC_moran_acclaimed_modifier: "The Senatus Sempiternus has renewed the Imperator's mandate."
+ STATIC_MODIFIER_NAME_moran_patrician_promises_modifier: "Patrician Promises"
+ STATIC_MODIFIER_DESC_moran_patrician_promises_modifier: "The patricians were promised a greater share of power in return for their votes."

@@ -1,0 +1,111 @@
+﻿# A01 only. The Senatus Sempiternus acclaims the Imperator.
+# The engine holds an election only when the Imperator actually dies (term_duration = 0).
+# The ten-year Decennalia is run by script in in_game/events/etra_DHE/flavor_A01_decennalia.txt,
+# and the candidate list in the succession screen ranks challengers by the same
+# moran_decennalia_candidate_score that the Decennalia uses.
+
+moran_senatorial_acclamation = {
+	use_election = yes
+	term_duration = 0 # until the Imperator dies; the Decennalia replaces him by script
+	max_possible_candidates = 4
+	show_candidates = yes
+	all_in_country = yes
+	allow_female = yes
+	allow_male = yes
+	ignore_ruler = yes
+	allow_foreign_ruler = no
+
+	allowed_estates = { nobles_estate clergy_estate }
+
+	potential = {
+		has_or_had_tag = A01
+	}
+
+	locked = {
+		has_or_had_tag = A01
+	}
+
+	heir_is_allowed = {
+		moran_decennalia_candidate_trigger = yes
+	}
+
+	succession_effect = {
+		add_legitimacy = legitimacy_mild_penalty
+	}
+
+	calc = {
+		if = {
+			limit = {
+				exists = root
+			}
+			add = {
+				desc = "HEIR_SELECTION_ADM_DESC"
+				value = root.adm
+			}
+			add = {
+				desc = "HEIR_SELECTION_DIP_DESC"
+				value = root.dip
+			}
+			add = {
+				desc = "HEIR_SELECTION_MIL_DESC"
+				value = root.mil
+			}
+			add = {
+				desc = "MORAN_DECENNALIA_ESTATE_SUPPORT_DESC"
+				value = moran_decennalia_estate_support
+			}
+			if = {
+				limit = { has_character_modifier = moran_imperial_favor_modifier }
+				add = {
+					desc = "MORAN_DECENNALIA_FAVOR_DESC"
+					value = moran_decennalia_favor_bonus
+				}
+			}
+			if = {
+				limit = { has_character_modifier = plotting_rebellion_modifier }
+				add = {
+					desc = "MORAN_DECENNALIA_PLOTTING_DESC"
+					value = moran_decennalia_plotting_penalty
+				}
+			}
+			if = {
+				limit = { modifier:blocked_from_being_ruler = yes }
+				add = {
+					desc = "HEIR_SELECTION_IS_UNSUITED_TO_RULE_DESC"
+					value = -1000
+				}
+			}
+		}
+
+		# Descriptions for the general tooltip
+		if = {
+			limit = {
+				NOT = { exists = root }
+			}
+			add = {
+				desc = "HEIR_SELECTION_ADM_DESC"
+				value = 1
+			}
+			add = {
+				desc = "HEIR_SELECTION_DIP_DESC"
+				value = 1
+			}
+			add = {
+				desc = "HEIR_SELECTION_MIL_DESC"
+				value = 1
+			}
+			add = {
+				desc = "MORAN_DECENNALIA_ESTATE_SUPPORT_DESC"
+				value = 50
+			}
+			add = {
+				desc = "MORAN_DECENNALIA_FAVOR_DESC"
+				value = moran_decennalia_favor_bonus
+			}
+			add = {
+				desc = "MORAN_DECENNALIA_PLOTTING_DESC"
+				value = moran_decennalia_plotting_penalty
+			}
+		}
+	}
+}

@@ -14,6 +14,7 @@
 		yearly_flavor_tak_exile_host_pulse # owns etra1513 after Izem fall / founding host
 		yearly_flavor_tak_a409_pulse    # A409 embassy to Iborros (Massin's death fires from on_ruler_death_delayed)
 		yearly_hre_circle_leader_pulse # Circle Leaders for the HRE
+		yearly_moran_decennalia_pulse # A01 Decennalia: the ten-yearly vote of the Senate
 		etra_race_modifiers_yearly_pulse # race share tiers on the country's own locations
 		#yearly_flavor_pol_union_pulse   # in_union_with = c:POL
 		#yearly_flavor_cop_pulse         # Copernicus date window (>= 1520)
@@ -962,6 +963,17 @@ yearly_hre_circle_leader_pulse = {
 
 	events = {
 		imperial_circles.2
+	}
+}
+
+# A01 Decennalia (in_game/events/etra_DHE/flavor_A01_decennalia.txt).
+# .8 starts the cycle when the 1338 vote never fired; .3 holds the vote; .2 opens the campaign year.
+yearly_moran_decennalia_pulse = {
+	trigger = { has_or_had_tag = A01 }
+	events = {
+		moran_decennalia.8
+		moran_decennalia.3
+		moran_decennalia.2
 	}
 }
 

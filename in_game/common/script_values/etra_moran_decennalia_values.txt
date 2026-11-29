@@ -1,0 +1,62 @@
+﻿# A01 Decennalia: the ten-yearly vote of the Senatus Sempiternus.
+# Tuning numbers first, then the scores. Character scope unless noted.
+
+moran_decennalia_term_years = 10			# years between votes
+moran_decennalia_favor_bonus = 30			# standing from canvassing or patrician promises
+moran_decennalia_plotting_penalty = -100	# standing lost while plotting rebellion
+moran_decennalia_estate_support_max = 50	# standing from a fully satisfied estate
+moran_decennalia_incumbency_per_legitimacy = 0.5	# the Imperator gains this much standing per point of legitimacy
+moran_decennalia_contest_margin = 25		# a beaten challenger this close may refuse the result
+moran_decennalia_max_postponements = 5		# years a foreign war can delay the vote
+
+# How strongly the candidate's own estate backs them: 0 to 50.
+moran_decennalia_estate_support = {
+	value = 0
+	if = {
+		limit = { has_estate = estate_type:nobles_estate }
+		add = {
+			value = owner.estate_satisfaction:nobles_estate
+			multiply = moran_decennalia_estate_support_max
+		}
+	}
+	else_if = {
+		limit = { has_estate = estate_type:clergy_estate }
+		add = {
+			value = owner.estate_satisfaction:clergy_estate
+			multiply = moran_decennalia_estate_support_max
+		}
+	}
+}
+
+# A candidate's standing in the Senate. Mirrors the calc in moran_senatorial_acclamation.
+moran_decennalia_candidate_score = {
+	value = adm
+	add = dip
+	add = mil
+	add = moran_decennalia_estate_support
+	if = {
+		limit = { has_character_modifier = moran_imperial_favor_modifier }
+		add = moran_decennalia_favor_bonus
+	}
+	if = {
+		limit = { has_character_modifier = plotting_rebellion_modifier }
+		add = moran_decennalia_plotting_penalty
+	}
+	if = {
+		limit = { modifier:blocked_from_being_ruler = yes }
+		add = -1000
+	}
+}
+
+# Country scope. The sitting Imperator's standing: the candidate score plus a share of legitimacy.
+moran_decennalia_incumbent_score = {
+	value = 0
+	if = {
+		limit = { has_ruler = yes }
+		add = ruler.moran_decennalia_candidate_score
+		add = {
+			value = legitimacy
+			multiply = moran_decennalia_incumbency_per_legitimacy
+		}
+	}
+}

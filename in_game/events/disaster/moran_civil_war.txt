@@ -914,7 +914,8 @@ moran_civil_war.9 = { #The Ravages of Civil War
 					scope:target_province = {
 						any_location_in_province = {
 							any_pop = {
-								rebel = root.var:succession_crisis_pretender_variable
+								# has_rebel, not rebel: 'rebel' errors for every pop that backs no rebel
+								has_rebel = root.var:succession_crisis_pretender_variable
 							}
 							count >= 2
 						}
@@ -951,19 +952,24 @@ moran_civil_war.100 = {
 	desc = moran_civil_war.100.desc
 
 	image = "gfx/interface/illustrations/disaster/succession_crisis.dds"
-	
-	fire_only_once = yes
+
+	# Not fire_only_once: a refused Decennalia can start the civil war again.
+	# Weathered the Storm and The Empire Strikes Back follow only the first one.
 
 	option = {
 		name = moran_civil_war.100.a
 
 		add_stability = stability_severe_bonus
-		add_country_modifier = {
-			mode = add_and_extend
-			modifier = A01_weathered_the_storm
-			years = 30
+		if = {
+			limit = { NOT = { has_variable = moran_civil_war_first_resolved } }
+			set_variable = moran_civil_war_first_resolved
+			add_country_modifier = {
+				mode = add_and_extend
+				modifier = A01_weathered_the_storm
+				years = 30
+			}
+			trigger_event_silently = { id = flavor_A01.12 days = { 360 480 } }
 		}
-		trigger_event_silently = { id = flavor_A01.12 days = { 360 480 } }
 	}
 
 }
@@ -990,7 +996,19 @@ moran_civil_war.101 = { #start event
 			name = succession_crisis_pretender_variable
 			value = scope:succession_crisis_pretender_scope
 		}
+		# The challenger who refused the Decennalia is the pretender.
+		# The dynasty and estate picks below are fallbacks.
 		if = {
+			limit = {
+				has_variable = moran_decennalia_challenger
+				var:moran_decennalia_challenger = {
+					is_alive = yes
+					is_ruler = no
+				}
+			}
+			var:moran_decennalia_challenger = { save_scope_as = scope_pretender }
+		}
+		else_if = {
 			limit = {
 				"estate_power(estate_type:nobles_estate)" >= 0.5
 				has_ruler = yes

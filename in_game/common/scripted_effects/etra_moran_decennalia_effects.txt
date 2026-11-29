@@ -1,0 +1,88 @@
+﻿# A01 Decennalia effects. Country scope. See in_game/events/etra_DHE/flavor_A01_decennalia.txt.
+
+# Saves the strongest challenger as scope:moran_challenger, if there is one.
+moran_decennalia_pick_challenger_effect = {
+	ordered_character = {
+		limit = { moran_decennalia_challenger_trigger = yes }
+		order_by = {
+			value = moran_decennalia_candidate_score
+		}
+		max = 1
+		save_scope_as = moran_challenger
+	}
+}
+
+# Closes this vote and sets the year of the next one. Clears the campaign favors.
+moran_decennalia_schedule_next_effect = {
+	set_variable = {
+		name = moran_decennalia_year
+		value = {
+			value = current_year
+			add = moran_decennalia_term_years
+		}
+	}
+	remove_variable = moran_decennalia_campaign
+	remove_variable = moran_decennalia_campaign_timer
+	remove_variable = moran_decennalia_postponed
+	every_character = {
+		limit = { has_character_modifier = moran_imperial_favor_modifier }
+		remove_character_modifier = moran_imperial_favor_modifier
+	}
+}
+
+# The challenger stored in var:moran_decennalia_challenger refuses the result.
+# moran_civil_war can start once moran_decennalia_contested is set, and its start event
+# makes this challenger the pretender.
+moran_decennalia_contest_effect = {
+	set_variable = moran_decennalia_contested
+	if = {
+		limit = { has_variable = moran_decennalia_challenger }
+		var:moran_decennalia_challenger = {
+			add_character_modifier = {
+				modifier = moran_aggrieved_modifier
+				years = 25
+				mode = add_and_extend
+			}
+		}
+	}
+}
+
+# The challenger stored in var:moran_decennalia_challenger takes the laurel.
+# set_new_ruler keeps the outgoing Imperator alive; he stays at court as Princeps Emeritus.
+moran_decennalia_hand_over_effect = {
+	if = {
+		limit = {
+			has_variable = moran_decennalia_challenger
+			var:moran_decennalia_challenger = { is_alive = yes }
+		}
+		if = {
+			limit = { has_ruler = yes }
+			ruler = { save_scope_as = moran_outgoing_imperator }
+		}
+		var:moran_decennalia_challenger = { save_scope_as = moran_incoming_imperator }
+		scope:moran_incoming_imperator = {
+			if = {
+				limit = { NOT = { owner = root } }
+				move_country = root
+			}
+		}
+		set_new_ruler = scope:moran_incoming_imperator
+		if = {
+			limit = {
+				exists = scope:moran_outgoing_imperator
+				scope:moran_outgoing_imperator = { is_alive = yes }
+			}
+			scope:moran_outgoing_imperator = {
+				if = {
+					limit = { NOT = { owner = root } }
+					move_country = root
+				}
+				add_character_modifier = {
+					modifier = moran_princeps_emeritus_modifier
+					years = -1
+					mode = add_and_extend
+				}
+			}
+		}
+	}
+}

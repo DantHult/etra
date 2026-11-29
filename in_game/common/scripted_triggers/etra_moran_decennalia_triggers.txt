@@ -1,0 +1,54 @@
+﻿# A01 Decennalia triggers. See in_game/events/etra_DHE/flavor_A01_decennalia.txt.
+
+# Character scope. Who may stand before the Senatus Sempiternus.
+moran_decennalia_candidate_trigger = {
+	is_alive = yes
+	is_adult = yes
+	character_is_undead = yes
+	OR = {
+		has_estate = estate_type:nobles_estate
+		has_estate = estate_type:clergy_estate
+	}
+	NOT = { has_variable = scope_pretender_var }
+	NOT = { modifier:blocked_from_being_ruler = yes }
+}
+
+# Character scope. A challenger: a candidate who is not the Imperator.
+moran_decennalia_challenger_trigger = {
+	is_ruler = no
+	moran_decennalia_candidate_trigger = yes
+}
+
+# Country scope. The vote can be held: there is an Imperator and no civil war.
+moran_decennalia_can_hold_vote_trigger = {
+	has_ruler = yes
+	NOT = {
+		any_active_disaster = {
+			disaster_type = disaster_type:moran_civil_war
+		}
+	}
+}
+
+# Country scope; needs scope:moran_challenger. The Imperator won, but the beaten challenger
+# was close enough, and has reason enough, to refuse the result.
+moran_decennalia_challenger_refuses_trigger = {
+	NOT = { has_variable = moran_civil_war_cooldown }
+	moran_decennalia_incumbent_score < {
+		value = scope:moran_challenger.moran_decennalia_candidate_score
+		add = moran_decennalia_contest_margin
+	}
+	scope:moran_challenger = {
+		OR = {
+			has_character_modifier = moran_aggrieved_modifier
+			mil >= 60
+			AND = {
+				has_estate = estate_type:nobles_estate
+				owner = { estate_satisfaction:nobles_estate < 0.4 }
+			}
+			AND = {
+				has_estate = estate_type:clergy_estate
+				owner = { estate_satisfaction:clergy_estate < 0.4 }
+			}
+		}
+	}
+}

@@ -1,0 +1,41 @@
+﻿# A01 Decennalia modifiers. See in_game/events/etra_DHE/flavor_A01_decennalia.txt.
+
+# The Imperator canvassed the Senate or made promises to the patricians.
+# moran_decennalia_candidate_score adds moran_decennalia_favor_bonus while this lasts.
+moran_imperial_favor_modifier = {
+	game_data = {
+		category = character
+	}
+}
+
+# Lost or was cheated of a Decennalia. Makes this senator more likely to refuse the next result.
+moran_aggrieved_modifier = {
+	game_data = {
+		category = character
+	}
+}
+
+# A former Imperator who handed the laurel to the Senate's choice.
+moran_princeps_emeritus_modifier = {
+	game_data = {
+		category = character
+	}
+	character_cabinet_efficiency = 0.1
+}
+
+# The Senate re-acclaimed the Imperator.
+moran_acclaimed_modifier = {
+	game_data = {
+		category = country
+	}
+	monthly_legitimacy = 0.05
+}
+
+# The patricians were promised a greater share of power for their votes.
+moran_patrician_promises_modifier = {
+	game_data = {
+		category = country
+	}
+	global_nobles_estate_power = 0.1
+	global_crown_estate_power = -0.05
+}

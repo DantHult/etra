@@ -1,0 +1,451 @@
+﻿namespace = moran_decennalia
+
+# The Decennalia: every ten years the Senatus Sempiternus re-acclaims the Imperator or
+# chooses another. The sitting Imperator may stand again as often as the Senate allows.
+#
+# Country variables on A01:
+#   moran_decennalia_first_done		the 1338 vote has happened (or the cycle was started late)
+#   moran_decennalia_year			year of the next vote
+#   moran_decennalia_campaign		the campaign year has opened (moran_decennalia.2)
+#   moran_decennalia_campaign_timer	blocks the vote until the campaign year has passed
+#   moran_decennalia_postponed		how many years a foreign war has delayed the vote
+#   moran_decennalia_step_aside		the Imperator will not stand
+#   moran_decennalia_challenger		the challenger of this vote (a character)
+#   moran_decennalia_contested		read by moran_civil_war can_start
+#
+# yearly_moran_decennalia_pulse (on_action/country_yearly.txt) fires .8, .3 and .2.
+# Scores, triggers and effects: script_values/etra_moran_decennalia_values.txt,
+# scripted_triggers/etra_moran_decennalia_triggers.txt, scripted_effects/etra_moran_decennalia_effects.txt.
+
+#The First Decennalia: Decius is re-acclaimed by one vote, and the challenger refuses it
+moran_decennalia.1 = {
+	type = country_event
+	title = moran_decennalia.1.title
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { has_variable = moran_decennalia_challenger }
+				desc = moran_decennalia.1.desc
+			}
+			desc = moran_decennalia.1.desc_no_challenger
+		}
+	}
+
+	fire_only_once = yes
+	outcome = neutral
+	dynamic_historical_event = {
+		tag = A01
+		from = 1338.5.24
+		to = 1340.1.1
+		monthly_chance = 100
+	}
+
+	trigger = {
+		has_ruler = yes
+		has_any_active_disaster = no
+		NOT = { has_variable = moran_decennalia_first_done }
+	}
+
+	illustration_tags = {
+		10 = regular
+		10 = interior
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+		ruler = { save_scope_as = target_character2 }
+		moran_decennalia_pick_challenger_effect = yes
+		if = {
+			limit = { exists = scope:moran_challenger }
+			scope:moran_challenger = { save_scope_as = target_character }
+			set_variable = {
+				name = moran_decennalia_challenger
+				value = scope:moran_challenger
+			}
+		}
+		set_variable = moran_decennalia_first_done
+		moran_decennalia_schedule_next_effect = yes
+	}
+
+	option = {
+		name = moran_decennalia.1.a
+		historical_option = yes
+		add_legitimacy = legitimacy_weak_bonus
+		moran_decennalia_contest_effect = yes
+		custom_tooltip = moran_decennalia_civil_war_begins_tt
+	}
+}
+
+#The Decennalia Approaches: the campaign year opens
+moran_decennalia.2 = {
+	type = country_event
+	title = moran_decennalia.2.title
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { exists = scope:target_character }
+				desc = moran_decennalia.2.desc
+			}
+			desc = moran_decennalia.2.desc_no_challenger
+		}
+	}
+	outcome = neutral
+
+	trigger = {
+		has_variable = moran_decennalia_first_done
+		has_variable = moran_decennalia_year
+		NOT = { has_variable = moran_decennalia_campaign }
+		current_year >= {
+			value = var:moran_decennalia_year
+			subtract = 1
+		}
+		moran_decennalia_can_hold_vote_trigger = yes
+	}
+
+	illustration_tags = {
+		10 = regular
+		10 = interior
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+		set_variable = moran_decennalia_campaign
+		set_variable = {
+			name = moran_decennalia_campaign_timer
+			months = 11
+		}
+		ruler = { save_scope_as = target_character2 }
+		moran_decennalia_pick_challenger_effect = yes
+		if = {
+			limit = { exists = scope:moran_challenger }
+			scope:moran_challenger = { save_scope_as = target_character }
+		}
+	}
+
+	option = { #Canvass the Senate
+		name = moran_decennalia.2.a
+		change_gold_effect = { scale = -3 }
+		ruler = {
+			add_character_modifier = {
+				modifier = moran_imperial_favor_modifier
+				years = 2
+				mode = add_and_extend
+			}
+		}
+		custom_tooltip = moran_decennalia_favor_tt
+		ai_chance = { factor = 40 }
+	}
+	option = { #Promise the Patricians
+		name = moran_decennalia.2.b
+		ruler = {
+			add_character_modifier = {
+				modifier = moran_imperial_favor_modifier
+				years = 2
+				mode = add_and_extend
+			}
+		}
+		custom_tooltip = moran_decennalia_favor_tt
+		add_country_modifier = {
+			modifier = moran_patrician_promises_modifier
+			years = 10
+			mode = add_and_extend
+		}
+		ai_chance = { factor = 30 }
+	}
+	option = { #Let the Senate decide
+		name = moran_decennalia.2.c
+		add_stability = stability_weak_bonus
+		ai_chance = { factor = 30 }
+	}
+	option = { #Step aside
+		name = moran_decennalia.2.d
+		trigger = { exists = scope:target_character }
+		set_variable = moran_decennalia_step_aside
+		custom_tooltip = moran_decennalia.2.d.tt
+		ai_chance = { factor = 0 }
+	}
+}
+
+#The Senate Votes (hidden): postpones the vote, or decides it and fires .4, .5 or .6
+moran_decennalia.3 = {
+	type = country_event
+	title = empty_text
+	desc = empty_text
+	hidden = yes
+	outcome = neutral
+
+	trigger = {
+		has_variable = moran_decennalia_campaign
+		NOT = { has_variable = moran_decennalia_campaign_timer }
+	}
+
+	immediate = {
+		if = {
+			# No Imperator, or the civil war is on: try again next year
+			limit = {
+				NOT = { moran_decennalia_can_hold_vote_trigger = yes }
+			}
+			set_variable = {
+				name = moran_decennalia_campaign_timer
+				months = 11
+			}
+		}
+		else_if = {
+			# A foreign war delays the vote, for at most moran_decennalia_max_postponements years
+			limit = {
+				at_war = yes
+				OR = {
+					NOT = { has_variable = moran_decennalia_postponed }
+					var:moran_decennalia_postponed < moran_decennalia_max_postponements
+				}
+			}
+			if = {
+				limit = { NOT = { has_variable = moran_decennalia_postponed } }
+				set_variable = {
+					name = moran_decennalia_postponed
+					value = 1
+				}
+				trigger_event_non_silently = moran_decennalia.7
+			}
+			else = {
+				change_variable = {
+					name = moran_decennalia_postponed
+					add = 1
+				}
+			}
+			set_variable = {
+				name = moran_decennalia_campaign_timer
+				months = 11
+			}
+		}
+		else = {
+			moran_decennalia_pick_challenger_effect = yes
+			if = {
+				limit = { NOT = { exists = scope:moran_challenger } }
+				remove_variable = moran_decennalia_challenger
+				remove_variable = moran_decennalia_step_aside
+				trigger_event_non_silently = moran_decennalia.4
+			}
+			else = {
+				set_variable = {
+					name = moran_decennalia_challenger
+					value = scope:moran_challenger
+				}
+				if = {
+					limit = { has_variable = moran_decennalia_step_aside }
+					trigger_event_non_silently = moran_decennalia.5
+				}
+				else_if = {
+					limit = {
+						moran_decennalia_incumbent_score >= scope:moran_challenger.moran_decennalia_candidate_score
+					}
+					if = {
+						limit = { moran_decennalia_challenger_refuses_trigger = yes }
+						trigger_event_non_silently = moran_decennalia.6
+					}
+					else = {
+						trigger_event_non_silently = moran_decennalia.4
+					}
+				}
+				else = {
+					trigger_event_non_silently = moran_decennalia.5
+				}
+			}
+			# After the scores are compared, because this clears the campaign favors
+			moran_decennalia_schedule_next_effect = yes
+		}
+	}
+}
+
+#Ave Imperator: the Imperator is re-acclaimed
+moran_decennalia.4 = {
+	type = country_event
+	title = moran_decennalia.4.title
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { has_variable = moran_decennalia_challenger }
+				desc = moran_decennalia.4.desc
+			}
+			desc = moran_decennalia.4.desc_unopposed
+		}
+	}
+	outcome = positive
+
+	trigger = {
+		has_ruler = yes
+	}
+
+	illustration_tags = {
+		10 = happy
+		10 = interior
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+		ruler = { save_scope_as = target_character2 }
+		if = {
+			limit = { has_variable = moran_decennalia_challenger }
+			var:moran_decennalia_challenger = { save_scope_as = target_character }
+		}
+	}
+
+	option = {
+		name = moran_decennalia.4.a
+		add_legitimacy = legitimacy_mild_bonus
+		add_country_modifier = {
+			modifier = moran_acclaimed_modifier
+			years = 10
+			mode = add_and_extend
+		}
+		if = {
+			limit = { exists = scope:target_character }
+			scope:target_character = {
+				add_character_modifier = {
+					modifier = moran_aggrieved_modifier
+					years = 25
+					mode = add_and_extend
+				}
+			}
+		}
+		remove_variable = moran_decennalia_challenger
+	}
+}
+
+#The Laurel Passes: the challenger won, or the Imperator stepped aside
+moran_decennalia.5 = {
+	type = country_event
+	title = moran_decennalia.5.title
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { has_variable = moran_decennalia_step_aside }
+				desc = moran_decennalia.5.desc_step_aside
+			}
+			desc = moran_decennalia.5.desc
+		}
+	}
+	outcome = neutral
+
+	trigger = {
+		has_ruler = yes
+		has_variable = moran_decennalia_challenger
+	}
+
+	illustration_tags = {
+		10 = regular
+		10 = interior
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+		ruler = { save_scope_as = target_character2 }
+		var:moran_decennalia_challenger = { save_scope_as = target_character }
+	}
+
+	option = { #Accept the verdict
+		name = moran_decennalia.5.a
+		if = {
+			limit = { has_variable = moran_decennalia_step_aside }
+			add_legitimacy = legitimacy_mild_bonus
+			add_prestige = prestige_mild_bonus
+		}
+		else = {
+			add_stability = stability_weak_bonus
+		}
+		moran_decennalia_hand_over_effect = yes
+		custom_tooltip = moran_decennalia.5.a.tt
+		remove_variable = moran_decennalia_step_aside
+		remove_variable = moran_decennalia_challenger
+		ai_chance = { factor = 100 }
+	}
+	option = { #Refuse to yield
+		name = moran_decennalia.5.b
+		trigger = {
+			NOT = { has_variable = moran_decennalia_step_aside }
+		}
+		add_legitimacy = legitimacy_severe_penalty
+		add_stability = stability_severe_penalty
+		moran_decennalia_contest_effect = yes
+		custom_tooltip = moran_decennalia_civil_war_begins_tt
+		ai_chance = { factor = 0 }
+	}
+}
+
+#The Challenger Refuses: the Imperator won, but the challenger will not accept it
+moran_decennalia.6 = {
+	type = country_event
+	title = moran_decennalia.6.title
+	desc = moran_decennalia.6.desc
+	outcome = negative
+
+	trigger = {
+		has_ruler = yes
+		has_variable = moran_decennalia_challenger
+	}
+
+	illustration_tags = {
+		10 = angry
+		10 = interior
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+		ruler = { save_scope_as = target_character2 }
+		var:moran_decennalia_challenger = { save_scope_as = target_character }
+	}
+
+	option = {
+		name = moran_decennalia.6.a
+		add_legitimacy = legitimacy_weak_bonus
+		moran_decennalia_contest_effect = yes
+		custom_tooltip = moran_decennalia_civil_war_begins_tt
+	}
+}
+
+#The Decennalia Is Postponed: a foreign war delays the vote
+moran_decennalia.7 = {
+	type = country_event
+	title = moran_decennalia.7.title
+	desc = moran_decennalia.7.desc
+	outcome = neutral
+
+	illustration_tags = {
+		10 = armed
+		10 = exterior
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+	}
+
+	option = {
+		name = moran_decennalia.7.a
+		custom_tooltip = moran_decennalia.7.a.tt
+	}
+}
+
+#Starts the cycle (hidden) when the 1338 vote never fired, for example in later start dates
+moran_decennalia.8 = {
+	type = country_event
+	title = empty_text
+	desc = empty_text
+	hidden = yes
+	outcome = neutral
+
+	trigger = {
+		NOT = { has_variable = moran_decennalia_first_done }
+		current_year > 1340
+	}
+
+	immediate = {
+		set_variable = moran_decennalia_first_done
+		set_variable = {
+			name = moran_decennalia_year
+			value = {
+				value = current_year
+				add = 2
+			}
+		}
+	}
+}

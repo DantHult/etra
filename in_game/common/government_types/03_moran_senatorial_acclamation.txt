@@ -1,0 +1,4 @@
+﻿# Available to monarchies the same way Vexvec's and Issarsiya's laws are. potential and locked keep it on A01.
+INJECT:monarchy = {
+	heir_selection = moran_senatorial_acclamation
+}
