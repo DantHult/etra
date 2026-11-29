@@ -7097,26 +7097,6 @@ countries = {
 			capital = etra501
 		}
 
-		A353 = {
-			own_control_core = {
-
-			}
-			starting_technology_level = 3
-
-			
-			include = "expl_western_aduna"
-			include = "eternalist_monarchy"
-			government = {
-				ruler = random
-				type = monarchy
-				heir_selection = cognatic_primogeniture
-				laws = { education_masses_law = none }
-			}
-
-			country_rank = rank_duchy
-		
-			capital = godhand1
-		}	
 		A354 = {
 			own_control_core = {
 				etra166 etra507 etra463 etra186 etra786 etra191 etra167 etra660 etra190 etra187 etra172 etra203 etra204 etra184 etra224 etra225 etra221 etra189 etra196 etra199 etra220 etra195  etra201
@@ -7137,30 +7117,6 @@ countries = {
 		
 			capital = etra190
 		}	
-		A355 = {
-			own_control_core = {
-				  
-			}
-
-			own_control_integrated = {
-				
-			}
-			starting_technology_level = 3
-
-			
-			include = "expl_western_aduna"
-			include = "eternalist_monarchy"
-			government = {
-				ruler = random
-				type = monarchy
-				heir_selection = cognatic_primogeniture
-				laws = { education_masses_law = none }
-			}
-
-			country_rank = rank_duchy
-		
-			capital = godhand1
-		}
 		A356 = {
 			own_control_core = {
 				etra723 etra766 etra156 etra157 etra715 etra724 etra767 etra777 etra719

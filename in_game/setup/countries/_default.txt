@@ -2306,24 +2306,10 @@ A350 = { #
 
 }
 
-A353 = { #
-	color = rgb { 230 95 92 }
-
-	culture_definition = mavisan_culture
-	religion_definition = manyfold
-
-}
 A354 = { #
 	color = rgb { 34 46 80 }
 
 	culture_definition = zilaanian_culture
-	religion_definition = manyfold
-
-}
-A355 = { #
-	color = rgb { 31 36 33  }
-
-	culture_definition = telanian_culture
 	religion_definition = manyfold
 
 }
@@ -2606,16 +2592,19 @@ A405 = { #Iboros placeholder
 	color = rgb { 45 130 95 }
 	culture_definition = bhil
 	religion_definition = manyfold
+	is_historic = yes
 }
 A406 = { #Iboros placeholder
 	color = rgb { 190 80 60 }
 	culture_definition = mewari
 	religion_definition = manyfold
+	is_historic = yes
 }
 A407 = { #Iboros placeholder
 	color = rgb { 70 85 145 }
 	culture_definition = gond
 	religion_definition = manyfold
+	is_historic = yes
 }
 A408 = { #Crater placeholder
 	color = rgb { 95 60 45 }
@@ -2626,6 +2615,7 @@ A409 = { #Tajjev
 	color = rgb { 5 30 100 }
 	culture_definition = takkev_culture
 	religion_definition = tajjev_rites
+	is_historic = yes	# Released later by the flavor_tak exile events, like vanilla TIM
 }
 A410 = { # Dual Kingdom of Fire and Ice
 	color = rgb { 51 35 61 }
