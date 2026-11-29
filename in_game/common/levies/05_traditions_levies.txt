@@ -72,8 +72,10 @@ levy_accensi = {
 
 }
 
+# Triarii tier 1, the Moran noble levy. Tiers 2 to 6 sit in the later age files. Noble size,
+# like every other noble levy (vanilla levy_chieftains is heavy infantry with this size too).
 levy_a_triarii = {
-	size = levy_generic_infantry_size
+	size = levy_generic_noble_cavalry_size
 
 	allowed_pop_type = nobles
 

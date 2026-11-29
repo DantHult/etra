@@ -117,6 +117,17 @@ levy_a_moran_peasant_levy = {
 	unit = a_moran_peasant_levy
 }
 
+# Triarii tier 2, the Moran noble levy for this age (see levy_a_triarii).
+levy_a_triarii_2 = {
+	size = levy_generic_noble_cavalry_size
+	allowed_pop_type = nobles
+	allowed_culture = novus_moran_culture
+	allowed_culture = late_moran_culture
+	allowed_culture = high_moran_culture
+	allowed_culture = early_moran_culture
+	unit = a_triarii_levy_2
+}
+
 levy_a_longbowmen = {
 	size = levy_generic_infantry_size
 

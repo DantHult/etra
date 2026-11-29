@@ -124,3 +124,19 @@ a_moran_peasant_levy = {
 	gfx_tags = { light_tag }
 }
 
+# Triarii tier 2 (see a_triarii_levy). combat_power 1.15 puts it at 4.12, above Plated Knights (3.72).
+a_triarii_levy_2 = {
+	category = army_heavy_infantry
+	copy_from = a_age_2_renaissance_undead_heavy_infantry
+	strength_damage_taken = -0.05
+	combat_power = 1.15
+	levy = yes
+	buildable = no
+
+	country_potential = {
+		culture ?= { has_culture_group = culture_group:moran_group }
+		culture = { has_culture_group = culture_group:undead_group }
+	}
+	gfx_tags = { sword_tag heavy_tag }
+}
+

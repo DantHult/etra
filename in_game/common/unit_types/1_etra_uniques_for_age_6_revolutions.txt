@@ -52,6 +52,22 @@ a_moran_fusiliers = {
 
 
 
+# Triarii tier 6 (see a_triarii_levy). Needs no combat_power bonus: the template alone is
+# 17.22, above Gendarmerie (9.29).
+a_triarii_levy_6 = {
+	category = army_heavy_infantry
+	copy_from = a_age_6_undead_revolutions_heavy_infantry
+	strength_damage_taken = -0.05
+	levy = yes
+	buildable = no
+
+	country_potential = {
+		culture ?= { has_culture_group = culture_group:moran_group }
+		culture = { has_culture_group = culture_group:undead_group }
+	}
+	gfx_tags = { musket_tag medium_tag }
+}
+
 a_moran_conscripts = {
 	category = army_light_infantry
 	copy_from = a_age_6_undead_revolutions_light_infantry

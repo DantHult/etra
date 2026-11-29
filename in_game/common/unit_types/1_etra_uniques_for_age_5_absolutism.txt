@@ -54,6 +54,22 @@ a_moran_musketeers = {
 	gfx_tags = { musket_tag medium_tag }
 }
 
+# Triarii tier 5 (see a_triarii_levy). Needs no combat_power bonus: the template alone is
+# 10.76, above Provincial Cavalry (7.74).
+a_triarii_levy_5 = {
+	category = army_heavy_infantry
+	copy_from = a_age_5_absolutism_undead_heavy_infantry
+	strength_damage_taken = -0.05
+	levy = yes
+	buildable = no
+
+	country_potential = {
+		culture ?= { has_culture_group = culture_group:moran_group }
+		culture = { has_culture_group = culture_group:undead_group }
+	}
+	gfx_tags = { musket_tag medium_tag }
+}
+
 a_moran_militiamen = {
 	category = army_light_infantry
 	copy_from = a_age_5_absolutism_undead_light_infantry

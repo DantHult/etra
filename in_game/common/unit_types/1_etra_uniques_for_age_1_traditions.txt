@@ -319,10 +319,15 @@ a_bone_legion_age_1 = {
 	gfx_tags = {  sword_tag heavy_tag }
 }
 
+# Triarii: the Moran noble levy line, one unit per age (a_triarii_levy, then _2 to _6 in the
+# later age files). Undead nobles fight on foot, so these stay heavy infantry, and each tier
+# must out-power the vanilla knights its nobles can also reach (see levies/readme.txt in the
+# game). combat_power adds to the template: 0.8 puts this tier at 1.72, above Mailed Knights (1.55).
 a_triarii_levy = {
 	category = army_heavy_infantry
 	copy_from = a_age_1_traditions_undead_heavy_infantry
 	strength_damage_taken = -0.05
+	combat_power = 0.8
 	levy = yes
 	buildable = no
 	

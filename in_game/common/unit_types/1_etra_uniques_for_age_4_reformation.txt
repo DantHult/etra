@@ -54,6 +54,22 @@ a_moran_pikemen = {
 }
 
 
+# Triarii tier 4 (see a_triarii_levy). combat_power 0.3 puts it at 6.89, above Late Cavaliers (6.20).
+a_triarii_levy_4 = {
+	category = army_heavy_infantry
+	copy_from = a_age_4_reformation_undead_heavy_infantry
+	strength_damage_taken = -0.05
+	combat_power = 0.3
+	levy = yes
+	buildable = no
+
+	country_potential = {
+		culture ?= { has_culture_group = culture_group:moran_group }
+		culture = { has_culture_group = culture_group:undead_group }
+	}
+	gfx_tags = { pike_tag medium_tag }
+}
+
 a_moran_flintlock_levy = {
 	category = army_light_infantry
 	copy_from = a_age_4_reformation_undead_light_infantry

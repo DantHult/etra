@@ -71,6 +71,22 @@ a_moran_matchlock_levy = {
 	gfx_tags = { musket_tag light_tag }
 }
 
+# Triarii tier 3 (see a_triarii_levy). combat_power 0.8 puts it at 5.17, above Cavaliers (4.65).
+a_triarii_levy_3 = {
+	category = army_heavy_infantry
+	copy_from = a_age_3_discovery_undead_heavy_infantry
+	strength_damage_taken = -0.05
+	combat_power = 0.8
+	levy = yes
+	buildable = no
+
+	country_potential = {
+		culture ?= { has_culture_group = culture_group:moran_group }
+		culture = { has_culture_group = culture_group:undead_group }
+	}
+	gfx_tags = { polearm_tag medium_tag }
+}
+
 a_lutin_bladesinger = {
 	category = army_light_infantry
 	copy_from = a_age_3_discovery_elven_light_infantry

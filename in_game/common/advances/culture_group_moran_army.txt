@@ -81,9 +81,33 @@ INJECT:conscription_advance = {
 }
 
 ######################
-# Cavalry
+# Noble levies (Triarii)
 ######################
+# One Triarii tier per age. Each tier is unlocked by the same advance as the vanilla noble
+# levy it has to out-power, so Moran nobles never have a window where the knights win.
+# Tier 1 sits on horse_riding_advance, which also unlocks Noble Cavalry, the first knight
+# levy. Tiers 2 to 6 sit on the monarchy-only advances, like the vanilla knights they replace.
 
-INJECT:unlock_horsemen_advance = {
+INJECT:horse_riding_advance = {
 	unlock_levy = levy_a_triarii
+}
+
+INJECT:aristocracy = {
+	unlock_levy = levy_a_triarii_2
+}
+
+INJECT:military_traditions = {
+	unlock_levy = levy_a_triarii_3
+}
+
+INJECT:noble_officers = {
+	unlock_levy = levy_a_triarii_4
+}
+
+INJECT:noble_resilience = {
+	unlock_levy = levy_a_triarii_5
+}
+
+INJECT:international_nobility = {
+	unlock_levy = levy_a_triarii_6
 }
