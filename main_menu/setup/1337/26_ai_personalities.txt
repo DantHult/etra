@@ -9,7 +9,7 @@ countries = {
 
 		# Expansionist: nations with clear territorial ambitions but follow casus belli
 		A304 = { ai_personality = ai_expansionist } 
-		A331 = { ai_personality = ai_expansionist }  
+		A331 = { ai_personality = ai_defensive }  
 		A52 = { ai_personality = ai_expansionist }  
 
 

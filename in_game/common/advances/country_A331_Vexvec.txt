@@ -25,7 +25,7 @@ unlock_vexvec_gloom_stalker_veteran_advance = {
 #Age of Discovery#
 unlock_vexvec_gloom_stalker_elite_advance = {
 	age = age_3_discovery
-	icon = pike_square
+	icon = spanish_square
 	requires = unlock_halberdiers_advance
 	potential = {
 		has_or_had_tag = A331
@@ -46,7 +46,7 @@ INJECT:unlock_hunters_advance = {
 #Age of Revolutions#
 vexvec_gloom_stalker_riflemen = {
 	age = age_6_revolutions
-	icon = napoleonic_warfare
+	icon = long_rifle
 	requires = unlock_sharpshooters_advance
 	potential = {
 		has_or_had_tag = A331

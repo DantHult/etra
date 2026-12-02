@@ -43,7 +43,7 @@ elven_grand_code = {
 }
 unlock_lutin_bladesinger_advance = {
 	age = age_3_discovery
-	icon = pike_square
+	icon = spanish_square
 	potential = {
 		culture = culture:lutin_culture
 	}
@@ -80,7 +80,7 @@ elven_long_lived = {
 
 elven_experimental_riflemen = {
 	age = age_6_revolutions
-	icon = napoleonic_warfare
+	icon = long_rifle
 	requires = unlock_sharpshooters_advance
 	potential = {
 		culture = { has_culture_group = culture_group:elven_group }

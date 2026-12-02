@@ -6627,7 +6627,7 @@ countries = {
 			}
 				starting_technology_level = 3 
 				include = "expl_western_aduna"
-				include = "eternalist_monarchy"
+				include = "eternalist_monarchy_no_coast"
 				government = {
 					ruler  = random 
 					type = monarchy
