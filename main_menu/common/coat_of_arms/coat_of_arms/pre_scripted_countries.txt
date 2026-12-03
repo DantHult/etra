@@ -7411,3 +7411,1105 @@ A419 = {
 	}
 
 }
+
+# Not yet assigned to a tag: rename the key to a country tag to use it.
+# Rebuilt from the CK3 arms coa_dynasty_15499 with vanilla emblems only.
+# Emblems draw back to front in file order.
+etra_rose_lion_sun = { # White roses, crowned lion with a cross, sun with a book
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 27 53 107 }
+	color2 = rgb { 102 0 0 }
+	color3 = yellow
+
+	# Stars on the blue half
+	colored_emblem = {
+		texture = "ce_star_05.dds"
+		color1 = white
+		color2 = white
+		color3 = white
+		instance = { position = { 0.06 0.05 } scale = { 0.07 0.07 } }
+		instance = { position = { 0.14 0.12 } scale = { 0.05 0.05 } }
+		instance = { position = { 0.22 0.27 } scale = { 0.05 0.05 } }
+		instance = { position = { 0.06 0.34 } scale = { 0.08 0.08 } }
+		instance = { position = { 0.40 0.39 } scale = { 0.04 0.04 } }
+		instance = { position = { 0.08 0.86 } scale = { 0.06 0.06 } }
+		instance = { position = { 0.44 0.83 } scale = { 0.08 0.08 } }
+		instance = { position = { 0.36 0.95 } scale = { 0.05 0.05 } }
+	}
+
+	# Rose stem with leaves
+	colored_emblem = {
+		texture = "ce_hawaii_lehua_flower.dds"
+		color1 = green_light
+		color2 = green_light
+		color3 = green_light
+		instance = { position = { 0.34 0.79 } scale = { 0.3 0.45 } rotation = -25 }
+	}
+
+	# White roses
+	colored_emblem = {
+		texture = "ce_rose_simple.dds"
+		color1 = rgb { 255 245 231 }
+		color2 = green_light
+		color3 = yellow
+		instance = { position = { 0.145 0.68 } scale = { -0.46 0.46 } }
+		instance = { position = { 0.435 0.61 } scale = { 0.49 0.49 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_rose_double.dds"
+		color1 = rgb { 255 245 231 }
+		color2 = green_light
+		color3 = yellow
+		instance = { position = { 0.29 0.47 } scale = { 0.57 0.57 } }
+	}
+
+	# Red half
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		instance = { position = { 0.75 0.5 } scale = { 0.5 1 } }
+	}
+
+	# Sun
+	colored_emblem = {
+		texture = "ce_sun_radiant_simple.dds"
+		color1 = rgb { 228 175 95 }
+		color2 = rgb { 228 175 95 }
+		color3 = rgb { 228 175 95 }
+		instance = { position = { 0.5 0 } scale = { 1 1 } }
+	}
+
+	# Lion holding the cross
+	colored_emblem = {
+		texture = "ce_lion_rampant_holding_cross.dds"
+		color1 = yellow
+		color2 = rgb { 135 15 0 }
+		color3 = white
+		instance = { position = { 0.73 0.6 } scale = { 0.8 0.8 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_crown_head.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.735 0.255 } scale = { 0.13 0.13 } }
+	}
+
+	# Gold line down the middle
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = yellow
+		instance = { position = { 0.5 0.5 } scale = { 0.012 1 } }
+	}
+
+	# Medallion
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = rgb { 165 114 43 }
+		instance = { position = { 0.5 0 } scale = { 0.779 0.779 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = black
+		instance = { position = { 0.5 0 } scale = { 0.713 0.713 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_frame_circle_border_mississippi.dds"
+		color1 = white
+		color2 = black
+		color3 = black
+		instance = { position = { 0.5 0 } scale = { 0.431 0.431 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = black
+		instance = { position = { 0.5 0 } scale = { 0.63 0.63 } }
+	}
+
+	# Book
+	colored_emblem = {
+		texture = "ce_evangile_orthodox.dds"
+		color1 = rgb { 252 244 232 }
+		color2 = rgb { 208 169 110 }
+		color3 = rgb { 252 244 232 }
+		instance = { position = { 0.5 0.088 } scale = { 0.22 0.22 } }
+	}
+}
+
+# Variations on etra_rose_lion_sun, also not yet assigned to a tag.
+etra_rose_lion_sun_quartered = { # Variation 1: quartered, roses and lions around a central sun
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 27 53 107 }
+	color2 = rgb { 102 0 0 }
+	color3 = yellow
+
+	# Stars in the blue quarters
+	colored_emblem = {
+		texture = "ce_star_05.dds"
+		color1 = white
+		color2 = white
+		color3 = white
+		instance = { position = { 0.05 0.07 } scale = { 0.05 0.05 } }
+		instance = { position = { 0.44 0.08 } scale = { 0.04 0.04 } }
+		instance = { position = { 0.06 0.43 } scale = { 0.04 0.04 } }
+		instance = { position = { 0.56 0.92 } scale = { 0.04 0.04 } }
+		instance = { position = { 0.95 0.58 } scale = { 0.05 0.05 } }
+		instance = { position = { 0.94 0.93 } scale = { 0.04 0.04 } }
+	}
+
+	# Red quarters
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		instance = { position = { 0.75 0.25 } scale = { 0.5 0.5 } }
+		instance = { position = { 0.25 0.75 } scale = { 0.5 0.5 } }
+	}
+
+	# Gold cross between the quarters
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = yellow
+		instance = { position = { 0.5 0.5 } scale = { 0.012 1 } }
+		instance = { position = { 0.5 0.5 } scale = { 1 0.018 } }
+	}
+
+	# Sun at the centre
+	colored_emblem = {
+		texture = "ce_sun_radiant_simple.dds"
+		color1 = rgb { 228 175 95 }
+		color2 = rgb { 228 175 95 }
+		color3 = rgb { 228 175 95 }
+		instance = { position = { 0.5 0.5 } scale = { 0.65 0.65 } }
+	}
+
+	# White roses in the blue quarters
+	colored_emblem = {
+		texture = "ce_rose_double.dds"
+		color1 = rgb { 255 245 231 }
+		color2 = green_light
+		color3 = yellow
+		instance = { position = { 0.25 0.25 } scale = { 0.5 0.5 } }
+		instance = { position = { 0.75 0.75 } scale = { 0.5 0.5 } }
+	}
+
+	# Crowned lions holding the cross in the red quarters
+	colored_emblem = {
+		texture = "ce_lion_rampant_holding_cross.dds"
+		color1 = yellow
+		color2 = rgb { 135 15 0 }
+		color3 = white
+		instance = { position = { 0.75 0.25 } scale = { 0.46 0.46 } }
+		instance = { position = { 0.25 0.75 } scale = { 0.46 0.46 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_crown_head.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.753 0.052 } scale = { 0.075 0.075 } }
+		instance = { position = { 0.253 0.552 } scale = { 0.075 0.075 } }
+	}
+
+	# Medallion with the book
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = rgb { 165 114 43 }
+		instance = { position = { 0.5 0.5 } scale = { 0.452 0.452 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = black
+		instance = { position = { 0.5 0.5 } scale = { 0.414 0.414 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_frame_circle_border_mississippi.dds"
+		color1 = white
+		color2 = black
+		color3 = black
+		instance = { position = { 0.5 0.5 } scale = { 0.25 0.25 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = black
+		instance = { position = { 0.5 0.5 } scale = { 0.365 0.365 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_evangile_orthodox.dds"
+		color1 = rgb { 252 244 232 }
+		color2 = rgb { 208 169 110 }
+		color3 = rgb { 252 244 232 }
+		instance = { position = { 0.5 0.5 } scale = { 0.18 0.18 } }
+	}
+}
+
+etra_rose_lion_sun_supporters = { # Variation 2: the sun with the rose and the lion either side
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 27 53 107 }
+	color2 = rgb { 102 0 0 }
+	color3 = yellow
+
+	# Stars on the blue half
+	colored_emblem = {
+		texture = "ce_star_05.dds"
+		color1 = white
+		color2 = white
+		color3 = white
+		instance = { position = { 0.05 0.07 } scale = { 0.06 0.06 } }
+		instance = { position = { 0.13 0.17 } scale = { 0.04 0.04 } }
+		instance = { position = { 0.04 0.3 } scale = { 0.05 0.05 } }
+		instance = { position = { 0.06 0.9 } scale = { 0.05 0.05 } }
+		instance = { position = { 0.36 0.93 } scale = { 0.04 0.04 } }
+	}
+
+	# Red half
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		instance = { position = { 0.75 0.5 } scale = { 0.5 1 } }
+	}
+
+	# Gold line down the middle
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = yellow
+		instance = { position = { 0.5 0.5 } scale = { 0.012 1 } }
+	}
+
+	# Sun
+	colored_emblem = {
+		texture = "ce_sun_radiant_simple.dds"
+		color1 = rgb { 228 175 95 }
+		color2 = rgb { 228 175 95 }
+		color3 = rgb { 228 175 95 }
+		instance = { position = { 0.5 0.45 } scale = { 1 1 } }
+	}
+
+	# Rose sprig
+	colored_emblem = {
+		texture = "ce_hawaii_lehua_flower.dds"
+		color1 = green_light
+		color2 = green_light
+		color3 = green_light
+		instance = { position = { 0.19 0.74 } scale = { 0.28 0.42 } rotation = 10 }
+	}
+
+	colored_emblem = {
+		texture = "ce_rose_double.dds"
+		color1 = rgb { 255 245 231 }
+		color2 = green_light
+		color3 = yellow
+		instance = { position = { 0.18 0.5 } scale = { 0.5 0.5 } }
+	}
+
+	# Crowned lion holding the cross
+	colored_emblem = {
+		texture = "ce_lion_rampant_holding_cross.dds"
+		color1 = yellow
+		color2 = rgb { 135 15 0 }
+		color3 = white
+		instance = { position = { 0.8 0.55 } scale = { 0.72 0.72 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_crown_head.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.8045 0.2395 } scale = { 0.117 0.117 } }
+	}
+
+	# Medallion with the book
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = rgb { 165 114 43 }
+		instance = { position = { 0.5 0.45 } scale = { 0.662 0.662 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = black
+		instance = { position = { 0.5 0.45 } scale = { 0.606 0.606 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_frame_circle_border_mississippi.dds"
+		color1 = white
+		color2 = black
+		color3 = black
+		instance = { position = { 0.5 0.45 } scale = { 0.366 0.366 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = black
+		instance = { position = { 0.5 0.45 } scale = { 0.536 0.536 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_evangile_orthodox.dds"
+		color1 = rgb { 252 244 232 }
+		color2 = rgb { 208 169 110 }
+		color3 = rgb { 252 244 232 }
+		instance = { position = { 0.5 0.45 } scale = { 0.27 0.27 } }
+	}
+}
+
+etra_rose_lion_sun_dawn = { # Variation 3: the sun rising over a crowned lion walking
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 27 53 107 }
+	color2 = rgb { 102 0 0 }
+	color3 = yellow
+
+	# Starry sky
+	colored_emblem = {
+		texture = "ce_star_05.dds"
+		color1 = white
+		color2 = white
+		color3 = white
+		instance = { position = { 0.04 0.06 } scale = { 0.05 0.05 } }
+		instance = { position = { 0.12 0.1 } scale = { 0.035 0.035 } }
+		instance = { position = { 0.22 0.05 } scale = { 0.04 0.04 } }
+		instance = { position = { 0.05 0.48 } scale = { 0.04 0.04 } }
+		instance = { position = { 0.27 0.5 } scale = { 0.035 0.035 } }
+		instance = { position = { 0.78 0.05 } scale = { 0.04 0.04 } }
+		instance = { position = { 0.88 0.1 } scale = { 0.035 0.035 } }
+		instance = { position = { 0.96 0.06 } scale = { 0.05 0.05 } }
+		instance = { position = { 0.95 0.48 } scale = { 0.04 0.04 } }
+		instance = { position = { 0.73 0.5 } scale = { 0.035 0.035 } }
+	}
+
+	# Sun rising with the book
+	colored_emblem = {
+		texture = "ce_sun_radiant_simple.dds"
+		color1 = rgb { 228 175 95 }
+		color2 = rgb { 228 175 95 }
+		color3 = rgb { 228 175 95 }
+		instance = { position = { 0.5 0.56 } scale = { 1.05 1.05 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = rgb { 165 114 43 }
+		instance = { position = { 0.5 0.56 } scale = { 0.779 0.779 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = black
+		instance = { position = { 0.5 0.56 } scale = { 0.713 0.713 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_frame_circle_border_mississippi.dds"
+		color1 = white
+		color2 = black
+		color3 = black
+		instance = { position = { 0.5 0.56 } scale = { 0.431 0.431 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = black
+		instance = { position = { 0.5 0.56 } scale = { 0.63 0.63 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_evangile_orthodox.dds"
+		color1 = rgb { 252 244 232 }
+		color2 = rgb { 208 169 110 }
+		color3 = rgb { 252 244 232 }
+		instance = { position = { 0.5 0.472 } scale = { 0.19 0.19 } }
+	}
+
+	# White roses in the sky
+	colored_emblem = {
+		texture = "ce_rose_double.dds"
+		color1 = rgb { 255 245 231 }
+		color2 = green_light
+		color3 = yellow
+		instance = { position = { 0.12 0.28 } scale = { 0.42 0.42 } }
+		instance = { position = { 0.88 0.28 } scale = { 0.42 0.42 } }
+	}
+
+	# Red ground and gold horizon
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		instance = { position = { 0.5 0.78 } scale = { 1 0.44 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = yellow
+		instance = { position = { 0.5 0.56 } scale = { 1 0.02 } }
+	}
+
+	# Crowned lion walking with the cross
+	colored_emblem = {
+		texture = "ce_lion_passant_crowned_cross_patriarchal.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.5 0.78 } scale = { 0.47 0.47 } }
+	}
+}
+
+# Not yet assigned to a tag: rename the key to a country tag to use it.
+# Rebuilt from the CK3 arms coa_house_12732 with vanilla emblems only.
+etra_wolves_sun_waves = { # Compass sun over three red wolves and waves, per bend sinister
+	pattern = "pattern_solid.dds"
+	color1 = blue
+	color2 = white
+	color3 = red
+
+	# Blue above the diagonal, white below
+	colored_emblem = {
+		texture = "ce_per_bend_sinister.dds"
+		color1 = white
+		color2 = blue
+		color3 = blue
+	}
+
+	# Waves along the bottom
+	colored_emblem = {
+		texture = "ce_bars_03_undy_shield.dds"
+		color1 = blue
+		color2 = blue
+		color3 = blue
+		instance = { position = { 0.5 0.9 } scale = { 1 0.27 } }
+	}
+
+	# Sunburst
+	colored_emblem = {
+		texture = "ce_star_16_variant.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.25 0.31 } scale = { 0.774 0.774 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_star_16.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.25 0.31 } scale = { 0.68 0.68 } rotation = 11.25 }
+	}
+
+	# Inscription ring (two rows)
+	colored_emblem = {
+		texture = "ce_frame_circle_border_mississippi.dds"
+		color1 = white
+		color2 = blue
+		color3 = blue
+		instance = { position = { 0.25 0.31 } scale = { 0.415 0.415 } }
+		instance = { position = { 0.25 0.31 } scale = { 0.375 0.375 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = blue
+		instance = { position = { 0.25 0.31 } scale = { 0.545 0.545 } }
+	}
+
+	# Gold ring and compass star
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = yellow
+		instance = { position = { 0.25 0.31 } scale = { 0.511 0.511 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = blue
+		instance = { position = { 0.25 0.31 } scale = { 0.467 0.467 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_star_08_variant.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.25 0.31 } scale = { 0.315 0.315 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_star_08_variant.dds"
+		color1 = blue
+		color2 = blue
+		color3 = blue
+		instance = { position = { 0.25 0.31 } scale = { 0.22 0.22 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = yellow
+		instance = { position = { 0.25 0.31 } scale = { 0.06 0.06 } }
+	}
+
+	# Three red wolves
+	colored_emblem = {
+		texture = "ce_wolf_passant.dds"
+		color1 = red
+		color2 = rgb { 69 9 9 }
+		color3 = green
+		instance = { position = { 0.91 0.27 } scale = { -0.28 0.21 } }
+		instance = { position = { 0.835 0.43 } scale = { -0.42 0.3 } }
+		instance = { position = { 0.7 0.64 } scale = { -0.55 0.4 } }
+	}
+
+	# Gold band on the diagonal: stacked divider lines, each set slightly lower
+	colored_emblem = {
+		texture = "ce_divider_per_bend.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.5 0.4856 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.4875 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.4894 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.4913 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.4933 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.4952 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.4971 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.499 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.501 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.5029 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.5048 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.5067 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.5087 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.5106 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.5125 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.5144 } scale = { -1.3 1.3 } }
+	}
+
+	# Crown of rue: cinquefoils and balls on the blue side of the gold band
+	colored_emblem = {
+		texture = "ce_cinquefoil.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = green
+		instance = { position = { 0.0101 0.9550 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.0934 0.8717 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.1768 0.7884 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.2601 0.7050 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.3434 0.6217 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.4268 0.5384 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.5101 0.4550 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.5934 0.3717 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.6768 0.2884 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.7601 0.2050 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.8434 0.1217 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.9268 0.0384 } scale = { 0.058 0.058 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = yellow
+		instance = { position = { 0.0551 0.9209 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.1384 0.8375 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.2218 0.7542 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.3051 0.6709 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.3884 0.5875 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.4718 0.5042 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.5551 0.4209 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.6384 0.3375 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.7218 0.2542 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.8051 0.1709 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.8884 0.0875 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.9718 0.0042 } scale = { 0.0375 0.0375 } }
+	}
+}
+
+# Variations on etra_wolves_sun_waves, also not yet assigned to a tag.
+etra_wolves_sun_waves_horizontal = { # Variation 1: blue band with the sun over three wolves in a row
+	pattern = "pattern_solid.dds"
+	color1 = white
+	color2 = white
+	color3 = red
+
+	# Waves along the bottom
+	colored_emblem = {
+		texture = "ce_bars_03_undy_shield.dds"
+		color1 = blue
+		color2 = blue
+		color3 = blue
+		instance = { position = { 0.5 0.9 } scale = { 1 0.27 } }
+	}
+
+	# Blue upper band
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = blue
+		instance = { position = { 0.5 0.23 } scale = { 1 0.46 } }
+	}
+
+	# Sunburst
+	colored_emblem = {
+		texture = "ce_star_16_variant.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.5 0.23 } scale = { 0.5728 0.5728 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_star_16.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.5 0.23 } scale = { 0.5032 0.5032 } rotation = 11.25 }
+	}
+
+	# Inscription ring
+	colored_emblem = {
+		texture = "ce_frame_circle_border_mississippi.dds"
+		color1 = white
+		color2 = blue
+		color3 = blue
+		instance = { position = { 0.5 0.23 } scale = { 0.3071 0.3071 } }
+		instance = { position = { 0.5 0.23 } scale = { 0.2775 0.2775 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = blue
+		instance = { position = { 0.5 0.23 } scale = { 0.4033 0.4033 } }
+	}
+
+	# Gold ring and compass star
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = yellow
+		instance = { position = { 0.5 0.23 } scale = { 0.3781 0.3781 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = blue
+		instance = { position = { 0.5 0.23 } scale = { 0.3456 0.3456 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_star_08_variant.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.5 0.23 } scale = { 0.2331 0.2331 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_star_08_variant.dds"
+		color1 = blue
+		color2 = blue
+		color3 = blue
+		instance = { position = { 0.5 0.23 } scale = { 0.1628 0.1628 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = yellow
+		instance = { position = { 0.5 0.23 } scale = { 0.0444 0.0444 } }
+	}
+
+	# Crown of rue along the band
+	colored_emblem = {
+		texture = "ce_cinquefoil.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = green
+		instance = { position = { 0.0208 0.4265 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.1042 0.4265 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.1875 0.4265 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.2708 0.4265 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.3542 0.4265 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.4375 0.4265 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.5208 0.4265 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.6042 0.4265 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.6875 0.4265 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.7708 0.4265 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.8542 0.4265 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.9375 0.4265 } scale = { 0.058 0.058 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = yellow
+		instance = { position = { 0.0625 0.437 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.1458 0.437 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.2292 0.437 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.3125 0.437 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.3958 0.437 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.4792 0.437 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.5625 0.437 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.6458 0.437 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.7292 0.437 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.8125 0.437 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.8958 0.437 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.9792 0.437 } scale = { 0.0375 0.0375 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = yellow
+		instance = { position = { 0.5 0.46 } scale = { 1 0.03 } }
+	}
+
+	# Three red wolves in a row
+	colored_emblem = {
+		texture = "ce_wolf_passant.dds"
+		color1 = red
+		color2 = rgb { 69 9 9 }
+		color3 = green
+		instance = { position = { 0.2 0.635 } scale = { -0.4 0.33 } }
+		instance = { position = { 0.5 0.635 } scale = { -0.4 0.33 } }
+		instance = { position = { 0.8 0.635 } scale = { -0.4 0.33 } }
+	}
+}
+
+etra_wolves_sun_waves_vertical = { # Variation 2: blue hoist with the sun, three wolves one above another
+	pattern = "pattern_solid.dds"
+	color1 = white
+	color2 = white
+	color3 = red
+
+	# Waves along the bottom
+	colored_emblem = {
+		texture = "ce_bars_03_undy_shield.dds"
+		color1 = blue
+		color2 = blue
+		color3 = blue
+		instance = { position = { 0.5 0.9 } scale = { 1 0.27 } }
+	}
+
+	# Blue hoist
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = blue
+		instance = { position = { 0.21 0.5 } scale = { 0.42 1 } }
+	}
+
+	# Sunburst
+	colored_emblem = {
+		texture = "ce_star_16_variant.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.21 0.5 } scale = { 0.6192 0.6192 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_star_16.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.21 0.5 } scale = { 0.544 0.544 } rotation = 11.25 }
+	}
+
+	# Inscription ring
+	colored_emblem = {
+		texture = "ce_frame_circle_border_mississippi.dds"
+		color1 = white
+		color2 = blue
+		color3 = blue
+		instance = { position = { 0.21 0.5 } scale = { 0.332 0.332 } }
+		instance = { position = { 0.21 0.5 } scale = { 0.3 0.3 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = blue
+		instance = { position = { 0.21 0.5 } scale = { 0.436 0.436 } }
+	}
+
+	# Gold ring and compass star
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = yellow
+		instance = { position = { 0.21 0.5 } scale = { 0.4088 0.4088 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = blue
+		instance = { position = { 0.21 0.5 } scale = { 0.3736 0.3736 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_star_08_variant.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.21 0.5 } scale = { 0.252 0.252 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_star_08_variant.dds"
+		color1 = blue
+		color2 = blue
+		color3 = blue
+		instance = { position = { 0.21 0.5 } scale = { 0.176 0.176 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = yellow
+		instance = { position = { 0.21 0.5 } scale = { 0.048 0.048 } }
+	}
+
+	# Crown of rue down the division
+	colored_emblem = {
+		texture = "ce_cinquefoil.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = green
+		instance = { position = { 0.3977 0.0312 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.3977 0.1562 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.3977 0.2812 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.3977 0.4062 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.3977 0.5312 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.3977 0.6562 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.3977 0.7812 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.3977 0.9062 } scale = { 0.058 0.058 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = yellow
+		instance = { position = { 0.4047 0.0938 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.4047 0.2188 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.4047 0.3438 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.4047 0.4688 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.4047 0.5938 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.4047 0.7188 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.4047 0.8438 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.4047 0.9688 } scale = { 0.0375 0.0375 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = yellow
+		instance = { position = { 0.42 0.5 } scale = { 0.02 1 } }
+	}
+
+	# Three red wolves one above another
+	colored_emblem = {
+		texture = "ce_wolf_passant.dds"
+		color1 = red
+		color2 = rgb { 69 9 9 }
+		color3 = green
+		instance = { position = { 0.715 0.14 } scale = { -0.36 0.3 } }
+		instance = { position = { 0.715 0.395 } scale = { -0.36 0.3 } }
+		instance = { position = { 0.715 0.65 } scale = { -0.36 0.3 } }
+	}
+}
+
+etra_wolves_sun_waves_diagonal = { # Variation 3: three wolves walking up a white diagonal stripe
+	pattern = "pattern_solid.dds"
+	color1 = blue
+	color2 = white
+	color3 = red
+
+	# White waves along the bottom
+	colored_emblem = {
+		texture = "ce_bars_03_undy_shield.dds"
+		color1 = white
+		color2 = white
+		color3 = white
+		instance = { position = { 0.5 0.9 } scale = { 1 0.27 } }
+	}
+
+	# Sunburst
+	colored_emblem = {
+		texture = "ce_star_16_variant.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.2 0.27 } scale = { 0.6192 0.6192 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_star_16.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.2 0.27 } scale = { 0.544 0.544 } rotation = 11.25 }
+	}
+
+	# Inscription ring
+	colored_emblem = {
+		texture = "ce_frame_circle_border_mississippi.dds"
+		color1 = white
+		color2 = blue
+		color3 = blue
+		instance = { position = { 0.2 0.27 } scale = { 0.332 0.332 } }
+		instance = { position = { 0.2 0.27 } scale = { 0.3 0.3 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = blue
+		instance = { position = { 0.2 0.27 } scale = { 0.436 0.436 } }
+	}
+
+	# Gold ring and compass star
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = yellow
+		instance = { position = { 0.2 0.27 } scale = { 0.4088 0.4088 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = blue
+		instance = { position = { 0.2 0.27 } scale = { 0.3736 0.3736 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_star_08_variant.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.2 0.27 } scale = { 0.252 0.252 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_star_08_variant.dds"
+		color1 = blue
+		color2 = blue
+		color3 = blue
+		instance = { position = { 0.2 0.27 } scale = { 0.176 0.176 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = yellow
+		instance = { position = { 0.2 0.27 } scale = { 0.048 0.048 } }
+	}
+
+	# White diagonal stripe
+	colored_emblem = {
+		texture = "ce_bend_bendlet.dds"
+		color1 = white
+		color2 = white
+		color3 = white
+		instance = { position = { 0.5 0.5 } scale = { -1.5 1.5 } }
+	}
+
+	# Gold edges: stacked divider lines, each set slightly lower
+	colored_emblem = {
+		texture = "ce_divider_per_bend.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = yellow
+		instance = { position = { 0.5 0.3386 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.3405 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.3424 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.3443 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.3463 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.3482 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.3501 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.352 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.354 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.3559 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.3578 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.3597 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.3617 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.3636 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.3655 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.3674 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.6326 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.6345 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.6364 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.6383 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.6403 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.6422 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.6441 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.646 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.648 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.6499 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.6518 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.6537 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.6557 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.6576 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.6595 } scale = { -1.3 1.3 } }
+		instance = { position = { 0.5 0.6614 } scale = { -1.3 1.3 } }
+	}
+
+	# Crowns of rue along both edges of the stripe
+	colored_emblem = {
+		texture = "ce_cinquefoil.dds"
+		color1 = yellow
+		color2 = yellow
+		color3 = green
+		instance = { position = { 0.0087 0.8095 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.0862 0.7319 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.1638 0.6544 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.2413 0.5768 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.3188 0.4993 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.3964 0.4218 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.4739 0.3442 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.5515 0.2667 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.629 0.1891 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.7066 0.1116 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.7841 0.034 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.1771 1.0047 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.2547 0.9272 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.3322 0.8497 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.4097 0.7721 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.4873 0.6946 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.5648 0.617 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.6424 0.5395 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.7199 0.4619 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.7975 0.3844 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.875 0.3068 } scale = { 0.058 0.058 } }
+		instance = { position = { 0.9526 0.2293 } scale = { 0.058 0.058 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = yellow
+		instance = { position = { 0.0508 0.7782 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.1283 0.7007 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.2059 0.6231 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.2834 0.5456 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.3609 0.468 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.4385 0.3905 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.516 0.3129 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.5936 0.2354 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.6711 0.1578 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.7487 0.0803 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.8262 0.0027 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.2126 0.9585 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.2901 0.8809 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.3676 0.8034 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.4452 0.7258 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.5227 0.6483 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.6003 0.5708 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.6778 0.4932 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.7554 0.4157 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.8329 0.3381 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.9105 0.2606 } scale = { 0.0375 0.0375 } }
+		instance = { position = { 0.988 0.183 } scale = { 0.0375 0.0375 } }
+	}
+
+	# Three red wolves walking up the stripe
+	colored_emblem = {
+		texture = "ce_wolf_passant.dds"
+		color1 = red
+		color2 = rgb { 69 9 9 }
+		color3 = green
+		instance = { position = { 0.27 0.73 } scale = { -0.275 0.255 } }
+		instance = { position = { 0.5 0.5 } scale = { -0.275 0.255 } }
+		instance = { position = { 0.73 0.27 } scale = { -0.275 0.255 } }
+	}
+}
