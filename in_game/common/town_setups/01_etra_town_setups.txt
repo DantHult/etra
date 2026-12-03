@@ -95,4 +95,17 @@ iboros_coastal_town = {
 	wharf = 1
 }
 
+# Vexvec (A331): the silk-weaving capital at the hub of the web, and its gate and treasury towns
+darothari_web_city = {
+	temple = 1
+	marketplace = 2
+	fine_cloth_guild = 2
+	cloth_guild = 1
+	weapon_guild = 1
+	mason = 2
+}
 
+darothari_web_town = {
+	marketplace = 1
+	mason = 1
+}

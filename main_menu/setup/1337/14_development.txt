@@ -26,6 +26,7 @@ development = {
 	woods = -1
 	desert = -3
 	jungle = -4
+	cave_fungus = -1 # Etra underground vegetation (Vexvec's caverns)
 
 	#climate
 	tropical = -3
@@ -36,13 +37,15 @@ development = {
 	mediterranean = 2
 	continental = 1
 	arctic = -5
-	
+	subterranean = 0 # Etra underground climate; listed so the omission is deliberate
+
 	#topography
 	flatland = 1
 	mountains = -3
 	hills = -2
 	plateau = -1
 	wetlands = -4
+	caverns = 0 # Etra underground topography; listed so the omission is deliberate
 
 
 	# regions
@@ -68,8 +71,10 @@ development = {
 	aita_central_area = -8
 	# provinces
 	eternal_city_province = 6
+	erebus_prov_2 = 2 # Morath: the hub of Vexvec's web
 
 	#unique locations
 	eternalcity1 = 7
+	aita120 = 3 # Agolacose: the centre of the web
 	
 }

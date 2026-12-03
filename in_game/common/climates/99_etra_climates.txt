@@ -11,6 +11,8 @@ subterranean = {
 		# EU5 continental effects baseline
 		local_population_capacity_modifier = 0.50
 		free_capacity_attracts_pops = yes
+		# Daylight Denied: the sunless dark withers the enslaved, whoever owns the location
+		local_slaves_pop_growth = -0.001
 	}
 	
 	debug_color = rgb { 24 26 27 } #

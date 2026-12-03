@@ -4044,4 +4044,125 @@ road_network = {
 		to = torrent157
 		type = gravel_road
 	}}
+	# Vexvec (A331): the eight legs of the web, from Agolacose to each gallery mouth
+	roads = {{
+		from = aita120
+		to = aita125
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita125
+		to = aita126
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita126
+		to = aita121
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita121
+		to = aita147
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita125
+		to = aita123
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita123
+		to = aita122
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita122
+		to = aita153
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita125
+		to = aita135
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita135
+		to = aita124
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita124
+		to = aita116
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita120
+		to = aita130
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita130
+		to = aita127
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita127
+		to = aita143
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita130
+		to = aita131
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita131
+		to = aita129
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita129
+		to = aita111
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita120
+		to = aita133
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita133
+		to = aita132
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita132
+		to = aita109
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita133
+		to = aita134
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita134
+		to = aita107
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita133
+		to = testprovince245
+		type = gravel_road
+	}}
+	roads = {{
+		from = testprovince245
+		to = aita136
+		type = gravel_road
+	}}
+	roads = {{
+		from = aita136
+		to = aita105
+		type = gravel_road
+	}}
 }

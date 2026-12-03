@@ -11,4 +11,119 @@ locations = {
 			}
 		}
 	}
+	# Vexvec (A331): the eight gallery mouths, the Wellspring and the River Gate
+	aita147 = {
+		timed_modifiers = {
+			timed_modifiers = {
+				{
+					modifier = "vexvec_gallery_mouth"
+					start_date = 1111.1.1
+					date = 9999.1.1
+					size = 1
+				}
+				{
+					modifier = "vexvec_the_river_gate"
+					start_date = 1111.1.1
+					date = 9999.1.1
+					size = 1
+				}
+			}
+		}
+	}
+	aita153 = {
+		timed_modifiers = {
+			timed_modifiers = {
+				{
+					modifier = "vexvec_gallery_mouth"
+					start_date = 1111.1.1
+					date = 9999.1.1
+					size = 1
+				}
+			}
+		}
+	}
+	aita116 = {
+		timed_modifiers = {
+			timed_modifiers = {
+				{
+					modifier = "vexvec_gallery_mouth"
+					start_date = 1111.1.1
+					date = 9999.1.1
+					size = 1
+				}
+			}
+		}
+	}
+	aita143 = {
+		timed_modifiers = {
+			timed_modifiers = {
+				{
+					modifier = "vexvec_gallery_mouth"
+					start_date = 1111.1.1
+					date = 9999.1.1
+					size = 1
+				}
+			}
+		}
+	}
+	aita111 = {
+		timed_modifiers = {
+			timed_modifiers = {
+				{
+					modifier = "vexvec_gallery_mouth"
+					start_date = 1111.1.1
+					date = 9999.1.1
+					size = 1
+				}
+			}
+		}
+	}
+	aita109 = {
+		timed_modifiers = {
+			timed_modifiers = {
+				{
+					modifier = "vexvec_gallery_mouth"
+					start_date = 1111.1.1
+					date = 9999.1.1
+					size = 1
+				}
+			}
+		}
+	}
+	aita107 = {
+		timed_modifiers = {
+			timed_modifiers = {
+				{
+					modifier = "vexvec_gallery_mouth"
+					start_date = 1111.1.1
+					date = 9999.1.1
+					size = 1
+				}
+			}
+		}
+	}
+	aita105 = {
+		timed_modifiers = {
+			timed_modifiers = {
+				{
+					modifier = "vexvec_gallery_mouth"
+					start_date = 1111.1.1
+					date = 9999.1.1
+					size = 1
+				}
+			}
+		}
+	}
+	aita121 = {
+		timed_modifiers = {
+			timed_modifiers = {
+				{
+					modifier = "vexvec_the_wellspring"
+					start_date = 1111.1.1
+					date = 9999.1.1
+					size = 1
+				}
+			}
+		}
+	}
 }

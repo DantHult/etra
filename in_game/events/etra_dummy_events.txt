@@ -964,6 +964,9 @@ etra_dummy_events.1 = {
 		add_country_modifier = { modifier = ven_mare_nostrum days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = ven_murano_glass_industry days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = ven_reforms_of_lazzaretto_vecchio days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = vexvec_gallery_mouth days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = vexvec_the_river_gate days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = vexvec_the_wellspring days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = vij_arirayavibhada days = 1 mode = replace } }
 		add_country_modifier = { modifier = vij_astadiggajas_modifier days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = vij_bukka_raya_reign days = 1 mode = replace } }

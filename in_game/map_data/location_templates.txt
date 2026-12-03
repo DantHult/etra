@@ -2048,21 +2048,21 @@ etra2018 = { topography = hills vegetation = sparse climate = continental religi
 etra202 = { topography = hills vegetation = grasslands climate = continental religion = manyfold culture = wetsuweten_culture raw_material = stone}
 etra194 = { topography = hills vegetation = grasslands climate = continental religion = manyfold culture = wetsuweten_culture raw_material = silver}
 etra180 = { topography = hills vegetation = grasslands climate = continental religion = manyfold culture = wetsuweten_culture raw_material = fruit}
-aita153 = { topography = hills vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = legumes}
+aita153 = { topography = hills vegetation = grasslands climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = legumes}
 aita147 = { topography = hills vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = stone}
 etra142 = { topography = flatland vegetation = woods climate = continental religion = manyfold culture = wetsuweten_culture raw_material = lumber}
 aita115 = { topography = flatland vegetation = woods climate = continental religion = manyfold culture = wetsuweten_culture raw_material = millet}
 aita117 = { topography = flatland vegetation = woods climate = continental religion = manyfold culture = wetsuweten_culture raw_material = wheat}
 etra857 = { topography = flatland vegetation = grasslands climate = continental religion = manyfold culture = wetsuweten_culture raw_material = fruit}
-aita145 = { topography = hills vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = stone}
+aita145 = { topography = hills vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = wool}
 aita119 = { topography = hills vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = iron}
 aita146 = { topography = hills vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = wine}
 aita109 = { topography = hills vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = coal}
-aita114 = { topography = hills vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = iron}
-aita110 = { topography = hills vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = stone}
-aita138 = { topography = hills vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = iron}
+aita114 = { topography = hills vegetation = woods climate = oceanic religion = spider_cult_religion culture = darothari_culture raw_material = iron}
+aita110 = { topography = hills vegetation = woods climate = oceanic religion = spider_cult_religion culture = darothari_culture raw_material = stone}
+aita138 = { topography = hills vegetation = woods climate = oceanic religion = spider_cult_religion culture = darothari_culture raw_material = iron}
 aita111 = { topography = hills vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = legumes}
-aita139 = { topography = hills vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = iron}
+aita139 = { topography = hills vegetation = forest climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = wool}
 aita140 = { topography = hills vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = millet}
 aita132 = { topography = caverns vegetation = cave_fungus climate = subterranean religion = spider_cult_religion culture = darothari_culture raw_material = wild_game}
 aita129 = { topography = caverns vegetation = cave_fungus climate = subterranean religion = spider_cult_religion culture = darothari_culture raw_material = potato}
@@ -2071,12 +2071,12 @@ aita125 = { topography = caverns vegetation = cave_fungus climate = subterranean
 aita126 = { topography = caverns vegetation = cave_fungus climate = subterranean religion = spider_cult_religion culture = darothari_culture raw_material = silk}
 aita133 = { topography = caverns vegetation = cave_fungus climate = subterranean religion = spider_cult_religion culture = darothari_culture raw_material = marble}
 aita135 = { topography = caverns vegetation = cave_fungus climate = subterranean religion = spider_cult_religion culture = darothari_culture raw_material = potato}
-testprovince245 = { topography = caverns vegetation = cave_fungus climate = subterranean religion = spider_cult_religion culture = darothari_culture raw_material = iron}
+testprovince245 = { topography = caverns vegetation = cave_fungus climate = subterranean religion = spider_cult_religion culture = darothari_culture raw_material = saltpeter}
 aita130 = { topography = caverns vegetation = cave_fungus climate = subterranean religion = spider_cult_religion culture = darothari_culture raw_material = copper}
 aita131 = { topography = caverns vegetation = cave_fungus climate = subterranean religion = spider_cult_religion culture = darothari_culture raw_material = iron}
 aita = { topography = mountains vegetation = cave_fungus climate = subterranean}
-aita105 = { topography = mountains vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = silver}
-aita107 = { topography = mountains vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = potato}
+aita105 = { topography = mountains vegetation = forest climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = silver}
+aita107 = { topography = mountains vegetation = forest climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = potato}
 aita134 = { topography = caverns vegetation = cave_fungus climate = subterranean religion = spider_cult_religion culture = darothari_culture raw_material = potato}
 aita136 = { topography = caverns vegetation = cave_fungus climate = subterranean religion = spider_cult_religion culture = darothari_culture raw_material = gems}
 aita116 = { topography = mountains vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = marble}
@@ -2086,8 +2086,8 @@ aita124 = { topography = caverns vegetation = cave_fungus climate = subterranean
 aita121 = { topography = caverns vegetation = cave_fungus climate = subterranean religion = spider_cult_religion culture = darothari_culture raw_material = fish}
 adune9 = { topography = mountains vegetation = forest climate = arctic}
 aita141 = { topography = mountains vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = iron}
-aita142 = { topography = mountains vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = iron}
-aita143 = { topography = mountains vegetation = woods climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = potato}
+aita142 = { topography = mountains vegetation = forest climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = iron}
+aita143 = { topography = mountains vegetation = forest climate = continental religion = spider_cult_religion culture = darothari_culture raw_material = potato}
 aita127 = { topography = caverns vegetation = cave_fungus climate = subterranean religion = spider_cult_religion culture = darothari_culture raw_material = potato}
 etra84 = { topography = flatland vegetation = forest climate = continental religion = manyfold culture = wetsuweten_culture raw_material = fruit}
 etra163 = { topography = flatland vegetation = forest climate = continental religion = manyfold culture = wetsuweten_culture raw_material = wine}

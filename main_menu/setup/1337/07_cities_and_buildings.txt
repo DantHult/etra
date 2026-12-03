@@ -144,7 +144,10 @@ locations = {
 	
 	
 	#Erebum
-	aita120 = 	{ rank = city	town_setup = baltic_town }	
+	aita120 = 	{ rank = city	town_setup = darothari_web_city }	
+	aita125 = 	{ rank = town	town_setup = darothari_web_town }	# the treasury, inner spiral
+	aita147 = 	{ rank = town	town_setup = darothari_web_town }	# gate 1, the river gate
+	aita109 = 	{ rank = town	town_setup = darothari_web_town }	# gate 6, toward Thanokia
 	
 	
 	#exalted horde
