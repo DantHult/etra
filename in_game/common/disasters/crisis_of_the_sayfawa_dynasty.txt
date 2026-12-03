@@ -1,0 +1,54 @@
+﻿# etra: vanilla crisis_of_the_sayfawa_dynasty switched off - it needs the KBO tag and dynasty:sayfawa_dynasty, which is not on Etra's map.
+# Exact copy of the vanilla file except the blocks marked 'etra: switched off'.
+
+crisis_of_the_sayfawa_dynasty = {
+
+	image = "gfx/interface/illustrations/disaster/decline_of_mali_disaster.dds"
+	
+	monthly_spawn_chance = monthly_spawn_chance_very_high
+
+	fire_only_once = yes
+
+	can_start = { always = no } # etra: switched off, needed the KBO tag and dynasty:sayfawa_dynasty (not on Etra's map); vanilla block was 20 lines
+	
+
+	can_end = {
+		crisis_of_the_sayfawa_dynasty_end_trigger = yes
+	}
+	modifier = {
+		global_estate_target_satisfaction = medium_permanent_target_satisfaction_penalty
+		monthly_legitimacy = -0.3
+		monthly_rebel_growth = 0.015
+		global_crown_estate_power = -0.2
+		
+	}
+	
+	on_start = {
+		trigger_event_non_silently = crisis_of_the_sayfawa_dynasty.1
+	}
+	on_end = {
+		trigger_event_non_silently = crisis_of_the_sayfawa_dynasty.6
+	}
+	
+	on_monthly = {
+
+		random_list = {
+			13 = { custom_tooltip = an_event_occurs_tt }
+			87 = { custom_tooltip = no_event_occurs_tt }
+		}
+
+		hidden_effect = {
+			random_list = {
+		
+				2500 = {}
+				50 = { trigger_event_silently = crisis_of_the_sayfawa_dynasty.2 }
+				90 = { trigger_event_silently = crisis_of_the_sayfawa_dynasty.3 }
+				90 = { trigger_event_silently = crisis_of_the_sayfawa_dynasty.4 }
+				90 = { trigger_event_silently = crisis_of_the_sayfawa_dynasty.5 }
+				50 = { trigger_event_silently = crisis_of_the_sayfawa_dynasty.7 }
+			}
+			
+		}
+		
+	}
+}

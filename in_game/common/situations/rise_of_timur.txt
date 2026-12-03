@@ -15,8 +15,9 @@
 			tag = TIM
 			is_neighbor_of = c:TIM
 			is_subject_of = c:TIM
-			is_enemy_of = c:TIM
-			is_rival_of = c:TIM
+			# etra: is_enemy_of and is_rival_of log an error when TIM does not exist, and TIM is not on Etra's map
+			# is_enemy_of = c:TIM
+			# is_rival_of = c:TIM
 			capital.sub_continent = sub_continent:central_asia
 			capital.sub_continent = sub_continent:middle_east
 			capital.sub_continent = sub_continent:south_asia

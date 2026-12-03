@@ -5,13 +5,14 @@
 
 	potential = {
 		always = no
-		OR = {
-			culture = culture:mongolian_culture
-			ruler ?= { 
-				has_dynasty = yes
-				dynasty ?= dynasty:borjigin_dynasty
-			}
-		}
+		# etra: OR block commented out, dynasty:borjigin_dynasty is not on Etra's map and logged an error even behind always = no
+		# OR = {
+			# culture = culture:mongolian_culture
+			# ruler ?= {
+				# has_dynasty = yes
+				# dynasty ?= dynasty:borjigin_dynasty
+			# }
+		# }
 		country_type = army
 	}
 	

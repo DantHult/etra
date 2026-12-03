@@ -29,8 +29,66 @@
 	country_modifier = {
 		global_nobles_estate_power = 0.33
 		nobles_estate_target_satisfaction = medium_permanent_target_satisfaction
-		nobles_estate_min_tax = 0.05	
+		nobles_estate_min_tax = 0.05
 		government_reform_slots = 1
 	}
 	years = 2
+}
+
+# etra: vanilla catalan_merchant_privileges (country_specific.txt) needs the ARA tag, which is not on Etra's map.
+# Exact copy of vanilla except potential. The old potential could never pass (country_exists = c:ARA is false),
+# but its is_at_war_with = c:ARA still logged an error at game start.
+TRY_REPLACE:catalan_merchant_privileges = {
+	potential = {
+		always = no
+		# culture = {
+			# has_culture_group = culture_group:maghrebi_group
+		# }
+		# country_exists = c:ARA
+		# NOT = { is_at_war_with = c:ARA }
+	}
+
+	country_modifier = {
+		government_reform_slots = 1
+		global_burghers_estate_power = -0.1
+		burghers_estate_target_satisfaction = medium_privilege_target_satisfaction_penalty
+		global_nobles_estate_power = -0.2
+		pure_tooltip_entry = allows_farfanes_unit
+		pure_tooltip_entry = gives_crown_power_through_farfanes_tt
+	}
+
+	country_modifier = {
+		global_merchant_power = -1
+		scale = {
+			value = 0.15
+			if = {
+				limit = {
+					has_variable = catalan_stranglehold
+				}
+				add = var:catalan_stranglehold
+			}
+		}
+	}
+
+	country_modifier = {
+		potential_trigger = {
+			hidden_trigger = { army_size > 0 }
+		}
+		global_crown_estate_power = 0.3 # Also adjust gives_crown_power_through_farfanes_tt string
+		scale = {
+			value = total_sub_unit_type_count:a_farfanes
+			divide = army_size
+			max = 1
+		}
+	}
+	years = 2
+
+	on_deactivate = {
+		every_unit = {
+			limit = { any_sub_unit = { sub_unit_type = unit_type:a_farfanes } }
+			destroy_every_sub_unit_of_type = {
+				sub_unit_type = unit_type:a_farfanes
+			}
+		}
+	}
 }

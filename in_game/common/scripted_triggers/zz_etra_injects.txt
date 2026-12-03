@@ -68,3 +68,18 @@ REPLACE:work_of_art_is_imperial_regalia = {
 		# this = work_of_art:preah_lompeng_chey
 	}
 }
+
+# etra: vanilla tunis_triggers.txt asks for the Hafsid dynasty, which is not on Etra's map.
+# The dynasty check could never pass, so swapping it for always = no keeps the same result;
+# has_variable stays so was_familial_governor (set in tunis_effects.txt) is still read.
+REPLACE:is_hafsid_governor_trigger = {
+	OR = {
+		has_or_had_tag = TUN
+		has_or_had_tag = BIJ
+		is_subject_type = familial_governor
+		AND = {
+			has_variable = was_familial_governor
+			always = no # etra: was ruler_or_heir_if_regent ?= { dynasty = dynasty:hafsid_dynasty }
+		}
+	}
+}
