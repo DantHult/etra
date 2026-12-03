@@ -204,4 +204,26 @@ dynasty_manager = {
 		home = etra1997
 		dynasty_name_type = default
 	}
+
+	# Vexvec (A331): the matron houses of Erebus
+	holaithynx_dynasty = {		# the Coven Throne
+		name = { name = name_holaithynx }
+		home = aita120
+		dynasty_name_type = default
+	}
+	kunyssathra_dynasty = {		# the zealots: the Web's own house
+		name = { name = name_kunyssathra }
+		home = aita133
+		dynasty_name_type = default
+	}
+	marazyxos_dynasty = {		# the silk house
+		name = { name = name_marazyxos }
+		home = aita126
+		dynasty_name_type = default
+	}
+	assareynthi_dynasty = {		# the Old Court: the Commonwealth's crown servants, Eternalist at heart
+		name = { name = name_assareynthi }
+		home = aita116
+		dynasty_name_type = default
+	}
 }

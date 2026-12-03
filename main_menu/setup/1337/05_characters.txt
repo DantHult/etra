@@ -1876,4 +1876,198 @@ character_db={
 			size = 1
 		}
 	}
+
+	#
+	#	A331 Vexvec: the Coven Throne (House Holaithynx), its consorts and daughters,
+	#	the rival matrons, the Web, the Old Court and the galleries. Ages are elven.
+	#
+	A331_nyxaena = {
+		first_name = { name = name_nyxaena }
+		culture = darothari_culture
+		religion = spider_cult_religion
+		estate = clergy_estate
+		adm = 70 dip = 95 mil = 30
+		female = yes
+		birth_date = 1131.5.2
+		death_date = 1301.11.30
+		birth = aita121
+		tag = A331
+	}
+	A331_yrrhanessa = {
+		first_name = { name = name_yrrhanessa }
+		culture = darothari_culture
+		religion = spider_cult_religion
+		estate = nobles_estate
+		adm = 78 dip = 66 mil = 55
+		female = yes
+		birth_date = 1176.8.19
+		birth = aita120
+		dynasty = holaithynx_dynasty
+		last_name = { name = name_holaithynx }
+		fertility = 40
+		tag = A331
+		spouse = A331_xassaron
+	}
+	A331_qaraznyxa = {
+		first_name = { name = name_qaraznyxa }
+		culture = darothari_culture
+		religion = spider_cult_religion
+		estate = nobles_estate
+		adm = 62 dip = 70 mil = 48
+		female = yes
+		birth_date = 1144.3.3
+		birth = aita133
+		dynasty = kunyssathra_dynasty
+		last_name = { name = name_kunyssathra }
+		fertility = 35
+		tag = A331
+	}
+	A331_xassaron = {
+		first_name = { name = name_xassaron }
+		culture = darothari_culture
+		religion = spider_cult_religion
+		estate = nobles_estate
+		adm = 52 dip = 48 mil = 74
+		female = no
+		birth_date = 1171.2.3
+		birth = aita133
+		mother = A331_qaraznyxa
+		dynasty = kunyssathra_dynasty
+		last_name = { name = name_kunyssathra }
+		fertility = 40
+		tag = A331
+		spouse = A331_yrrhanessa
+	}
+	A331_ethressia = {
+		first_name = { name = name_ethressia }
+		culture = darothari_culture
+		religion = spider_cult_religion
+		estate = clergy_estate
+		adm = 74 dip = 80 mil = 25
+		female = yes
+		birth_date = 1197.12.24
+		birth = aita133
+		mother = A331_qaraznyxa
+		dynasty = kunyssathra_dynasty
+		last_name = { name = name_kunyssathra }
+		fertility = 35
+		tag = A331
+	}
+	A331_zarynthia = {
+		first_name = { name = name_zarynthia }
+		culture = darothari_culture
+		religion = spider_cult_religion
+		estate = nobles_estate
+		adm = 80 dip = 66 mil = 30
+		female = yes
+		birth_date = 1163.7.9
+		birth = aita126
+		dynasty = marazyxos_dynasty
+		last_name = { name = name_marazyxos }
+		fertility = 35
+		tag = A331
+	}
+	A331_zevaithon = {
+		first_name = { name = name_zevaithon }
+		culture = darothari_culture
+		religion = spider_cult_religion
+		estate = nobles_estate
+		adm = 66 dip = 71 mil = 40
+		female = no
+		birth_date = 1214.10.7
+		birth = aita126
+		mother = A331_zarynthia
+		dynasty = marazyxos_dynasty
+		last_name = { name = name_marazyxos }
+		fertility = 40
+		tag = A331
+		spouse = A331_yrrhanessa
+	}
+	A331_ossyleth = {
+		first_name = { name = name_ossyleth }
+		culture = darothari_culture
+		religion = spider_cult_religion
+		estate = nobles_estate
+		adm = 40 dip = 38 mil = 82
+		female = no
+		birth_date = 1249.4.22
+		birth = aita120
+		fertility = 40
+		tag = A331
+		spouse = A331_yrrhanessa
+	}
+	A331_zolairya = {
+		first_name = { name = name_zolairya }
+		culture = darothari_culture
+		religion = spider_cult_religion
+		estate = nobles_estate
+		adm = 70 dip = 58 mil = 66
+		female = yes
+		birth_date = 1238.6.30
+		birth = aita120
+		mother = A331_yrrhanessa
+		father = A331_xassaron
+		dynasty = holaithynx_dynasty
+		last_name = { name = name_holaithynx }
+		fertility = 40
+		tag = A331
+	}
+	A331_sillythria = {
+		first_name = { name = name_sillythria }
+		culture = darothari_culture
+		religion = spider_cult_religion
+		estate = nobles_estate
+		adm = 61 dip = 77 mil = 35
+		female = yes
+		birth_date = 1266.1.12
+		birth = aita120
+		mother = A331_yrrhanessa
+		father = A331_zevaithon
+		dynasty = holaithynx_dynasty
+		last_name = { name = name_holaithynx }
+		fertility = 40
+		tag = A331
+	}
+	A331_arunthia = {
+		first_name = { name = name_arunthia }
+		culture = darothari_culture
+		religion = spider_cult_religion
+		estate = nobles_estate
+		adm = 45 dip = 50 mil = 79
+		female = yes
+		birth_date = 1301.9.5
+		birth = aita120
+		mother = A331_yrrhanessa
+		father = A331_ossyleth
+		dynasty = holaithynx_dynasty
+		last_name = { name = name_holaithynx }
+		fertility = 40
+		tag = A331
+	}
+	A331_ossylethia = {
+		first_name = { name = name_ossylethia }
+		culture = darothari_culture
+		religion = manyfold
+		estate = nobles_estate
+		adm = 72 dip = 64 mil = 40
+		female = yes
+		birth_date = 1121.11.11
+		birth = aita116
+		dynasty = assareynthi_dynasty
+		last_name = { name = name_assareynthi }
+		fertility = 20
+		tag = A331
+	}
+	A331_dapurtyx = {
+		first_name = { name = name_dapurtyx }
+		culture = darothari_culture
+		religion = spider_cult_religion
+		estate = peasants_estate
+		adm = 58 dip = 22 mil = 66
+		female = no
+		birth_date = 1268.2.14
+		birth = aita124
+		fertility = 30
+		tag = A331
+	}
 }

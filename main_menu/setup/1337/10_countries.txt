@@ -6627,9 +6627,9 @@ countries = {
 			}
 				starting_technology_level = 3 
 				include = "expl_western_aduna"
-				include = "eternalist_monarchy_no_coast"
+				include = "vexvec_coven_throne"
 				government = {
-					ruler  = random 
+					ruler = A331_yrrhanessa
 					type = monarchy
 					heir_selection = vexvec_matrilineal_primogeniture
 					reforms =  { vexvec_coven_throne_reform } 
@@ -6638,6 +6638,10 @@ countries = {
 			own_control_integrated = {
 				 aita107 aita109 aita119   
 			}
+			# Qathar's half of Taldanyal: the lost leg
+			our_cores_conquered_by_others = { aita115 aita117 etra142 etra857 }
+			# the Threaded: free, but not citizens
+			tolerated_cultures = { thanok_culture }
 
 			country_rank = rank_kingdom
 		
