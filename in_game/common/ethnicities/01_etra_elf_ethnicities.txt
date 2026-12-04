@@ -76,8 +76,11 @@ elf_ethnicity = {
 		25 =  { name = template_1 		range = { 0.0 0.35 } }
 		5 =  { name = template_1 		range = { 0.45 0.65 } }
 	}
-	gene_long_ears = { 
+	gene_long_ears = {
 		100 = { name = longear		 range = { 0.0 1.0 } }
+	}
+	gene_stubble = { # elves have no facial hair; strength 0 draws no stubble (replaces the 0.3-0.9 inherited from turkic_ethnicity)
+		100 = { name = template_1		range = { 0.0 0.0 } }
 	}
 	gene_aging_body = {
 		10000 = { name = old_body_elven		range = { 0.0 1.0 } }

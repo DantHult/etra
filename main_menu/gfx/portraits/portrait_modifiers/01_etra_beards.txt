@@ -1,0 +1,31 @@
+﻿# Elves never have facial hair.
+# Vanilla picks most beards in beard_pool_prototype (zz_beard_pool_prototype.txt, priority 50),
+# which matches every culture tagged european_gfx, and the DLC beard groups sit at priority 2.
+# The group with the higher priority overrides the beard picked by a lower one, so this must stay above 50.
+etra_elf_beard_suppression = {
+	usage = game
+	selection_behavior = weighted_random
+	priority = 90 # above beard_pool_prototype (50) and d009_beards_crusader_no_beard (60), below the historical character groups (99)
+
+	no_beard = {
+		dna_modifiers = {
+			accessory = {
+				mode = add
+				gene = beards
+				template = no_beard
+				range = { 0 1 } # For the randomness to work correctly
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 100000
+				OR = {
+					portrait_clothing_trigger = { CULTURE_FLAG = elf_gfx }
+					portrait_clothing_trigger = { CULTURE_FLAG = wood_elf_gfx }
+					portrait_clothing_trigger = { CULTURE_FLAG = dark_elf_gfx }
+				}
+			}
+		}
+	}
+}

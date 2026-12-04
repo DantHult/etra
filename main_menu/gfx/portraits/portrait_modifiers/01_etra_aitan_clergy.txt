@@ -1,0 +1,55 @@
+﻿# Aitan clergy dress: the Mahayana robe and European monk headwear (bare head for men, nun's veil for women).
+# portrait_clergy_trigger also covers rulers of theocracies.
+# These are separate groups because vanilla's clothes/headwear groups pick the first item whose weight reaches 100,
+# and the European monk robe and hats sit earlier in those lists. A higher priority group overrides a lower one,
+# so these sit above vanilla (1) and the DLC groups (2-3) and below the historical character groups (99).
+
+etra_aitan_clergy_clothes = {
+	usage = game
+	selection_behavior = weighted_random
+	priority = 10
+
+	aitan_mahayana_robe = {
+		dna_modifiers = {
+			accessory = {
+				mode = add
+				gene = clothes
+				template = chinese_mahayana
+				range = { 0 1 } # For the randomness to work correctly
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 100000
+				portrait_clergy_trigger = { RELIGION_GFX = abrahamic_gfx }
+				culture = { has_culture_group = culture_group:aitan_group }
+			}
+		}
+	}
+}
+
+etra_aitan_clergy_headwear = {
+	usage = game
+	selection_behavior = weighted_random
+	priority = 10
+
+	aitan_monk_headwear = {
+		dna_modifiers = {
+			accessory = {
+				mode = add
+				gene = headwear
+				template = european_monk
+				range = { 0 1 } # For the randomness to work correctly
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 100000
+				portrait_clergy_trigger = { RELIGION_GFX = abrahamic_gfx }
+				culture = { has_culture_group = culture_group:aitan_group }
+			}
+		}
+	}
+}

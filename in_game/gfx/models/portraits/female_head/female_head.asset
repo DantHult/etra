@@ -2,12 +2,18 @@ pdxmesh = {
 	name = "female_head_mesh"
 	file = "female_head.mesh"
 	
-	#Unpause Game to check animations
+	## Pose Animations
 	animation = { id = "head_bind_pose"				type = "animations/female_head_bind_pose.anim" }
 	animation = { id = "head_pose_01"				type = "animations/female_head_pose_01.anim" }
 	animation = { id = "head_pose_02"				type = "animations/female_head_pose_02.anim" }
 	animation = { id = "head_pose_03"				type = "animations/female_head_pose_03.anim" }
 	animation = { id = "head_pose_04"				type = "animations/female_head_pose_04.anim" }
+
+	## Expression animations
+	animation = { id = "head_angry_01"				type = "animations/female_head_angry_01.anim" }
+	animation = { id = "head_friendly_01"				type = "animations/female_head_friendly_01.anim" }
+	animation = { id = "head_at_war_01"				type = "animations/female_head_at_war_01.anim" }
+	animation = { id = "head_triumphant_01"				type = "animations/female_head_triumphant_01.anim" }
 
 	## Additive animations ##
 	additive_animation = { id = "chin_height"				type = "additive_animations/female_head_chin_height.anim" }
@@ -91,6 +97,9 @@ pdxmesh = {
 
 	blend_shape = { id = "fat_1"		type = "blendshapes/fat_1.mesh" }
 	blend_shape = { id = "gaunt_1"		type = "blendshapes/gaunt_1.mesh" }
+
+	## Expression blend shapes
+	blend_shape = { id = "snarl_1"		type = "blendshapes/snarl_1.mesh" }
 
 	## Visual trait blend shapes
 	blend_shape = { id = "smallpox_01"		type = "blendshapes/smallpox_01.mesh" }
@@ -197,14 +206,12 @@ pdxmesh = {
 
 	## Other misc blend shapes ##
 	blend_shape = { id = "eyelashes_length_max"    type = "blendshapes_genes/neutral.mesh" }
-	
-	#########################
-	######### ETRA ##########
-	#########################
+
+	##############################
+	########## ETRA ##############
+	##############################
 	blend_shape = { id = "long_ears"    type = "blendshapes_genes/long_ears.mesh" }
-	
-	
-	
+
 	meshsettings = {
 		name = "female_headShape"
 		index = 0
@@ -226,6 +233,7 @@ entity = {
 	name = "female_head_entity"
 	pdxmesh = "female_head_mesh"
 
+	## Pose animations
 	default_state = "none"
 	state = {	name = "none"	animation = "head_bind_pose"}
 	state = {	name = "bind_pose"	animation = "head_bind_pose" 	chance = 10 looping = no next_state = "bind_pose" }
@@ -234,6 +242,12 @@ entity = {
 	state = {	name = "pose_03"	animation = "head_pose_03" 	chance = 10 looping = yes next_state = "pose" }
 	state = {	name = "pose_04"	animation = "head_pose_04" 	chance = 10 looping = yes next_state = "pose" }
 	state = {	name = "pose_05"	animation = "head_pose_04" 	chance = 10 looping = yes next_state = "pose" }
+
+	## Expression animations
+	state = {	name = "angry_01"	animation = "head_angry_01" 	chance = 10 looping = yes next_state = "pose" }
+	state = {	name = "friendly_01"	animation = "head_friendly_01" 	chance = 10 looping = yes next_state = "pose" }
+	state = {	name = "at_war_01"	animation = "head_at_war_01" 	chance = 10 looping = yes next_state = "pose" }
+	state = {	name = "triumphant_01"	animation = "head_triumphant_01" 	chance = 10 looping = yes next_state = "pose" }
 
 	## Additive animations ##
 	attribute = { name = "chin_height"		additive_animation = "chin_height" default = 0.5 }
@@ -316,6 +330,9 @@ entity = {
 
 	attribute = { name = "bs_fat_1"		blend_shape = "fat_1" }
 	attribute = { name = "bs_gaunt_1"		blend_shape = "gaunt_1" }
+
+	## Expression blend shapes
+	attribute = { name = "bs_snarl_1"		blend_shape = "snarl_1" }
 
 	## Visual trait blend shapes
 	attribute = { name = "bs_smallpox_01"		blend_shape = "smallpox_01" }

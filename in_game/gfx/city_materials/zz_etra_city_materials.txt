@@ -1,0 +1,7 @@
+﻿# Etra biomes need an entry here too, or cities in them get no ground/road materials
+# (error: "Biome material data (gfx/city_materials) is missing for biome(s)").
+# Names must match the biomes in gfx/terrain2/materials.txt. default_biome is defined in vanilla materials.txt;
+# this file is named zz_ so it loads after it.
+
+subterranean_caverns_cave_fungus_biome = { copy_from = default_biome }
+continental_mountains_cave_fungus_biome = { copy_from = default_biome }

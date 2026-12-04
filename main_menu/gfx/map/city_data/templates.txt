@@ -17,8 +17,8 @@ template default_bridge {
 template under_construction_building {
 	default_variables = {}
 	code [[
-		port = {
-			order = 6
+		under_construction = {
+			order = 30
 			contributors = {
 				has_building_under_construction = 1.0
 				has_rgo_under_construction = 1.0
@@ -30,21 +30,58 @@ template under_construction_building {
 				
 				is_under_construction:naval_base = -1.0
 				is_under_construction:grand_shipyard = 1.0
-				# is_under_construction:venetian_arsenal = -1.0
+				is_under_construction:venetian_arsenal = -1.0
 				is_under_construction:shipyard = -1.0
 				is_under_construction:dry_dock = -1.0
-				# is_under_construction:ribeira_das_naus = -1.0
-				# is_under_construction:imperial_halic_shipyards = -1.0
-				# is_under_construction:copenhagen_dockyard = -1.0
-				# is_under_construction:barcelona_royal_shipyard = -1.0
-				# is_under_construction:royal_atarazanas_seville = -1.0
+				is_under_construction:ribeira_das_naus = -1.0
+				is_under_construction:imperial_halic_shipyards = -1.0
+				is_under_construction:copenhagen_dockyard = -1.0
+				is_under_construction:barcelona_royal_shipyard = -1.0
+				is_under_construction:royal_atarazanas_seville = -1.0
 				is_under_construction:dry_dock = -1.0
 				has_port_building_under_construction = -1.0
 			}
 			mesh_list = @mesh_list
 			
-			filter_func = next_to_anything_filter
-			weight_func = far_from_everything_weights
+			filter_func = use_in_construction_position
+			weight_func = flat_weights
+		}
+	]]
+}
+
+template under_construction_building_large {
+	default_variables = {}
+	code [[
+		under_construction_large = {
+			order = 31
+			size = large
+			contributors = {
+				has_building_under_construction = 1.0
+				has_rgo_under_construction = 1.0
+	
+				is_under_construction:castle = -1.0
+				is_under_construction:fortress = -1.0
+				is_under_construction:star_fort = -1.0
+				is_under_construction:bastion = -1.0
+				
+				is_under_construction:naval_base = -1.0
+				is_under_construction:grand_shipyard = 1.0
+				is_under_construction:venetian_arsenal = -1.0
+				is_under_construction:shipyard = -1.0
+				is_under_construction:dry_dock = -1.0
+				is_under_construction:ribeira_das_naus = -1.0
+				is_under_construction:imperial_halic_shipyards = -1.0
+				is_under_construction:copenhagen_dockyard = -1.0
+				is_under_construction:barcelona_royal_shipyard = -1.0
+				is_under_construction:royal_atarazanas_seville = -1.0
+				is_under_construction:dry_dock = -1.0
+				has_port_building_under_construction = -1.0
+			}
+			mesh_list = @mesh_list
+			
+			filter_func = use_in_construction_position
+			weight_func = flat_weights
+			size = large
 		}
 	]]
 }
@@ -87,11 +124,11 @@ template dry_dock {
 			order = 2
 			contributors = {
 				has_building_with_at_least_one_level:dry_dock = 1.0
-				# has_building_with_at_least_one_level:ribeira_das_naus = 1.0
-				# has_building_with_at_least_one_level:imperial_halic_shipyards = 1.0
-				# has_building_with_at_least_one_level:copenhagen_dockyard = 1.0
-				# has_building_with_at_least_one_level:barcelona_royal_shipyard = 1.0
-				# has_building_with_at_least_one_level:royal_atarazanas_seville = 1.0
+				has_building_with_at_least_one_level:ribeira_das_naus = 1.0
+				has_building_with_at_least_one_level:imperial_halic_shipyards = 1.0
+				has_building_with_at_least_one_level:copenhagen_dockyard = 1.0
+				has_building_with_at_least_one_level:barcelona_royal_shipyard = 1.0
+				has_building_with_at_least_one_level:royal_atarazanas_seville = 1.0
 			}
 			mesh_list = @mesh_list
 			
@@ -107,7 +144,7 @@ template shipyard {
 			order = 3
 			contributors = {
 				has_building_with_at_least_one_level:shipyard = 1.0
-				# has_building_with_at_least_one_level:venetian_arsenal = 1.0
+				has_building_with_at_least_one_level:venetian_arsenal = 1.0
 			}
 			mesh_list = @mesh_list
 			
@@ -155,14 +192,14 @@ template under_construction_port{
 			contributors = {
 				is_under_construction:naval_base = 1.0
 				is_under_construction:grand_shipyard = 1.0
-				# is_under_construction:venetian_arsenal = 1.0
+				is_under_construction:venetian_arsenal = 1.0
 				is_under_construction:shipyard = 1.0
 				is_under_construction:dry_dock = 1.0
-				# is_under_construction:ribeira_das_naus = 1.0
-				# is_under_construction:imperial_halic_shipyards = 1.0
-				# is_under_construction:copenhagen_dockyard = 1.0
-				# is_under_construction:barcelona_royal_shipyard = 1.0
-				# is_under_construction:royal_atarazanas_seville = 1.0
+				is_under_construction:ribeira_das_naus = 1.0
+				is_under_construction:imperial_halic_shipyards = 1.0
+				is_under_construction:copenhagen_dockyard = 1.0
+				is_under_construction:barcelona_royal_shipyard = 1.0
+				is_under_construction:royal_atarazanas_seville = 1.0
 				is_under_construction:dry_dock = 1.0
 				has_port_building_under_construction = 1.0
 			}
@@ -307,9 +344,9 @@ template fort {
 		fort = {
 			order = 0
 			size = large
-			contributors = { 
+			contributors = {
 				has_building_with_at_least_one_level:castle = 1.0
-				#has_building_with_at_least_one_level:fortezza_di_sant_andrea = 1.0
+				has_building_with_at_least_one_level:fortezza_di_sant_andrea = 1.0
 			}
 			
 			mesh_list = @mesh_list
@@ -877,355 +914,355 @@ template raw_resource_seeded {
 
 
 # Raw resources
-# template lions {
-# 	default_variables {
-# 		contributor = continent:africa
-# 		scale = 0.5
-# 		mesh_list = lions_mesh_list
-# 		size = small
-# 		can_build_over = yes
-# 	}
-# 	code [[
-# 		raw_resource = {
-# 			order = 7
-# 			size = @size
-# 			contributors = { @@contributor = @scale }
-# 			required_contributors = {climate:arid = 0.5 vegetation:sparse = 0.5 subcontinent:north_africa = -1}			
-# 			mesh_list = @mesh_list
+template lions {
+	default_variables {
+		contributor = continent:africa
+		scale = 0.5
+		mesh_list = lions_mesh_list
+		size = small
+		can_build_over = yes
+	}
+	code [[
+		raw_resource = {
+			order = 7
+			size = @size
+			contributors = { @@contributor = @scale }
+			required_contributors = {climate:arid = 0.5 vegetation:sparse = 0.5 subcontinent:north_africa = -1}			
+			mesh_list = @mesh_list
 			
-# 			filter_func = seed_neighborhood_filter   
-# 			weight_func = far_from_everything_weights 
-			
-			
-# 			allow_demote = yes	# Other buildings can be placed on raw resources
-# 			allow_promote = no
-# 			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
-# 			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
-# 			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
-# 		}
-# 	]]
-# }
-# template lions_seeded {
-# 	default_variables {
-# 		contributor = subcontinent:west_africa
-# 		scale = 3
-# 		mesh_list = lions_mesh_list
-# 		size = small
-# 		can_build_over = yes
-# 	}
-# 	code [[
-# 		raw_resource = {
-# 			order = 8
-# 			size = @size
-# 			contributors = { @@contributor = @scale }
-# 			required_contributors = {climate:arid = 0.5 vegetation:sparse = 0.5}			
-# 			mesh_list = @mesh_list
-			
-# 			filter_func = any_free_socket_filter   
-# 			weight_func = next_to_same_mesh_list_weights_priorize_loneliness 
+			filter_func = seed_neighborhood_filter   
+			weight_func = far_from_everything_weights 
 			
 			
-# 			allow_demote = yes	# Other buildings can be placed on raw resources
-# 			allow_promote = no
-# 			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
-# 			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
-# 			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
-# 		}
-# 	]]
-# }
+			allow_demote = yes	# Other buildings can be placed on raw resources
+			allow_promote = no
+			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
+			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
+			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
+		}
+	]]
+}
+template lions_seeded {
+	default_variables {
+		contributor = subcontinent:west_africa
+		scale = 3
+		mesh_list = lions_mesh_list
+		size = small
+		can_build_over = yes
+	}
+	code [[
+		raw_resource = {
+			order = 8
+			size = @size
+			contributors = { @@contributor = @scale }
+			required_contributors = {climate:arid = 0.5 vegetation:sparse = 0.5}			
+			mesh_list = @mesh_list
+			
+			filter_func = any_free_socket_filter   
+			weight_func = next_to_same_mesh_list_weights_priorize_loneliness 
+			
+			
+			allow_demote = yes	# Other buildings can be placed on raw resources
+			allow_promote = no
+			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
+			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
+			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
+		}
+	]]
+}
 
-# template platypus {
-# 	default_variables {
-# 		contributor = subcontinent:australasia
-# 		scale = 1
-# 		mesh_list = platypus_mesh_list
-# 		size = small
-# 		can_build_over = yes
-# 	}
-# 	code [[
-# 		raw_resource = {
-# 			order = 7
-# 			size = @size
-# 			contributors = { @@contributor = @scale }
-# 			required_contributors = {climate:oceanic = 0.5 climate:subtropical = 0.5 vegetation:forest = 0.5}			
-# 			mesh_list = @mesh_list
+template platypus {
+	default_variables {
+		contributor = subcontinent:australasia
+		scale = 1
+		mesh_list = platypus_mesh_list
+		size = small
+		can_build_over = yes
+	}
+	code [[
+		raw_resource = {
+			order = 7
+			size = @size
+			contributors = { @@contributor = @scale }
+			required_contributors = {climate:oceanic = 0.5 climate:subtropical = 0.5 vegetation:forest = 0.5}			
+			mesh_list = @mesh_list
 			
-# 			filter_func = seed_neighborhood_filter   
-# 			weight_func = far_from_everything_weights 
+			filter_func = seed_neighborhood_filter   
+			weight_func = far_from_everything_weights 
 			
 			
-# 			allow_demote = yes	# Other buildings can be placed on raw resources
-# 			allow_promote = no
-# 			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
-# 			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
-# 			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
-# 		}
-# 	]]
-# }
+			allow_demote = yes	# Other buildings can be placed on raw resources
+			allow_promote = no
+			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
+			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
+			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
+		}
+	]]
+}
 
-# template platypus_seeded {
-# 	default_variables {
-# 		contributor = subcontinent:australasia
-# 		scale = 2
-# 		mesh_list = platypus_mesh_list
-# 		size = small
-# 		can_build_over = yes
-# 	}
-# 	code [[
-# 		raw_resource = {
-# 			order = 8
-# 			size = @size
-# 			contributors = { @@contributor = @scale }
-# 			required_contributors = {climate:oceanic = 0.5 climate:subtropical = 0.5 vegetation:forest = 0.5}			
-# 			mesh_list = @mesh_list
+template platypus_seeded {
+	default_variables {
+		contributor = subcontinent:australasia
+		scale = 2
+		mesh_list = platypus_mesh_list
+		size = small
+		can_build_over = yes
+	}
+	code [[
+		raw_resource = {
+			order = 8
+			size = @size
+			contributors = { @@contributor = @scale }
+			required_contributors = {climate:oceanic = 0.5 climate:subtropical = 0.5 vegetation:forest = 0.5}			
+			mesh_list = @mesh_list
 			
-# 			filter_func = any_free_socket_filter   
-# 			weight_func = next_to_same_mesh_list_weights_priorize_loneliness 
-			
-			
-# 			allow_demote = yes	# Other buildings can be placed on raw resources
-# 			allow_promote = no
-# 			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
-# 			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
-# 			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
-# 		}
-# 	]]
-# }
-
-
-# template wolfs {
-# 	default_variables {
-# 		contributor = continent:europe
-# 		scale = 1
-# 		mesh_list = wolfs_mesh_list
-# 		size = small
-# 		can_build_over = yes
-# 	}
-# 	code [[
-# 		raw_resource = {
-# 			order = 7
-# 			size = @size
-# 			contributors = { @@contributor = @scale }
-# 			required_contributors = {vegetation:forest = 1}			
-# 			mesh_list = @mesh_list
-			
-# 			filter_func = seed_neighborhood_filter   
-# 			weight_func = far_from_everything_weights 
+			filter_func = any_free_socket_filter   
+			weight_func = next_to_same_mesh_list_weights_priorize_loneliness 
 			
 			
-# 			allow_demote = yes	# Other buildings can be placed on raw resources
-# 			allow_promote = no
-# 			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
-# 			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
-# 			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
-# 		}
-# 	]]
-# }
-
-# template wolfs_seeded {
-# 	default_variables {
-# 		contributor = continent:europe
-# 		scale = 3
-# 		mesh_list = wolfs_mesh_list
-# 		size = small
-# 		can_build_over = yes
-# 	}
-# 	code [[
-# 		raw_resource = {
-# 			order = 8
-# 			size = @size
-# 			contributors = { @@contributor = @scale }
-# 			required_contributors = {vegetation:forest = 1}			
-# 			mesh_list = @mesh_list
-			
-# 			filter_func = any_free_socket_filter   
-# 			weight_func = next_to_same_mesh_list_weights_priorize_loneliness 
-			
-			
-# 			allow_demote = yes	# Other buildings can be placed on raw resources
-# 			allow_promote = no
-# 			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
-# 			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
-# 			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
-# 		}
-# 	]]
-# }
-
-# template bear {
-# 	default_variables {
-# 		contributor = subcontinent:north_america
-# 		scale = 2
-# 		mesh_list = bear_mesh_list
-# 		size = small
-# 		can_build_over = yes
-# 	}
-# 	code [[
-# 		raw_resource = {
-# 			order = 7
-# 			size = @size
-# 			contributors = { @@contributor = @scale }
-# 			required_contributors = {vegetation:forest = 1}			
-# 			mesh_list = @mesh_list
-			
-# 			filter_func = seed_neighborhood_filter   
-# 			weight_func = far_from_everything_weights 
-			
-			
-# 			allow_demote = yes	# Other buildings can be placed on raw resources
-# 			allow_promote = no
-# 			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
-# 			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
-# 			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
-# 		}
-# 	]]
-# }
-
-# template bear_seeded {
-# 	default_variables {
-# 		contributor = subcontinent:north_america
-# 		scale = 3
-# 		mesh_list = bear_mesh_list
-# 		size = small
-# 		can_build_over = yes
-# 	}
-# 	code [[
-# 		raw_resource = {
-# 			order = 8
-# 			size = @size
-# 			contributors = { @@contributor = @scale }
-# 			required_contributors = {vegetation:forest = 1}			
-# 			mesh_list = @mesh_list
-			
-# 			filter_func = any_free_socket_filter   
-# 			weight_func = next_to_same_mesh_list_weights_priorize_loneliness 
-			
-			
-# 			allow_demote = yes	# Other buildings can be placed on raw resources
-# 			allow_promote = no
-# 			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
-# 			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
-# 			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
-# 		}
-# 	]]
-# }
+			allow_demote = yes	# Other buildings can be placed on raw resources
+			allow_promote = no
+			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
+			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
+			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
+		}
+	]]
+}
 
 
+template wolfs {
+	default_variables {
+		contributor = continent:europe
+		scale = 1
+		mesh_list = wolfs_mesh_list
+		size = small
+		can_build_over = yes
+	}
+	code [[
+		raw_resource = {
+			order = 7
+			size = @size
+			contributors = { @@contributor = @scale }
+			required_contributors = {vegetation:forest = 1}			
+			mesh_list = @mesh_list
+			
+			filter_func = seed_neighborhood_filter   
+			weight_func = far_from_everything_weights 
+			
+			
+			allow_demote = yes	# Other buildings can be placed on raw resources
+			allow_promote = no
+			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
+			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
+			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
+		}
+	]]
+}
 
-# template parrots {
-# 	default_variables {
-# 		contributor = continent:africa
-# 		scale = 1
-# 		mesh_list = parrots_mesh_list
-# 		size = small
-# 		can_build_over = yes
-# 	}
-# 	code [[
-# 		raw_resource = {
-# 			order = 7
-# 			size = @size
-# 			contributors = { @@contributor = @scale }
-# 			required_contributors = {climate:tropical = 0.5 vegetation:jungle = 0.5}			
-# 			mesh_list = @mesh_list
+template wolfs_seeded {
+	default_variables {
+		contributor = continent:europe
+		scale = 3
+		mesh_list = wolfs_mesh_list
+		size = small
+		can_build_over = yes
+	}
+	code [[
+		raw_resource = {
+			order = 8
+			size = @size
+			contributors = { @@contributor = @scale }
+			required_contributors = {vegetation:forest = 1}			
+			mesh_list = @mesh_list
 			
-# 			filter_func = seed_neighborhood_filter 
-# 			weight_func = next_to_same_mesh_list_weights
+			filter_func = any_free_socket_filter   
+			weight_func = next_to_same_mesh_list_weights_priorize_loneliness 
 			
 			
-# 			allow_demote = yes	# Other buildings can be placed on raw resources
-# 			allow_promote = no
-# 			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
-# 			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
-# 			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
-# 		}
-# 	]]
-# }
+			allow_demote = yes	# Other buildings can be placed on raw resources
+			allow_promote = no
+			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
+			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
+			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
+		}
+	]]
+}
 
-# template elk {
-# 	default_variables {
-# 		contributor = raw_resource:wild_game
-# 		scale = 0.05
-# 		mesh_list = elk_mesh_list
-# 		size = small
-# 		can_build_over = yes
-# 	}
-# 	code [[
-# 		raw_resource = {
-# 			order = 7
-# 			size = @size
-# 			contributors = { @@contributor = @scale }
-# 			required_contributors = {climate:arctic = 0.5 continent:europe = 0.5}			
-# 			mesh_list = @mesh_list
+template bear {
+	default_variables {
+		contributor = subcontinent:north_america
+		scale = 2
+		mesh_list = bear_mesh_list
+		size = small
+		can_build_over = yes
+	}
+	code [[
+		raw_resource = {
+			order = 7
+			size = @size
+			contributors = { @@contributor = @scale }
+			required_contributors = {vegetation:forest = 1}			
+			mesh_list = @mesh_list
 			
-# 			filter_func = seed_neighborhood_filter   
-# 			weight_func = next_to_same_mesh_list_weights 
+			filter_func = seed_neighborhood_filter   
+			weight_func = far_from_everything_weights 
 			
 			
-# 			allow_demote = yes	# Other buildings can be placed on raw resources
-# 			allow_promote = no
-# 			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
-# 			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
-# 			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
-# 		}
-# 	]]
-# }
+			allow_demote = yes	# Other buildings can be placed on raw resources
+			allow_promote = no
+			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
+			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
+			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
+		}
+	]]
+}
 
-# template deer {
-# 	default_variables {
-# 		contributor = raw_resource:wild_game
-# 		scale = 0.2
-# 		mesh_list = raw_wild_game_mesh_list
-# 		size = small
-# 		can_build_over = yes
-# 	}
-# 	code [[
-# 		raw_resource = {
-# 			order = 19
-# 			size = @size
-# 			contributors = { @@contributor = @scale }
-# 			required_contributors = {climate:arctic = -1 continent:europe = 1}			
-# 			mesh_list = @mesh_list
+template bear_seeded {
+	default_variables {
+		contributor = subcontinent:north_america
+		scale = 3
+		mesh_list = bear_mesh_list
+		size = small
+		can_build_over = yes
+	}
+	code [[
+		raw_resource = {
+			order = 8
+			size = @size
+			contributors = { @@contributor = @scale }
+			required_contributors = {vegetation:forest = 1}			
+			mesh_list = @mesh_list
 			
-# 			filter_func = seed_neighborhood_filter   
-# 			weight_func = far_from_everything_weights 
+			filter_func = any_free_socket_filter   
+			weight_func = next_to_same_mesh_list_weights_priorize_loneliness 
 			
 			
-# 			allow_demote = yes	# Other buildings can be placed on raw resources
-# 			allow_promote = no
-# 			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
-# 			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
-# 			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
-# 		}
-# 	]]
-# }
+			allow_demote = yes	# Other buildings can be placed on raw resources
+			allow_promote = no
+			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
+			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
+			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
+		}
+	]]
+}
 
-# template deer_seeded {
-# 	default_variables {
-# 		contributor = raw_resource:wild_game
-# 		scale = 0.02
-# 		mesh_list = raw_wild_game_mesh_list
-# 		size = small
-# 		can_build_over = yes
-# 	}
-# 	code [[
-# 		raw_resource = {
-# 			order = 20
-# 			size = @size
-# 			contributors = { @@contributor = @scale }
-# 			required_contributors = {climate:arctic = -1 continent:europe = 1}			
-# 			mesh_list = @mesh_list
+
+
+template parrots {
+	default_variables {
+		contributor = continent:africa
+		scale = 1
+		mesh_list = parrots_mesh_list
+		size = small
+		can_build_over = yes
+	}
+	code [[
+		raw_resource = {
+			order = 7
+			size = @size
+			contributors = { @@contributor = @scale }
+			required_contributors = {climate:tropical = 0.5 vegetation:jungle = 0.5}			
+			mesh_list = @mesh_list
 			
-# 			filter_func = any_free_socket_filter   
-# 			weight_func = next_to_same_mesh_list_weights_priorize_loneliness 
+			filter_func = seed_neighborhood_filter 
+			weight_func = next_to_same_mesh_list_weights
 			
 			
-# 			allow_demote = yes	# Other buildings can be placed on raw resources
-# 			allow_promote = no
-# 			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
-# 			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
-# 			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
-# 		}
-# 	]]
-# }
+			allow_demote = yes	# Other buildings can be placed on raw resources
+			allow_promote = no
+			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
+			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
+			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
+		}
+	]]
+}
+
+template elk {
+	default_variables {
+		contributor = raw_resource:wild_game
+		scale = 0.05
+		mesh_list = elk_mesh_list
+		size = small
+		can_build_over = yes
+	}
+	code [[
+		raw_resource = {
+			order = 7
+			size = @size
+			contributors = { @@contributor = @scale }
+			required_contributors = {climate:arctic = 0.5 continent:europe = 0.5}			
+			mesh_list = @mesh_list
+			
+			filter_func = seed_neighborhood_filter   
+			weight_func = next_to_same_mesh_list_weights 
+			
+			
+			allow_demote = yes	# Other buildings can be placed on raw resources
+			allow_promote = no
+			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
+			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
+			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
+		}
+	]]
+}
+
+template deer {
+	default_variables {
+		contributor = raw_resource:wild_game
+		scale = 0.2
+		mesh_list = raw_wild_game_mesh_list
+		size = small
+		can_build_over = yes
+	}
+	code [[
+		raw_resource = {
+			order = 19
+			size = @size
+			contributors = { @@contributor = @scale }
+			required_contributors = {climate:arctic = -1 continent:europe = 1}			
+			mesh_list = @mesh_list
+			
+			filter_func = seed_neighborhood_filter   
+			weight_func = far_from_everything_weights 
+			
+			
+			allow_demote = yes	# Other buildings can be placed on raw resources
+			allow_promote = no
+			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
+			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
+			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
+		}
+	]]
+}
+
+template deer_seeded {
+	default_variables {
+		contributor = raw_resource:wild_game
+		scale = 0.02
+		mesh_list = raw_wild_game_mesh_list
+		size = small
+		can_build_over = yes
+	}
+	code [[
+		raw_resource = {
+			order = 20
+			size = @size
+			contributors = { @@contributor = @scale }
+			required_contributors = {climate:arctic = -1 continent:europe = 1}			
+			mesh_list = @mesh_list
+			
+			filter_func = any_free_socket_filter   
+			weight_func = next_to_same_mesh_list_weights_priorize_loneliness 
+			
+			
+			allow_demote = yes	# Other buildings can be placed on raw resources
+			allow_promote = no
+			allow_first_pass_replacement = @can_build_over # usually we only demote/promote if there's no good spot to put the new mesh. This enables promotion/demotion always
+			can_grow_neighborhood = no #prevents buildings from counting this as a good "neighbor"
+			permanent_replacement = yes #prevents this module from re-spawning a mesh after it has been demoted/promoted. E.g if we first spawn 10 "iron deposit" meshes, the rgo-module replaces 2 of them, it will still count as if 10 iron deposits exist
+		}
+	]]
+}
 
 
 
@@ -1436,45 +1473,47 @@ template rgo_all {
 		#animals
 		#load_template raw_resource { contributor = raw_resource:pearls			mesh_list = raw_pearls_mesh_list			scale = 0.02 	size = small	can_build_over = no  clear_map_objects = yes}
 		#load_template raw_resource { contributor = raw_resource:fish			mesh_list = raw_fish_mesh_list			scale = 0.02 	size = small	can_build_over = no}
-		# load_template raw_resource_seeded { contributor = raw_resource:wool			required_contributor = continent:europe			mesh_list = raw_wool_mesh_list			scale = 0.02 	size = small	can_build_over = yes}
-		# load_template raw_resource_seed { contributor = raw_resource:wool			required_contributor = continent:europe			mesh_list = raw_wool_mesh_list			scale = 0.01 	size = small	can_build_over = yes}
-		# load_template raw_resource_seeded { contributor = raw_resource:wool			required_contributor = continent:oceania			mesh_list = raw_wool_mesh_list			scale = 0.02 	size = small	can_build_over = yes}
-		# load_template raw_resource_seed { contributor = raw_resource:wool			required_contributor = continent:oceania			mesh_list = raw_wool_mesh_list			scale = 0.01 	size = small	can_build_over = yes}
-		# load_template raw_resource_seeded { contributor = raw_resource:wool			required_contributor = continent:africa			mesh_list = raw_wool_mesh_list			scale = 0.02 	size = small	can_build_over = yes}
-		# load_template raw_resource_seed { contributor = raw_resource:wool			required_contributor = continent:africa			mesh_list = raw_wool_mesh_list			scale = 0.01 	size = small	can_build_over = yes}
-		# load_template raw_resource_seeded { contributor = raw_resource:wool			required_contributor = continent:asia			mesh_list = raw_wool_mesh_list			scale = 0.02 	size = small	can_build_over = yes}
-		# load_template raw_resource_seed { contributor = raw_resource:wool			required_contributor = continent:asia			mesh_list = raw_wool_mesh_list			scale = 0.01 	size = small	can_build_over = yes}
-		# load_template raw_resource_seeded { contributor = raw_resource:wool			required_contributor = continent:america		mesh_list = raw_llama_wool_mesh_list			scale = 0.02 	size = small	can_build_over = yes}
-		# load_template raw_resource_seed { contributor = raw_resource:wool			required_contributor = continent:america		mesh_list = raw_llama_wool_mesh_list			scale = 0.01 	size = small	can_build_over = yes}
-		# load_template raw_resource_seeded { contributor = raw_resource:livestock		required_contributor = continent:europe		mesh_list = @pork_livestock_override_meshlist			scale = 0.03 	size = small	can_build_over = yes}
-		# load_template raw_resource_seed { contributor = raw_resource:livestock		required_contributor = continent:europe		mesh_list = @pork_livestock_override_meshlist			scale = 0.01 	size = small	can_build_over = yes}
-		# load_template raw_resource_seeded { contributor = raw_resource:livestock		required_contributor = continent:asia		mesh_list = @pork_livestock_override_meshlist			scale = 0.15 	size = small	can_build_over = yes}
-		# load_template raw_resource_seed { contributor = raw_resource:livestock		required_contributor = continent:asia		mesh_list = @pork_livestock_override_meshlist			scale = 0.01 	size = small	can_build_over = yes}
-		# load_template raw_resource_seeded { contributor = raw_resource:livestock		required_contributor = continent:africa		mesh_list = @pork_livestock_override_meshlist			scale = 0.15 	size = small	can_build_over = yes}
-		# load_template raw_resource_seed { contributor = raw_resource:livestock		required_contributor = continent:africa		mesh_list = @pork_livestock_override_meshlist			scale = 0.01 	size = small	can_build_over = yes}
-		# load_template raw_resource_seeded { contributor = raw_resource:livestock		required_contributor = continent:oceania		mesh_list = @pork_livestock_override_meshlist			scale = 0.03 	size = small	can_build_over = yes}
-		# load_template raw_resource_seed { contributor = raw_resource:livestock		required_contributor = continent:oceania		mesh_list = @pork_livestock_override_meshlist			scale = 0.01 	size = small	can_build_over = yes}
-		# load_template raw_resource_seeded { contributor = raw_resource:fur		required_contributor = continent:europe		mesh_list = raw_fur_mesh_list			scale = 0.15 	size = small	can_build_over = yes	}
-		# load_template raw_resource_seed { contributor = raw_resource:fur		required_contributor = continent:europe		mesh_list = raw_fur_mesh_list			scale = 0.1 	size = small	can_build_over = yes	}
-		# load_template raw_resource_seeded { contributor = raw_resource:fur		required_contributor = continent:asia		mesh_list = raw_fur_mesh_list			scale = 0.05	size = small	can_build_over = yes	}
-		# load_template raw_resource_seed { contributor = raw_resource:fur		required_contributor = continent:asia		mesh_list = raw_fur_mesh_list			scale = 0.02 	size = small	can_build_over = yes	}
-		# load_template raw_resource_seeded { contributor = raw_resource:fur		required_contributor = continent:america		mesh_list = raw_fur_mesh_list			scale = 0.05	size = small	can_build_over = yes	}
-		# load_template raw_resource_seed { contributor = raw_resource:fur		required_contributor = continent:america		mesh_list = raw_fur_mesh_list			scale = 0.02 	size = small	can_build_over = yes	}
-		# load_template raw_resource_seeded { contributor = raw_resource:livestock		required_contributor = continent:america	mesh_list = raw_turkey_mesh_list			scale = 0.05 	size = small	can_build_over = yes}
-		# load_template raw_resource_seed { contributor = raw_resource:livestock		required_contributor = continent:america	mesh_list = raw_turkey_mesh_list			scale = 0.02 	size = small	can_build_over = yes}
+		load_template raw_resource_seeded { contributor = raw_resource:wool			required_contributor = continent:europe			mesh_list = raw_wool_mesh_list			scale = 0.02 	size = small	can_build_over = yes}
+		load_template raw_resource_seed { contributor = raw_resource:wool			required_contributor = continent:europe			mesh_list = raw_wool_mesh_list			scale = 0.01 	size = small	can_build_over = yes}
+		load_template raw_resource_seeded { contributor = raw_resource:wool			required_contributor = continent:oceania			mesh_list = raw_wool_mesh_list			scale = 0.02 	size = small	can_build_over = yes}
+		load_template raw_resource_seed { contributor = raw_resource:wool			required_contributor = continent:oceania			mesh_list = raw_wool_mesh_list			scale = 0.01 	size = small	can_build_over = yes}
+		load_template raw_resource_seeded { contributor = raw_resource:wool			required_contributor = continent:africa			mesh_list = raw_wool_mesh_list			scale = 0.02 	size = small	can_build_over = yes}
+		load_template raw_resource_seed { contributor = raw_resource:wool			required_contributor = continent:africa			mesh_list = raw_wool_mesh_list			scale = 0.01 	size = small	can_build_over = yes}
+		load_template raw_resource_seeded { contributor = raw_resource:wool			required_contributor = continent:asia			mesh_list = raw_wool_mesh_list			scale = 0.02 	size = small	can_build_over = yes}
+		load_template raw_resource_seed { contributor = raw_resource:wool			required_contributor = continent:asia			mesh_list = raw_wool_mesh_list			scale = 0.01 	size = small	can_build_over = yes}
+		load_template raw_resource_seeded { contributor = raw_resource:wool			required_contributor = continent:america		mesh_list = raw_llama_wool_mesh_list			scale = 0.02 	size = small	can_build_over = yes}
+		load_template raw_resource_seed { contributor = raw_resource:wool			required_contributor = continent:america		mesh_list = raw_llama_wool_mesh_list			scale = 0.01 	size = small	can_build_over = yes}
+		load_template raw_resource_seeded { contributor = raw_resource:livestock		required_contributor = continent:europe		mesh_list = @pork_livestock_override_meshlist			scale = 0.03 	size = small	can_build_over = yes}
+		load_template raw_resource_seed { contributor = raw_resource:livestock		required_contributor = continent:europe		mesh_list = @pork_livestock_override_meshlist			scale = 0.01 	size = small	can_build_over = yes}
+		load_template raw_resource_seeded { contributor = raw_resource:livestock		required_contributor = continent:asia		mesh_list = @pork_livestock_override_meshlist			scale = 0.15 	size = small	can_build_over = yes}
+		load_template raw_resource_seed { contributor = raw_resource:livestock		required_contributor = continent:asia		mesh_list = @pork_livestock_override_meshlist			scale = 0.01 	size = small	can_build_over = yes}
+		load_template raw_resource_seeded { contributor = raw_resource:livestock		required_contributor = continent:africa		mesh_list = @pork_livestock_override_meshlist			scale = 0.15 	size = small	can_build_over = yes}
+		load_template raw_resource_seed { contributor = raw_resource:livestock		required_contributor = continent:africa		mesh_list = @pork_livestock_override_meshlist			scale = 0.01 	size = small	can_build_over = yes}
+		load_template raw_resource_seeded { contributor = raw_resource:livestock		required_contributor = continent:oceania		mesh_list = @pork_livestock_override_meshlist			scale = 0.03 	size = small	can_build_over = yes}
+		load_template raw_resource_seed { contributor = raw_resource:livestock		required_contributor = continent:oceania		mesh_list = @pork_livestock_override_meshlist			scale = 0.01 	size = small	can_build_over = yes}
+		load_template raw_resource_seeded { contributor = raw_resource:fur		required_contributor = continent:europe		mesh_list = raw_fur_mesh_list			scale = 0.15 	size = small	can_build_over = yes	}
+		load_template raw_resource_seed { contributor = raw_resource:fur		required_contributor = continent:europe		mesh_list = raw_fur_mesh_list			scale = 0.1 	size = small	can_build_over = yes	}
+		load_template raw_resource_seeded { contributor = raw_resource:fur		required_contributor = continent:asia		mesh_list = raw_fur_mesh_list			scale = 0.05	size = small	can_build_over = yes	}
+		load_template raw_resource_seed { contributor = raw_resource:fur		required_contributor = continent:asia		mesh_list = raw_fur_mesh_list			scale = 0.02 	size = small	can_build_over = yes	}
+		load_template raw_resource_seeded { contributor = raw_resource:fur		required_contributor = continent:america		mesh_list = raw_fur_mesh_list			scale = 0.05	size = small	can_build_over = yes	}
+		load_template raw_resource_seed { contributor = raw_resource:fur		required_contributor = continent:america		mesh_list = raw_fur_mesh_list			scale = 0.02 	size = small	can_build_over = yes	}
+		load_template raw_resource_seeded { contributor = raw_resource:livestock		required_contributor = continent:america	mesh_list = raw_turkey_mesh_list			scale = 0.05 	size = small	can_build_over = yes}
+		load_template raw_resource_seed { contributor = raw_resource:livestock		required_contributor = continent:america	mesh_list = raw_turkey_mesh_list			scale = 0.02 	size = small	can_build_over = yes}
 		load_template raw_resource_seeded { contributor = raw_resource:horses			mesh_list = raw_horses_mesh_list			scale = 0.05 	size = small	can_build_over = no}
 		load_template raw_resource_seed { contributor = raw_resource:horses			mesh_list = raw_horses_mesh_list			scale = 0.01 	size = small	can_build_over = no}
-		# load_template raw_resource_seeded { contributor = raw_resource:wild_game		required_contributor = continent:asia	mesh_list = raw_wild_game_mesh_list			scale = 0.05 	size = small	can_build_over = no}
-		# load_template raw_resource_seed { contributor = raw_resource:wild_game		required_contributor = continent:asia	mesh_list = raw_wild_game_mesh_list			scale = 0.02 	size = small	can_build_over = no}
-		# load_template raw_resource_seeded { contributor = raw_resource:wild_game		required_contributor = subcontinent:north_america	mesh_list = raw_wild_game_america_mesh_list			scale = 0.05 	size = small	can_build_over = no}
-		# load_template raw_resource_seed { contributor = raw_resource:wild_game		required_contributor = subcontinent:north_america	mesh_list = raw_wild_game_america_mesh_list			scale = 0.02 	size = small	can_build_over = no}
-		# load_template raw_resource_seeded { contributor = raw_resource:wild_game		required_contributor = subcontinent:south_america	mesh_list = raw_wild_game_southamerica_mesh_list			scale = 0.05 	size = small	can_build_over = no}
-		# load_template raw_resource_seed { contributor = raw_resource:wild_game		required_contributor = subcontinent:south_america	mesh_list = raw_wild_game_southamerica_mesh_list			scale = 0.02 	size = small	can_build_over = no}
-		# load_template raw_resource_seed { contributor = raw_resource:wild_game		required_contributor = continent:africa		mesh_list = raw_wild_game_africa_mesh_list			scale = 0.02 	size = small	can_build_over = no}
-		# load_template raw_resource_seeded { contributor = raw_resource:wild_game		required_contributor = continent:oceania		mesh_list = raw_wild_game_oceania_mesh_list			scale = 0.05 	size = small	can_build_over = no}
-		# load_template raw_resource_seed { contributor = raw_resource:wild_game		required_contributor = continent:oceania		mesh_list = raw_wild_game_oceania_mesh_list			scale = 0.02 	size = small	can_build_over = no}
-		# load_template raw_resource_seeded { contributor = raw_resource:ivory			required_contributor = climate:continental 	mesh_list = raw_ivory_walrus_mesh_list			scale = 0.1 	size = small	can_build_over = yes}
-		# load_template raw_resource_seed { contributor = raw_resource:ivory			required_contributor = climate:continental 	mesh_list = raw_ivory_walrus_mesh_list			scale = 0.05 	size = small	can_build_over = yes}
+		load_template raw_resource_seeded { contributor = raw_resource:camels			mesh_list = raw_camels_mesh_list			scale = 0.05 	size = small	can_build_over = no}
+		load_template raw_resource_seed { contributor = raw_resource:camels			mesh_list = raw_camels_mesh_list			scale = 0.01 	size = small	can_build_over = no}
+		load_template raw_resource_seeded { contributor = raw_resource:wild_game		required_contributor = continent:asia	mesh_list = raw_wild_game_mesh_list			scale = 0.05 	size = small	can_build_over = no}
+		load_template raw_resource_seed { contributor = raw_resource:wild_game		required_contributor = continent:asia	mesh_list = raw_wild_game_mesh_list			scale = 0.02 	size = small	can_build_over = no}
+		load_template raw_resource_seeded { contributor = raw_resource:wild_game		required_contributor = subcontinent:north_america	mesh_list = raw_wild_game_america_mesh_list			scale = 0.05 	size = small	can_build_over = no}
+		load_template raw_resource_seed { contributor = raw_resource:wild_game		required_contributor = subcontinent:north_america	mesh_list = raw_wild_game_america_mesh_list			scale = 0.02 	size = small	can_build_over = no}
+		load_template raw_resource_seeded { contributor = raw_resource:wild_game		required_contributor = subcontinent:south_america	mesh_list = raw_wild_game_southamerica_mesh_list			scale = 0.05 	size = small	can_build_over = no}
+		load_template raw_resource_seed { contributor = raw_resource:wild_game		required_contributor = subcontinent:south_america	mesh_list = raw_wild_game_southamerica_mesh_list			scale = 0.02 	size = small	can_build_over = no}
+		load_template raw_resource_seed { contributor = raw_resource:wild_game		required_contributor = continent:africa		mesh_list = raw_wild_game_africa_mesh_list			scale = 0.02 	size = small	can_build_over = no}
+		load_template raw_resource_seeded { contributor = raw_resource:wild_game		required_contributor = continent:oceania		mesh_list = raw_wild_game_oceania_mesh_list			scale = 0.05 	size = small	can_build_over = no}
+		load_template raw_resource_seed { contributor = raw_resource:wild_game		required_contributor = continent:oceania		mesh_list = raw_wild_game_oceania_mesh_list			scale = 0.02 	size = small	can_build_over = no}
+		load_template raw_resource_seeded { contributor = raw_resource:ivory			required_contributor = climate:continental 	mesh_list = raw_ivory_walrus_mesh_list			scale = 0.1 	size = small	can_build_over = yes}
+		load_template raw_resource_seed { contributor = raw_resource:ivory			required_contributor = climate:continental 	mesh_list = raw_ivory_walrus_mesh_list			scale = 0.05 	size = small	can_build_over = yes}
 		load_template raw_resource_seeded { contributor = raw_resource:ivory			required_contributor = climate:arctic 	mesh_list = raw_ivory_walrus_mesh_list			scale = 0.1 	size = small	can_build_over = yes}
 		load_template raw_resource_seed { contributor = raw_resource:ivory			required_contributor = climate:arctic 	mesh_list = raw_ivory_walrus_mesh_list			scale = 0.04 	size = small	can_build_over = yes}
 		load_template raw_resource { contributor = raw_resource:ivory			required_contributor = climate:oceanic 	mesh_list = raw_ivory_walrus_mesh_list			scale = 0.01 	size = small	can_build_over = yes}
@@ -1489,17 +1528,17 @@ template rgo_all {
 		load_template raw_resource { contributor = raw_resource:elephants		mesh_list = raw_elephant_mesh_list			scale = 0.01 	size = small	can_build_over = yes}
 		load_template raw_resource_seeded { contributor = raw_resource:beeswax			mesh_list = raw_beeswax_mesh_list			scale = 0.05 	size = small	can_build_over = yes}
 		load_template raw_resource_seed { contributor = raw_resource:beeswax			mesh_list = raw_beeswax_mesh_list			scale = 0.01 	size = small	can_build_over = yes}
-		# load_template lions {}
-		# load_template lions_seeded {}
-		# load_template platypus {}
-		# load_template platypus_seeded {}
-		# load_template wolfs {}
-		# load_template wolfs_seeded {}
-		# load_template bear {}
-		# load_template bear_seeded {}
-		# load_template parrots {}
-		# load_template deer {}
-		# load_template elk {}
+		load_template lions {}
+		load_template lions_seeded {}
+		load_template platypus {}
+		load_template platypus_seeded {}
+		load_template wolfs {}
+		load_template wolfs_seeded {}
+		load_template bear {}
+		load_template bear_seeded {}
+		load_template parrots {}
+		load_template deer {}
+		load_template elk {}
 		#load_template raw_resource { contributor = raw_resource:lumber			mesh_list = raw_lumber_mesh_list		scale = 0.01 	size = small	can_build_over = no}
 
 	]]
@@ -1668,7 +1707,7 @@ template market {
 				has_building_with_at_least_one_level:marketplace = 1
 				has_building_with_at_least_one_level:market_village = 1
 				has_building_with_at_least_one_level:port_authority = 1
-				# has_building_with_at_least_one_level:fondaco = 1
+				has_building_with_at_least_one_level:fondaco = 1
 				has_building_with_at_least_one_level:slave_market = 1
 
 			}
@@ -1687,9 +1726,9 @@ template peasants_gathering {
 			order = 10
 			size = small
 			contributors = {
-				# has_building_with_at_least_one_level:peasants_training_grounds = 1
+				has_building_with_at_least_one_level:peasants_training_grounds = 1
 				has_building_with_at_least_one_level:festival_grounds = 1
-				# has_building_with_at_least_one_level:peasants_hunting_grounds = 1
+				has_building_with_at_least_one_level:peasants_hunting_grounds = 1
 				has_building_with_at_least_one_level:fishing_village = 1
 				has_building_with_at_least_one_level:farming_village = 1
 				has_building_with_at_least_one_level:forest_village = 1
@@ -1799,10 +1838,10 @@ template medium_burgher {
 				has_building_with_at_least_one_level:trading_hub = 1
 				has_building_with_at_least_one_level:stock_exchange = 1
 				has_building_with_at_least_one_level:clearing_house = 1
-				# has_building_with_at_least_one_level:caravan_stop = 1
-				# has_building_with_at_least_one_level:cinque_port = 1
-				# has_building_with_at_least_one_level:lieutenancy = 1
-				# has_building_with_at_least_one_level:viceroyalty = 1
+				has_building_with_at_least_one_level:caravan_stop = 1
+				has_building_with_at_least_one_level:cinque_port = 1
+				has_building_with_at_least_one_level:lieutenancy = 1
+				has_building_with_at_least_one_level:viceroyalty = 1
 
 
 			}
@@ -1822,7 +1861,7 @@ template noble_military {
 			size = small
 			contributors = {
 				has_building_with_graphical_tag_and_at_least_one_level:small_military = 1.0
-				#has_building_with_at_least_one_level:tower_of_belem = 1.0
+				has_building_with_at_least_one_level:tower_of_belem = 1.0
 			}
 			mesh_list = @mesh_list
 			
@@ -1874,7 +1913,7 @@ template armory {
 			size = small
 			contributors = {
 				has_building_with_at_least_one_level:armory = 1
-				#has_building_with_at_least_one_level:cantonments = 1
+				has_building_with_at_least_one_level:cantonments = 1
 			}
 			mesh_list = @mesh_list
 			
@@ -1922,131 +1961,81 @@ template training_fields {
 #unique_buildings
 ##############################################
 
-# template haga_sophia
+
+# etra: Sitges and Stockholm are not on Etra's map; a missing only_in_location location is an error
+# and may place the model in every city, so these two vanilla landmarks are disabled.
+# Everything else in this file is vanilla 1.4.9: resync it from the game when vanilla changes.
+# template sitges_church
 # {
 # 	default_variables = 
 # 	{
-# 		mesh_list = haga_sofia_meshes
+# 		mesh_list = building_unique_sitges_church_mesh
+# 		replace_meshes = @large_clergy_meshes
 # 	}
 # 	code = [[
-# 		haga_sophia = {
-# 			only_in_location = constantinople
+# 		sitges_church = {
+# 			only_in_location = sitges 
 # 			order = 0
 # 			size = large
-# 			limit = 
-# 			{
-# 				NOT = {
-# 					has_global_variable = hagia_sophia_now_mosque
-# 				}
-# 			}
 # 			mesh_list = @mesh_list
+# 			add_count_to_mesh_list = @replace_meshes
 # 			contributors = 
 # 			{
-# 				always_one = 1.0
+# 				has_building_with_graphical_tag_and_at_least_one_level:large_religious = 1.0
 # 			}
-# 			filter_func = seed_neighborhood_filter   
-# 			weight_func = far_from_everything_weights 
+# 			filter_func = center_tile_filter
+# 			weight_func = close_to_center_weights 
 # 		}
 # 	]]	
 # }
 
-# template haga_sophia_mosque
+# template tre_kronor
 # {
 # 	default_variables = 
 # 	{
-# 		mesh_list = haga_sofia_mosque_meshes
+# 		mesh_list = tre_kronor_mesh
+# 		replace_meshes_fort = fort_meshes
+# 		replace_meshes_bastion = bastion_meshes 
 # 	}
 # 	code = [[
-# 		haga_sophia = {
-# 			only_in_location = constantinople
-# 			order = 0
+# 		tre_kronor = {
+# 			only_in_location = stockholm 
+# 			order = -1 
 # 			size = large
-# 			limit = 
-# 			{
-# 					has_global_variable = hagia_sophia_now_mosque
-# 			}
 # 			mesh_list = @mesh_list
+# 			add_count_to_mesh_list = @replace_meshes_fort
+# 			add_count_to_mesh_list = @replace_meshes_bastion
 # 			contributors = 
-# 			{
-# 				always_one = 1.0
+# 			{	
+# 				has_building_with_at_least_one_level:castle = 1.0
+# 				has_building_with_at_least_one_level:bastion = 1.0
 # 			}
-# 			filter_func = seed_neighborhood_filter   
-# 			weight_func = far_from_everything_weights 
+# 			filter_func = center_tile_filter
+# 			weight_func = close_to_center_weights 
+
+# 			allow_demote = no
+# 			impostor_settings = fort_impostor_settings
 # 		}
 # 	]]	
 # }
-
-template sitges_church
-{
-	default_variables = 
-	{
-		mesh_list = building_unique_sitges_church_mesh
-		replace_meshes = @large_clergy_meshes
-	}
-	code = [[
-		sitges_church = {
-			only_in_location = sitges 
-			order = 0
-			size = large
-			mesh_list = @mesh_list
-			add_count_to_mesh_list = @replace_meshes
-			contributors = 
-			{
-				has_building_with_graphical_tag_and_at_least_one_level:large_religious = 1.0
-			}
-			filter_func = center_tile_filter
-			weight_func = close_to_center_weights 
-		}
-	]]	
-}
-
-template tre_kronor
-{
-	default_variables = 
-	{
-		mesh_list = tre_kronor_mesh
-		replace_meshes_fort = fort_meshes
-		replace_meshes_bastion = bastion_meshes 
-	}
-	code = [[
-		tre_kronor = {
-			only_in_location = stockholm 
-			order = -1 
-			size = large
-			mesh_list = @mesh_list
-			add_count_to_mesh_list = @replace_meshes_fort
-			add_count_to_mesh_list = @replace_meshes_bastion
-			contributors = 
-			{	
-				has_building_with_at_least_one_level:castle = 1.0
-				has_building_with_at_least_one_level:bastion = 1.0
-			}
-			filter_func = center_tile_filter
-			weight_func = close_to_center_weights 
-
-			allow_demote = no
-			impostor_settings = fort_impostor_settings
-		}
-	]]	
-}
 
 
 template unique_buildings
 {
-	default_variables = {
-		large_clergy_meshes = large_clergy_meshes
-		fort_meshes = fort_meshes
-		bastion_meshes = bastion_meshes
-	}
-	code =
-	[[
-		load_template = sitges_church {replace_meshes = @large_clergy_meshes}
-		load_template = tre_kronor 
-		{
-			replace_meshes_fort = fort_meshes
-			replace_meshes_bastion = bastion_meshes
-		}
-	]]
+# 	default_variables = {
+# 		large_clergy_meshes = large_clergy_meshes
+# 		fort_meshes = fort_meshes
+# 		bastion_meshes = bastion_meshes
+# 	}
+# 	code =
+# 	[[
+# 		load_template = sitges_church {replace_meshes = @large_clergy_meshes}
+# 		load_template = tre_kronor 
+# 		{
+# 			replace_meshes_fort = fort_meshes
+# 			replace_meshes_bastion = bastion_meshes
+# 		}
+# 	]]
 }
 template religius_buildings {
 	default_variables={
@@ -2131,6 +2120,7 @@ template player_buildings {
 		load_template training_fields {mesh_list = @training_fields_meshes}
 		load_template under_construction_port {mesh_list = @under_construction_port_meshes}
 		load_template under_construction_building {mesh_list = @under_contruction_meshes}
+		load_template under_construction_building_large {mesh_list = @under_contruction_meshes}
 		load_template under_construction_fort {mesh_list = @under_construction_fort_meshes}
 		
 		load_template large_city_walls {}
@@ -2138,5 +2128,5 @@ template player_buildings {
 		load_template large_city_walls_under_construction {}
 		load_template small_city_walls_under_construction {}
 	]]
-}
+} 
 
