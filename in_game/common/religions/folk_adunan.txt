@@ -3,9 +3,8 @@
 	group = folk_adunan
 	
 	definition_modifier = {
-		auto_slave_raid_different_religion = yes
-		global_burghers_estate_power = -0.2
-		prestige_from_land_battle = 0.1
+		auto_slave_raid = yes
+		any_pop_can_be_slave = yes
 		land_morale_modifier = 0.05
 	}
 	

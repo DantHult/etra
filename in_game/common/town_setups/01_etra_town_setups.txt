@@ -97,15 +97,13 @@ iboros_coastal_town = {
 
 # Vexvec (A331): the silk-weaving capital at the hub of the web, and its gate and treasury towns
 darothari_web_city = {
-	temple = 1
-	marketplace = 2
-	fine_cloth_guild = 2
-	cloth_guild = 1
-	weapon_guild = 1
-	mason = 2
+	copy_from = french_city
+	fine_cloth_guild = 3		# base 1 → 4:
+	jewelry_guild = 2			# base 1 → 3: Paris goldsmiths renowned across Europe
 }
 
 darothari_web_town = {
+	copy_from = balkan_town
 	marketplace = 1
 	mason = 1
 }

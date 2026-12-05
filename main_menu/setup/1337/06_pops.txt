@@ -21965,7 +21965,8 @@ aita103 = {
 		define_pop = { type = nobles size = 1.2 culture = darothari_culture religion = spider_cult_religion }
 		define_pop = { type = clergy size = 1.5 culture = darothari_culture religion = spider_cult_religion }
 		define_pop = { type = soldiers size = 8.0 culture = darothari_culture religion = spider_cult_religion }
-		define_pop = { type = burghers size = 3.0 culture = thanok_culture religion = spider_cult_religion }
+		define_pop = { type = burghers size = 3.0 culture = darothari_culture religion = spider_cult_religion }
+		define_pop = { type = peasants size = 34.4 culture = darothari_culture religion = spider_cult_religion }
 		define_pop = { type = slaves size = 44.27 culture = skorryn_culture religion = spider_cult_religion }
 	}
 	aita121 = {
@@ -21987,6 +21988,7 @@ aita103 = {
 		define_pop = { type = nobles size = 0.2 culture = darothari_culture religion = spider_cult_religion }
 		define_pop = { type = clergy size = 0.18 culture = darothari_culture religion = spider_cult_religion }
 		define_pop = { type = soldiers size = 3.18 culture = darothari_culture religion = spider_cult_religion }
+		define_pop = { type = peasants size = 14.4 culture = darothari_culture religion = spider_cult_religion }
 		define_pop = { type = slaves size = 14.13 culture = skorryn_culture religion = spider_cult_religion }
 	}
 	aita125 = {
@@ -25499,7 +25501,7 @@ aita103 = {
 	}
 	# etra178 from vanilla canakkale
 	etra178 = {
-		define_pop = { type = peasants size = 4.945 culture = hyriovari_culture religion = manyfold }
+		define_pop = { type = peasants size = 24.945 culture = hyriovari_culture religion = manyfold }
 		define_pop = { type = peasants size = 0.872 culture = hyriovari_culture religion = manyfold }
 	}
 	# etra179 from vanilla domanic
@@ -25562,13 +25564,7 @@ aita103 = {
 	etra206 = {
 		define_pop = { type = nobles size = 0.018 culture = hyriovari_culture religion = manyfold }
 		define_pop = { type = clergy size = 0.094 culture = hyriovari_culture religion = manyfold }
-		define_pop = { type = clergy size = 0.040 culture = hyriovari_culture religion = manyfold }
-		define_pop = { type = burghers size = 0.740 culture = hyriovari_culture religion = manyfold }
-		define_pop = { type = burghers size = 2.591 culture = hyriovari_culture religion = manyfold }
-		define_pop = { type = burghers size = 0.370 culture = hyriovari_culture religion = manyfold }
-		define_pop = { type = peasants size = 19.073 culture = hyriovari_culture religion = manyfold }
-		define_pop = { type = peasants size = 54.934 culture = hyriovari_culture religion = manyfold }
-		define_pop = { type = slaves size = 2.288 culture = hyriovari_culture religion = manyfold }
+		define_pop = { type = peasants size = 24.934 culture = hyriovari_culture religion = manyfold }
 	}
 	# etra207 from vanilla iznik
 	etra207 = {

@@ -119,18 +119,121 @@ INJECT:economical_policies_law = {
 
 }
 
-INJECT:royal_court_customs_law = {
+# INJECT adds blocks rather than overriding them, so injecting harem_policy
+# left vanilla's copy in place and the law listed the policy twice.
+# REPLACE takes the whole law instead. Copied from vanilla 1.4.9
+# in_game/common/laws/00_monarchy.txt (royal_court_customs_law); re-sync it
+# when the game updates this law. The only Etra change is the religion check
+# in harem_policy (spider cult instead of the Muslim religion group).
+REPLACE:royal_court_customs_law = {
+	law_category = administrative
+
+	law_gov_group = monarchy 
+
+	potential = {
+		government_type = government_type:monarchy
+	}
+	aristocratic_court_policy = {
+		country_modifier = {
+			monthly_towards_aristocracy = societal_value_monthly_move
+			nobles_estate_target_satisfaction = medium_permanent_target_satisfaction
+			court_spending_efficiency = -0.1
+		}
+		estate_preferences = {
+			nobles_estate	
+		}
+		years = 2
+	}
+	balanced_court_policy = {
+		country_modifier = {
+			legislative_efficiency = 0.1
+		}
+		estate_preferences = {
+			clergy_estate	
+		}
+		years = 2
+	}
+	court_of_culture_policy = {
+		country_modifier = {
+			cultural_influence_modifier = 0.1
+			skill_of_new_artists = 0.1
+			monthly_towards_innovative = societal_value_monthly_move
+			court_spending_efficiency = -0.1
+		}
+		estate_preferences = {
+			burghers_estate
+		}
+		years = 2
+	}
+	itinerant_court_policy = {
+		allow = {
+			societal_value:centralization_vs_decentralization >= 10
+		}
+		country_modifier = {
+			capital_movement_cost_modifier = -0.33
+			land_cost_on_distance_from_capital_speed_propagation = 0.05
+			monthly_towards_decentralization = societal_value_large_monthly_move
+			can_call_rural_parliaments = yes
+			pure_tooltip_entry = itinerant_court_capital_projection_tt
+			pure_tooltip_entry = itinerant_court_policy_at_risk_tt
+		}
+		location_modifier = {
+			potential_trigger = {
+				is_capital = yes
+				NOT = { has_building = building_type:itinerant_court_seat }
+			}
+			local_proximity_source = -20
+		}
+		on_activate = {
+			capital ?= {
+				if = {
+					limit = { owner ?= { total_building_levels_including_construction:itinerant_court_seat < 1 } }
+					change_building_level_in_location = {
+						building = building_type:itinerant_court_seat
+						value = 1
+						owner = root
+					}
+				}
+			}
+			if = {
+				limit = {
+					total_building_levels_including_construction:local_governor > {
+						value = effective_num_local_governors
+						subtract = 1
+						subtract = total_building_levels_including_construction:kings_manor
+						subtract = lieutenancies_in_governor_pool
+					}
+				}
+				random_owned_location = {
+					limit = { has_building = building_type:local_governor }
+					change_building_level_in_location = {
+						building = building_type:local_governor
+						value = -1
+					}
+				}
+			}
+			custom_tooltip = { text = itinerant_court_reseat_tt }
+		}
+		on_deactivate = {
+			every_owned_location = {
+				limit = { has_building = building_type:itinerant_court_seat }
+				change_building_level_in_location = {
+					building = building_type:itinerant_court_seat
+					value = -1
+				}
+			}
+		}
+		estate_preferences = {
+			peasants_estate
+		}
+		years = 2
+	}
 	harem_policy = {
 		unique = yes
 		potential = {
 			AND = {
 				has_slavery = yes
-				OR = {
-					#religion.group = religion_group:muslim
-					religion = religion:spider_cult_religion
-				}
-				
-				
+				religion = religion:spider_cult_religion # Etra: was religion.group = religion_group:muslim
 			}
 		}
 		country_modifier = { #also unlocks the harem_law
@@ -144,5 +247,111 @@ INJECT:royal_court_customs_law = {
 		}
 		years = 2
 	}
+	military_court_policy = { #prussian court
+		unique = yes
+		potential = {
+			has_or_had_tag = PRU
+			has_unlocked_policy_trigger = { type = military_court_policy }
+		}
+		allow = {
+			OR = {
+				current_age = age_5_absolutism
+				current_age = age_6_revolutions
+			}
+		}
+	
+		country_modifier = {
+			court_spending_efficiency = 0.2
+			monthly_towards_land = societal_value_monthly_move
+			army_tradition_decay = -0.002
+		}
+		estate_preferences = {
+			nobles_estate
+		}
+		years = 2
+	}
+	humanist_court_policy = { #palatine court
+		unique = yes
+		potential = {
+			has_or_had_tag = PAL
+		}
+	
+		country_modifier = {
+			monthly_towards_innovative = societal_value_monthly_move
+			monthly_towards_humanist = societal_value_monthly_move
+			artist_salary_modifier = -0.2
+		}
+		estate_preferences = {
+			nobles_estate
+		}
+		years = 2
+	}
+	timurid_court_policy = {
+		unique = yes
+		potential = {
+			has_unlocked_policy_trigger = { type = timurid_court_policy }
+		}
+		country_modifier = {
+			cultures_capacity = 3
+			cultural_influence_modifier = 0.1
+		}
+		estate_preferences = {
+			burghers_estate
+			peasants_estate
+		}
+		years = 2
+	}
+	
 
+	valide_sultan_court_policy = { #Ottoman court
+		unique = yes
+		potential = {
+			has_unlocked_policy_trigger = { type = valide_sultan_court_policy }
+		}
+		country_modifier = { #also unlocks the harem_law
+			country_cabinet_efficiency = 0.05
+			monthly_legitimacy = 0.05
+			forbid_marrying_lowborn = no
+			pure_tooltip_entry = unlocks_harem_law_tt
+		}
+		estate_preferences = {
+			nobles_estate
+		}
+		years = 2
+	}
+
+	foreign_court_customs_policy = {
+		unique = yes
+		potential = {
+			has_unlocked_policy_trigger = { type = foreign_court_customs_policy }
+		}
+		country_modifier = {
+			monthly_towards_innovative = societal_value_monthly_move
+			skill_of_new_artists = 0.15
+			court_spending_efficiency = -0.1
+			monthly_towards_outward = societal_value_monthly_move
+		}
+		estate_preferences = {
+			burghers_estate
+		}
+		years = 2
+	}
+	byz_porphyrogennetos_court_policy = {
+		unique = yes
+		potential = {
+			has_or_had_tag = BYZ
+		}
+		country_modifier = {
+			monthly_legitimacy = 0.05
+			monthly_prestige = 0.05
+			court_spending_efficiency = -0.1
+			monthly_towards_aristocracy = societal_value_monthly_move
+			global_max_bureaucracy_slots = 1
+		}
+		estate_preferences = {
+			crown_estate
+			nobles_estate
+		}
+		years = 2
+	}
 }

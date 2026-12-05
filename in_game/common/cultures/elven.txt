@@ -48,6 +48,9 @@ darothari_culture	 = {
 		elven_group
 		typheraii_group
 	}
+	goods_demand_modifier = {
+		horse = 0.5
+	}
 }
 
 aldorai_culture  = {
@@ -101,5 +104,8 @@ sarusthari_culture = {
 		elven_group
 		typheraii_group
 		steppe_group
+	}
+	goods_demand_modifier = {
+		horse = 0.5
 	}
 }
