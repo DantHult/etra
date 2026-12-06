@@ -1,4 +1,10 @@
-﻿# ############################
+﻿# Darothari culture advances.
+# The 1_ prefix makes this file load before the country_ files, so country advances such as
+# vexvec_intelligence_agency_advance (country_A331_Vexvec.txt) can require these. A requires
+# only finds advances from files that load earlier. It still loads after
+# 0_culture_group_typheraii.txt and the vanilla 0_age_of_* files that these advances require.
+
+# ############################
 # # age_1_traditions
 # ############################
 darothari_unlit_chambers = {
