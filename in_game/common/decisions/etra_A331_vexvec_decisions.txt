@@ -1,0 +1,38 @@
+﻿# Vexvec (A331): country decisions
+
+# The vanilla intelligence_agency_advance (Age of Reformation) unlocks nothing new for Vexvec, which already has
+# the intelligence_agency law from vexvec_intelligence_agency_advance (advances/country_A331_Vexvec.txt).
+# This decision gives that advance a purpose: it unlocks the Whispering Web policy
+# (INJECT:intelligence_agency in laws/01_etra_laws.txt).
+vexvec_whispering_web_decision = {
+	decision_category = country_specific_decisions
+	only_once = yes
+
+	potential = {
+		has_or_had_tag = A331
+	}
+
+	allow = {
+		has_advance = intelligence_agency_advance
+	}
+
+	ai_will_do = { value = 100 }
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	illustration_scope = {
+		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+	}
+
+	option = {
+		name = vexvec_whispering_web_decision.a
+		ai_chance = { value = 100 }
+		effect = {
+			add_political_influence = political_influence_mild_penalty
+			unlock_policy_effect = { type = vexvec_whispering_web_policy }
+		}
+	}
+}

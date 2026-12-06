@@ -1,4 +1,4 @@
-﻿# Vexvec (A331): Gloom Stalker line — Vexvec's own archer levy advances
+﻿# Vexvec (A331): Gloom Stalker line — Vexvec's own archer levy advances, plus an early intelligence agency
 
 #Age of Traditions#
 unlock_vexvec_gloom_stalker_advance = {
@@ -52,4 +52,21 @@ vexvec_gloom_stalker_riflemen = {
 		has_or_had_tag = A331
 	}
 	unlock_unit = a_a331_gloom_stalker_6
+}
+
+# ############################
+# # Early intelligence agency
+# ############################
+# Vanilla unlocks the intelligence_agency law with intelligence_agency_advance in the Age of Reformation.
+# Vexvec unlocks it in the Age of Traditions. A second, gated advance for the same law follows vanilla's
+# tribal laws (3_reform_unlocks.txt). For Vexvec the vanilla advance instead enables vexvec_whispering_web_decision
+# (decisions/etra_A331_vexvec_decisions.txt), which unlocks the Whispering Web policy for this law.
+vexvec_intelligence_agency_advance = {
+	age = age_1_traditions
+	icon = efficient_spies
+	requires = darothari_unlit_chambers
+	potential = {
+		has_or_had_tag = A331
+	}
+	unlock_law = intelligence_agency
 }

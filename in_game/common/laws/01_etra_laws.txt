@@ -19,7 +19,7 @@
 
 	vexvec_matron_unions = {
 		potential = {
-			has_reform = government_reform:vexvec_coven_throne_reform
+			has_reform = government_reform:darothari_matriarchy_reform
 		}
 		country_modifier = {
 			female_spouses = 1
@@ -350,6 +350,30 @@ REPLACE:royal_court_customs_law = {
 		}
 		estate_preferences = {
 			crown_estate
+			nobles_estate
+		}
+		years = 2
+	}
+}
+
+# Vexvec (A331): a spy policy unlocked by vexvec_whispering_web_decision (decisions/etra_A331_vexvec_decisions.txt).
+# That decision needs the vanilla intelligence_agency_advance, which otherwise adds nothing for Vexvec,
+# because vexvec_intelligence_agency_advance (advances/country_A331_Vexvec.txt) already unlocks this law.
+INJECT:intelligence_agency = {
+	vexvec_whispering_web_policy = {
+		unique = yes
+		potential = {
+			has_unlocked_policy_trigger = { type = vexvec_whispering_web_policy }
+		}
+		country_modifier = {
+			counter_espionage = 0.15
+			spy_network_construction = 0.15
+			monthly_rebel_growth = -0.0005
+			monthly_slave_rebel_growth = -0.0005
+			global_slave_pop_satisfaction = -0.05	# terror keeps the slaves down, not content
+			monthly_political_influence_gain_modifier = 0.05
+		}
+		estate_preferences = {
 			nobles_estate
 		}
 		years = 2

@@ -27,3 +27,69 @@
 	years = 2
 
 }
+
+
+
+
+darothari_matriarchy_reform = {
+	unique = yes
+	major = yes
+	government = monarchy
+
+	potential = {
+		has_or_had_tag = A331
+	}
+
+	allow = {
+		has_or_had_tag = A331
+	}
+
+	locked = {
+		has_or_had_tag = A331
+	}
+
+	country_modifier = {
+		monthly_towards_traditionalist = societal_value_minor_monthly_move
+		monthly_towards_aristocracy = societal_value_minor_monthly_move
+		allow_female_cabinet = yes
+		allow_female_leader = yes
+		# Every country gets allow_male_cabinet/leader = yes from vanilla auto_modifiers/country.txt,
+		# and a "= no" here cannot cancel that, so men are barred with the block modifiers instead.
+		block_male_cabinet = yes
+		block_male_leader = yes
+	}
+
+	years = 2
+}
+
+
+a325_the_host_is_not_replaceable = {
+	unique = yes
+	government = monarchy
+
+	potential = {
+		tag = A325
+	}
+
+	allow = {
+		tag = A325
+	}
+
+	locked = {
+		tag = A325
+	}
+
+	country_modifier = {
+		discipline = 0.05
+		army_heavy_infantry_power = 0.05
+		army_heavy_cavalry_power = 0.05
+		levy_recovery_modifier = -0.25
+		global_levy_size_modifier = -0.15
+		land_unit_attrition = 0.10
+		monthly_towards_quality = societal_value_minor_monthly_move
+		monthly_towards_aristocracy = societal_value_minor_monthly_move
+		monthly_towards_traditionalist = societal_value_minor_monthly_move
+	}
+
+	years = 2
+}

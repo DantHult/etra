@@ -6627,12 +6627,12 @@ countries = {
 			}
 				starting_technology_level = 3 
 				include = "expl_western_aduna"
-				include = "vexvec_coven_throne"
+				include = "darothari_matriarchy"
 				government = {
 					ruler = A331_yrrhanessa
 					type = monarchy
 					heir_selection = vexvec_matrilineal_primogeniture
-					reforms =  { vexvec_coven_throne_reform } 
+					reforms =  { darothari_matriarchy_reform } 
 					laws = { marriage_law = vexvec_matron_unions }
 				}
 			own_control_integrated = {

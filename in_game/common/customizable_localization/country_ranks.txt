@@ -628,11 +628,11 @@
 	}
 
 	text = {
-		localization_key = rank_empire_monarchy_vexvec_coven_throne_reform
+		localization_key = rank_empire_monarchy_darothari_matriarchy_reform
 		trigger = {
 			country_rank_is_empire = yes
 			government_type = government_type:monarchy
-			has_reform = government_reform:vexvec_coven_throne_reform
+			has_reform = government_reform:darothari_matriarchy_reform
 		}
 	}
 
@@ -1260,11 +1260,11 @@
 	}
 
 	text = {
-		localization_key = rank_kingdom_monarchy_vexvec_coven_throne_reform
+		localization_key = rank_kingdom_monarchy_darothari_matriarchy_reform
 		trigger = {
 			country_rank_is_kingdom = yes
 			government_type = government_type:monarchy
-			has_reform = government_reform:vexvec_coven_throne_reform
+			has_reform = government_reform:darothari_matriarchy_reform
 		}
 	}
 
@@ -2008,11 +2008,11 @@
 	}
 
 	text = {
-		localization_key = rank_duchy_monarchy_vexvec_coven_throne_reform
+		localization_key = rank_duchy_monarchy_darothari_matriarchy_reform
 		trigger = {
 			country_rank_is_duchy = yes
 			government_type = government_type:monarchy
-			has_reform = government_reform:vexvec_coven_throne_reform
+			has_reform = government_reform:darothari_matriarchy_reform
 		}
 	}
 
@@ -2547,11 +2547,11 @@
 	}
 
 	text = {
-		localization_key = rank_county_monarchy_vexvec_coven_throne_reform
+		localization_key = rank_county_monarchy_darothari_matriarchy_reform
 		trigger = {
 			country_rank_is_county = yes
 			government_type = government_type:monarchy
-			has_reform = government_reform:vexvec_coven_throne_reform
+			has_reform = government_reform:darothari_matriarchy_reform
 		}
 	}
 
