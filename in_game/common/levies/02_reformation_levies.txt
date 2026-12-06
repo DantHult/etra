@@ -27,6 +27,20 @@ levy_sarusthari_light_cavalry_4 = {
 	unit = a_sarusthari_light_cavalry_levy_4
 }
 
+# Darothari flintlock levy (unit_types/culture_darothari_units.txt), listed above the elven
+# levy so Darothari pops raise it.
+levy_a_darothari_flintlock_levy = {
+	size = levy_generic_infantry_size
+	unit = a_darothari_flintlock_levy
+	allowed_pop_type = peasants
+	allowed_pop_type = laborers
+	allowed_pop_type = soldiers
+	allowed_pop_type = burghers
+	allow = {
+		culture = culture:darothari_culture
+	}
+}
+
 levy_a_elven_flintlock_levy = {
 	size = levy_generic_infantry_size
 	unit = a_elven_flintlock_levy

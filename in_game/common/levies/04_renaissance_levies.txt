@@ -27,6 +27,17 @@ levy_sarusthari_light_cavalry_2 = {
 	unit = a_sarusthari_light_cavalry_levy_2
 }
 
+# Darothari men-at-arms levy (unit_types/culture_darothari_units.txt), listed above the elven
+# levy so Darothari pops raise it.
+levy_a_darothari_men_at_arms = {
+	size = levy_generic_infantry_size
+	allowed_pop_type = soldiers
+	allow = {
+		culture = culture:darothari_culture
+	}
+	unit = a_darothari_men_at_arms_levy
+}
+
 levy_a_elven_men_at_arms = {
 	size = levy_generic_infantry_size
 	allowed_pop_type = soldiers
@@ -36,14 +47,16 @@ levy_a_elven_men_at_arms = {
 	unit = a_elven_men_at_arms_levy
 }
 
-# Listed above the generic elven peasant-tier levy so Vexvec peasants raise Gloom Stalkers.
-levy_a_a331_gloom_stalker_2 = {
+# Darothari peasant levy (unit_types/culture_darothari_units.txt), listed above the elven
+# levy so Darothari pops raise it.
+levy_a_darothari_peasant_levy = {
 	size = levy_generic_infantry_size
 	allowed_pop_type = peasants
-	country_allow = {
-		has_or_had_tag = A331
+	allowed_pop_type = laborers
+	allow = {
+		culture = culture:darothari_culture
 	}
-	unit = a_a331_gloom_stalker_2
+	unit = a_darothari_peasant_levy
 }
 
 levy_a_elven_peasant_levy = {

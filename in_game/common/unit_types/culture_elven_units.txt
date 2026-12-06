@@ -1,5 +1,5 @@
 # Elven culture-group army line — full infantry + cavalry progression
-# Parallel to vanilla tech line; gated by culture_group:elven_group
+# Parallel to vanilla tech line; infantry gated by uses_elven_infantry_line, cavalry by uses_elven_cavalry_line
 # Uses elven age templates: half max_strength, double combat_power (equal regiment mass)
 # Artillery and auxiliaries remain vanilla.
 
@@ -14,7 +14,7 @@ a_elven_footmen = {
 	strength_damage_taken = -0.05
 
 	country_potential = {
-		culture ?= { has_culture_group = culture_group:elven_group }
+		uses_elven_infantry_line = yes
 		government_type != government_type:steppe_horde
 	}
 
@@ -39,7 +39,7 @@ a_elven_archers = {
 	upgrades_to = a_elven_crossbowmen
 
 	country_potential = {
-		culture ?= { has_culture_group = culture_group:elven_group }
+		uses_elven_infantry_line = yes
 		government_type != government_type:steppe_horde
 	}
 
@@ -131,7 +131,7 @@ a_elven_men_at_arms = {
 	combat_speed = 1
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_infantry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -154,7 +154,7 @@ a_elven_crossbowmen = {
 	upgrades_to = a_elven_early_arquebusiers
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_infantry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -186,7 +186,7 @@ a_elven_handgonners = {
 	upgrades_to = a_elven_early_arquebusiers
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_infantry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -274,7 +274,7 @@ a_elven_early_arquebusiers = {
 	upgrades_to = a_elven_arquebusiers
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_infantry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -290,7 +290,7 @@ a_elven_halberdiers = {
 	copy_from = a_age_3_discovery_elven_heavy_infantry
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_infantry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -369,7 +369,7 @@ a_elven_arquebusiers = {
 	upgrades_to = a_elven_hunters
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_infantry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -385,7 +385,7 @@ a_elven_pikemen = {
 	copy_from = a_age_4_reformation_elven_heavy_infantry
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_infantry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -460,7 +460,7 @@ a_elven_hunters = {
 	upgrades_to = a_elven_sharpshooters
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_infantry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -477,7 +477,7 @@ a_elven_musketeers = {
 	copy_from = a_age_5_absolutism_elven_heavy_infantry
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_infantry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -549,7 +549,7 @@ a_elven_sharpshooters = {
 	copy_from = a_age_6_revolutions_elven_light_infantry
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_infantry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -561,50 +561,12 @@ a_elven_sharpshooters = {
 	color = unit_rifle_green
 }
 
-# Elven-scaled copy of vanilla a_experimental_riflemen (unlocked by elven_experimental_riflemen)
-a_elven_experimental_riflemen = {
-	category = army_light_infantry
-	copy_from = a_age_6_revolutions_elven_light_infantry
-	is_special = yes
-	buildable = yes
-
-	maintenance_demand = rifle_infantry_maintenance
-	construction_demand = rifle_infantry_construction
-
-	initiative = 5
-	flanking_ability = 0.25
-
-	country_potential = {
-		culture ?= { has_culture_group = culture_group:elven_group }
-	}
-
-	limit = {
-		value = {
-			value = 10
-			desc = "SUBUNIT_LIMIT_MAX"
-		}
-		multiply = {
-			value = societal_value:quality_vs_quantity
-			multiply = -1
-			multiply = 0.01
-			desc = "SUBUNIT_LIMIT_SCALE_WITH_QUALITY"
-		}
-		min = {
-			value = 1
-			desc = "SUBUNIT_LIMIT_MIN"
-		}
-	}
-
-	gfx_tags = { rifle_tag medium_tag }
-	color = unit_rifle_green
-}
-
 a_elven_fusiliers = {
 	category = army_heavy_infantry
 	copy_from = a_age_6_revolutions_elven_heavy_infantry
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_infantry_line = yes
 	}
 
 	mercenaries_per_location = {
@@ -628,7 +590,7 @@ a_elven_grenadiers = {
 	strength_damage_taken = 0.1
 
 	country_potential = {
-		culture = { has_culture_group = culture_group:elven_group }
+		uses_elven_infantry_line = yes
 	}
 
 	gfx_tags = { grenadier_tag medium_tag }

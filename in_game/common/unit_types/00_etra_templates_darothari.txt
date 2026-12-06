@@ -1,0 +1,417 @@
+﻿# Darothari (dark elf) templates, one per age and category. Not buildable.
+#
+# Each copies the elven template of its age (00_etra_templates.txt), so stats, size and
+# upkeep match the elven line, and adds the one Darothari difference: they fight better
+# underground (caverns topography). The real units in culture_darothari_units.txt copy
+# from these and add no combat block of their own, so the bonus lives only here.
+#
+# Cavalry templates swap horses for spiders: the cavern penalty every other cavalry gets
+# from 00_age_templates_land.txt becomes a bonus, and caverns stop slowing them down.
+# Their impact and combat blocks restate the inherited jungle/wetlands/mountains/river
+# values in case a unit's own block replaces the inherited one instead of merging with it.
+# They also carry the spider upkeep (goods_demand/etra_army_demands.txt), which replaces
+# horses with livestock, wild game and silk tack at the same total cost.
+#
+# Artillery and auxiliary are not part of the Darothari line; they use the shared units.
+
+##################################################
+# Age 1 - Traditions
+##################################################
+
+a_age_1_traditions_darothari_light_infantry = {
+	category = army_light_infantry
+	copy_from = a_age_1_traditions_elven_light_infantry
+	hide = yes
+	buildable = no
+	combat = {
+		caverns = 0.15
+	}
+}
+
+a_age_1_traditions_darothari_heavy_infantry = {
+	category = army_heavy_infantry
+	copy_from = a_age_1_traditions_elven_heavy_infantry
+	hide = yes
+	buildable = no
+	combat = {
+		caverns = 0.15
+	}
+}
+
+a_age_1_traditions_darothari_light_cavalry = {
+	category = army_light_cavalry
+	copy_from = a_age_1_traditions_elven_light_cavalry
+	hide = yes
+	buildable = no
+	maintenance_demand = darothari_spider_cavalry_maintenance
+	construction_demand = darothari_spider_cavalry_construction
+	impact = {
+		jungle = 0.10
+		wetlands = 0.10
+		mountains = 0.10
+		caverns = 0
+	}
+	combat = {
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		caverns = 0.15
+	}
+}
+
+a_age_1_traditions_darothari_heavy_cavalry = {
+	category = army_heavy_cavalry
+	copy_from = a_age_1_traditions_elven_heavy_cavalry
+	hide = yes
+	buildable = no
+	maintenance_demand = darothari_heavy_spider_cavalry_maintenance
+	construction_demand = darothari_heavy_spider_cavalry_construction
+	impact = {
+		jungle = 0.10
+		wetlands = 0.10
+		mountains = 0.10
+		caverns = 0
+	}
+	combat = {
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		river = -0.10
+		caverns = 0.15
+	}
+}
+
+##################################################
+# Age 2 - Renaissance
+##################################################
+
+a_age_2_renaissance_darothari_light_infantry = {
+	category = army_light_infantry
+	copy_from = a_age_2_renaissance_elven_light_infantry
+	hide = yes
+	buildable = no
+	combat = {
+		caverns = 0.15
+	}
+}
+
+a_age_2_renaissance_darothari_heavy_infantry = {
+	category = army_heavy_infantry
+	copy_from = a_age_2_renaissance_elven_heavy_infantry
+	hide = yes
+	buildable = no
+	combat = {
+		caverns = 0.15
+	}
+}
+
+a_age_2_renaissance_darothari_light_cavalry = {
+	category = army_light_cavalry
+	copy_from = a_age_2_renaissance_elven_light_cavalry
+	hide = yes
+	buildable = no
+	maintenance_demand = darothari_spider_cavalry_maintenance
+	construction_demand = darothari_spider_cavalry_construction
+	impact = {
+		jungle = 0.10
+		wetlands = 0.10
+		mountains = 0.10
+		caverns = 0
+	}
+	combat = {
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		caverns = 0.15
+	}
+}
+
+a_age_2_renaissance_darothari_heavy_cavalry = {
+	category = army_heavy_cavalry
+	copy_from = a_age_2_renaissance_elven_heavy_cavalry
+	hide = yes
+	buildable = no
+	maintenance_demand = darothari_heavy_spider_cavalry_maintenance
+	construction_demand = darothari_heavy_spider_cavalry_construction
+	impact = {
+		jungle = 0.10
+		wetlands = 0.10
+		mountains = 0.10
+		caverns = 0
+	}
+	combat = {
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		river = -0.10
+		caverns = 0.15
+	}
+}
+
+##################################################
+# Age 3 - Discovery
+##################################################
+
+a_age_3_discovery_darothari_light_infantry = {
+	category = army_light_infantry
+	copy_from = a_age_3_discovery_elven_light_infantry
+	hide = yes
+	buildable = no
+	combat = {
+		caverns = 0.15
+	}
+}
+
+a_age_3_discovery_darothari_heavy_infantry = {
+	category = army_heavy_infantry
+	copy_from = a_age_3_discovery_elven_heavy_infantry
+	hide = yes
+	buildable = no
+	combat = {
+		caverns = 0.15
+	}
+}
+
+a_age_3_discovery_darothari_light_cavalry = {
+	category = army_light_cavalry
+	copy_from = a_age_3_discovery_elven_light_cavalry
+	hide = yes
+	buildable = no
+	maintenance_demand = darothari_spider_cavalry_maintenance
+	construction_demand = darothari_spider_cavalry_construction
+	impact = {
+		jungle = 0.10
+		wetlands = 0.10
+		mountains = 0.10
+		caverns = 0
+	}
+	combat = {
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		caverns = 0.15
+	}
+}
+
+a_age_3_discovery_darothari_heavy_cavalry = {
+	category = army_heavy_cavalry
+	copy_from = a_age_3_discovery_elven_heavy_cavalry
+	hide = yes
+	buildable = no
+	maintenance_demand = darothari_heavy_spider_cavalry_maintenance
+	construction_demand = darothari_heavy_spider_cavalry_construction
+	impact = {
+		jungle = 0.10
+		wetlands = 0.10
+		mountains = 0.10
+		caverns = 0
+	}
+	combat = {
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		river = -0.10
+		caverns = 0.15
+	}
+}
+
+##################################################
+# Age 4 - Reformation
+##################################################
+
+a_age_4_reformation_darothari_light_infantry = {
+	category = army_light_infantry
+	copy_from = a_age_4_reformation_elven_light_infantry
+	hide = yes
+	buildable = no
+	combat = {
+		caverns = 0.15
+	}
+}
+
+a_age_4_reformation_darothari_heavy_infantry = {
+	category = army_heavy_infantry
+	copy_from = a_age_4_reformation_elven_heavy_infantry
+	hide = yes
+	buildable = no
+	combat = {
+		caverns = 0.15
+	}
+}
+
+a_age_4_reformation_darothari_light_cavalry = {
+	category = army_light_cavalry
+	copy_from = a_age_4_reformation_elven_light_cavalry
+	hide = yes
+	buildable = no
+	maintenance_demand = darothari_spider_cavalry_maintenance
+	construction_demand = darothari_spider_cavalry_construction
+	impact = {
+		jungle = 0.10
+		wetlands = 0.10
+		mountains = 0.10
+		caverns = 0
+	}
+	combat = {
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		caverns = 0.15
+	}
+}
+
+a_age_4_reformation_darothari_heavy_cavalry = {
+	category = army_heavy_cavalry
+	copy_from = a_age_4_reformation_elven_heavy_cavalry
+	hide = yes
+	buildable = no
+	maintenance_demand = darothari_heavy_spider_cavalry_maintenance
+	construction_demand = darothari_heavy_spider_cavalry_construction
+	impact = {
+		jungle = 0.10
+		wetlands = 0.10
+		mountains = 0.10
+		caverns = 0
+	}
+	combat = {
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		river = -0.10
+		caverns = 0.15
+	}
+}
+
+##################################################
+# Age 5 - Absolutism
+##################################################
+
+a_age_5_absolutism_darothari_light_infantry = {
+	category = army_light_infantry
+	copy_from = a_age_5_absolutism_elven_light_infantry
+	hide = yes
+	buildable = no
+	combat = {
+		caverns = 0.15
+	}
+}
+
+a_age_5_absolutism_darothari_heavy_infantry = {
+	category = army_heavy_infantry
+	copy_from = a_age_5_absolutism_elven_heavy_infantry
+	hide = yes
+	buildable = no
+	combat = {
+		caverns = 0.15
+	}
+}
+
+a_age_5_absolutism_darothari_light_cavalry = {
+	category = army_light_cavalry
+	copy_from = a_age_5_absolutism_elven_light_cavalry
+	hide = yes
+	buildable = no
+	maintenance_demand = darothari_spider_cavalry_maintenance
+	construction_demand = darothari_spider_cavalry_construction
+	impact = {
+		jungle = 0.10
+		wetlands = 0.10
+		mountains = 0.10
+		caverns = 0
+	}
+	combat = {
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		caverns = 0.15
+	}
+}
+
+a_age_5_absolutism_darothari_heavy_cavalry = {
+	category = army_heavy_cavalry
+	copy_from = a_age_5_absolutism_elven_heavy_cavalry
+	hide = yes
+	buildable = no
+	maintenance_demand = darothari_heavy_spider_cavalry_maintenance
+	construction_demand = darothari_heavy_spider_cavalry_construction
+	impact = {
+		jungle = 0.10
+		wetlands = 0.10
+		mountains = 0.10
+		caverns = 0
+	}
+	combat = {
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		river = -0.10
+		caverns = 0.15
+	}
+}
+
+##################################################
+# Age 6 - Revolutions
+##################################################
+
+a_age_6_revolutions_darothari_light_infantry = {
+	category = army_light_infantry
+	copy_from = a_age_6_revolutions_elven_light_infantry
+	hide = yes
+	buildable = no
+	combat = {
+		caverns = 0.15
+	}
+}
+
+a_age_6_revolutions_darothari_heavy_infantry = {
+	category = army_heavy_infantry
+	copy_from = a_age_6_revolutions_elven_heavy_infantry
+	hide = yes
+	buildable = no
+	combat = {
+		caverns = 0.15
+	}
+}
+
+a_age_6_revolutions_darothari_light_cavalry = {
+	category = army_light_cavalry
+	copy_from = a_age_6_revolutions_elven_light_cavalry
+	hide = yes
+	buildable = no
+	maintenance_demand = darothari_spider_cavalry_maintenance
+	construction_demand = darothari_spider_cavalry_construction
+	impact = {
+		jungle = 0.10
+		wetlands = 0.10
+		mountains = 0.10
+		caverns = 0
+	}
+	combat = {
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		caverns = 0.15
+	}
+}
+
+a_age_6_revolutions_darothari_heavy_cavalry = {
+	category = army_heavy_cavalry
+	copy_from = a_age_6_revolutions_elven_heavy_cavalry
+	hide = yes
+	buildable = no
+	maintenance_demand = darothari_heavy_spider_cavalry_maintenance
+	construction_demand = darothari_heavy_spider_cavalry_construction
+	impact = {
+		jungle = 0.10
+		wetlands = 0.10
+		mountains = 0.10
+		caverns = 0
+	}
+	combat = {
+		jungle = -0.10
+		wetlands = -0.10
+		mountains = -0.10
+		river = -0.10
+		caverns = 0.15
+	}
+}

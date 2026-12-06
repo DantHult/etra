@@ -78,14 +78,3 @@ elven_long_lived = {
 
 #age 6
 
-elven_experimental_riflemen = {
-	age = age_6_revolutions
-	icon = long_rifle
-	requires = unlock_sharpshooters_advance
-	potential = {
-		culture = { has_culture_group = culture_group:elven_group }
-		NOT = { has_or_had_tag = A331 }
-	}
-	
-	unlock_unit = a_elven_experimental_riflemen
-}

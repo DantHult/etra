@@ -27,6 +27,20 @@ levy_sarusthari_light_cavalry_6 = {
 	unit = a_sarusthari_light_cavalry_levy_6
 }
 
+# Darothari conscripts (unit_types/culture_darothari_units.txt), listed above the elven
+# levy so Darothari pops raise it.
+levy_a_darothari_conscripts = {
+	size = levy_generic_infantry_size
+	unit = a_darothari_conscripts
+	allowed_pop_type = peasants
+	allowed_pop_type = laborers
+	allowed_pop_type = soldiers
+	allowed_pop_type = burghers
+	allow = {
+		culture = culture:darothari_culture
+	}
+}
+
 levy_a_elven_conscripts = {
 	size = levy_generic_infantry_size
 	unit = a_elven_conscripts

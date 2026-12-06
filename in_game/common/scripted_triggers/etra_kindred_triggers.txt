@@ -10,11 +10,25 @@ is_sarusthari_country = {
 	culture = culture:sarusthari_culture
 }
 
+# Darothari (dark elves) field their own infantry and spider cavalry line instead of the
+# generic elven one (unit_types/culture_darothari_units.txt).
+is_darothari_country = {
+	culture = culture:darothari_culture
+}
+
 # Elven countries that use the generic elven cavalry line (culture_elven_units.txt).
 # Add cultures here when they get a cavalry line of their own.
 uses_elven_cavalry_line = {
 	culture ?= { has_culture_group = culture_group:elven_group }
 	NOT = { is_sarusthari_country = yes }
+	NOT = { is_darothari_country = yes }
+}
+
+# Elven countries that use the generic elven infantry line (culture_elven_units.txt).
+# Add cultures here when they get an infantry line of their own.
+uses_elven_infantry_line = {
+	culture ?= { has_culture_group = culture_group:elven_group }
+	NOT = { is_darothari_country = yes }
 }
 
 # False for kindreds that use a parallel infantry/cavalry line instead of vanilla.

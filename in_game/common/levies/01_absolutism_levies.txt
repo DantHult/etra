@@ -27,6 +27,20 @@ levy_sarusthari_light_cavalry_5 = {
 	unit = a_sarusthari_light_cavalry_levy_5
 }
 
+# Darothari militiamen (unit_types/culture_darothari_units.txt), listed above the elven
+# levy so Darothari pops raise it.
+levy_a_darothari_militiamen = {
+	size = levy_generic_infantry_size
+	unit = a_darothari_militiamen
+	allowed_pop_type = peasants
+	allowed_pop_type = laborers
+	allowed_pop_type = soldiers
+	allowed_pop_type = burghers
+	allow = {
+		culture = culture:darothari_culture
+	}
+}
+
 levy_a_elven_militiamen = {
 	size = levy_generic_infantry_size
 	unit = a_elven_militiamen
@@ -121,6 +135,16 @@ levy_a_militiamen = {
 	allowed_pop_type = laborers
 	allowed_pop_type = soldiers
 	allowed_pop_type = burghers
+}
+
+# Darothari noble spider cavalry for Darothari noble pops (unlocked with levy_provincial_cavalry).
+levy_darothari_hold_riders = {
+	size = levy_generic_noble_cavalry_size
+	allowed_pop_type = nobles
+	allow = {
+		culture = culture:darothari_culture
+	}
+	unit = a_darothari_hold_riders
 }
 
 # Elven-scaled provincial cavalry for elven noble pops (unlocked with levy_provincial_cavalry).

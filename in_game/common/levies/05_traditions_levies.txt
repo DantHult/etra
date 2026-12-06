@@ -115,15 +115,6 @@ levy_crusader_knights = {
 	unit = a_crusader_knights_levy
 }
 
-levy_a_a331_gloom_stalker = {
-	size = levy_generic_infantry_size
-	allowed_pop_type = peasants
-	country_allow = {
-		has_or_had_tag = A331
-	}
-	unit = a_a331_gloom_stalker
-}
-
 levy_a_early_longbowmen = {
 	size = levy_generic_infantry_size
 	
@@ -234,6 +225,27 @@ levy_a_almogavars = {
 
 # Default Levies
 
+# Darothari noble spider cavalry (unit_types/culture_darothari_units.txt), listed above the elven
+# levies so Darothari pops raise them.
+# Unlocked with levy_mailed_knights and levy_noble_cavalry.
+levy_darothari_matron_household = {
+	size = levy_generic_noble_cavalry_size
+	allowed_pop_type = nobles
+	allow = {
+		culture = culture:darothari_culture
+	}
+	unit = a_darothari_matron_household
+}
+
+levy_darothari_noble_spider_riders = {
+	size = levy_generic_noble_cavalry_size
+	allowed_pop_type = nobles
+	allow = {
+		culture = culture:darothari_culture
+	}
+	unit = a_darothari_noble_spider_riders
+}
+
 # Elven-scaled mailed knights for elven noble pops (unlocked with levy_mailed_knights).
 levy_elven_mailed_knights = {
 	size = levy_generic_noble_cavalry_size
@@ -268,6 +280,27 @@ levy_noble_cavalry = {
 	allowed_pop_type = nobles
 	
 	unit = a_noble_cavalry
+}
+
+# Darothari footmen and feudal levies (unit_types/culture_darothari_units.txt), listed above the elven
+# levies so Darothari pops raise them.
+levy_a_darothari_footmen = {
+	size = levy_generic_infantry_size
+	allowed_pop_type = soldiers
+	allow = {
+		culture = culture:darothari_culture
+	}
+	unit = a_darothari_footmen_levy
+}
+
+levy_a_darothari_feudal_levy = {
+	size = levy_generic_infantry_size
+	allowed_pop_type = peasants
+	allowed_pop_type = laborers
+	allow = {
+		culture = culture:darothari_culture
+	}
+	unit = a_darothari_feudal_levy
 }
 
 levy_a_elven_footmen = {

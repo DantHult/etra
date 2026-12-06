@@ -75,3 +75,49 @@ sarusthari_three_horn_late_maintenance = {
 	tools = 0.2
 	category = regiment_maintenance
 }
+
+# Darothari spider cavalry upkeep (unit_types/00_etra_templates_darothari.txt).
+# Replaces the horses in vanilla cavalry_* and heavy_cavalry_* with meat for the mounts
+# (livestock, wild game) and the cloth with silk harness lines. At vanilla base prices the
+# totals match the horse sets they replace: light 4.8 to raise and 2.28 upkeep, heavy 10.2
+# and 4.8. Livestock is not produced in any cavern location; wild game and silk are.
+
+# Light spider cavalry, in place of cavalry_construction / cavalry_maintenance
+darothari_spider_cavalry_construction = {
+	leather = 0.2
+	silk = 0.2
+	livestock = 1.4
+	wild_game = 0.7
+	weaponry = 0.2
+	category = regiment_construction
+}
+
+darothari_spider_cavalry_maintenance = {
+	leather = 0.08
+	silk = 0.08
+	livestock = 0.8
+	wild_game = 0.22
+	weaponry = 0.1
+	category = regiment_maintenance
+}
+
+# Heavy spider cavalry, in place of heavy_cavalry_construction / heavy_cavalry_maintenance
+darothari_heavy_spider_cavalry_construction = {
+	leather = 0.4
+	silk = 0.2
+	livestock = 3.2
+	wild_game = 1.0
+	weaponry = 0.4
+	tools = 0.4
+	category = regiment_construction
+}
+
+darothari_heavy_spider_cavalry_maintenance = {
+	leather = 0.1
+	silk = 0.1
+	livestock = 1.6
+	wild_game = 0.5
+	weaponry = 0.2
+	tools = 0.2
+	category = regiment_maintenance
+}
