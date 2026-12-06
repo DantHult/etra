@@ -1,0 +1,42 @@
+﻿############################
+# age_1_traditions
+############################
+spider_heresy_the_eight_hundred_and_eighty_eight = {
+	age = age_1_traditions
+	icon = vedah
+	potential = { religion = religion:spider_heresy_religion }
+
+	requires = organized_religion
+
+	global_clergy_max_literacy = 5
+}
+
+############################
+# age_2_renaissance
+############################
+spider_heresy_social_harmony = {
+	age = age_2_renaissance
+	icon = cultural_acceptance_advance
+	potential = { religion = religion:spider_heresy_religion }
+
+	requires = renaissance_city_rights
+
+	stability_investment = small_stability_investment
+}
+
+############################
+# age_3_discovery
+############################
+
+############################
+# age_4_reformation
+############################
+
+############################
+# age_5_absolutism
+############################
+
+
+############################
+# age_6_revolutions
+############################

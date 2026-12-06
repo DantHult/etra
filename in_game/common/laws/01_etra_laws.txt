@@ -233,7 +233,7 @@ REPLACE:royal_court_customs_law = {
 		potential = {
 			AND = {
 				has_slavery = yes
-				religion = religion:spider_cult_religion # Etra: was religion.group = religion_group:muslim
+				religion = religion:spider_heresy_religion # Etra: was religion.group = religion_group:muslim
 			}
 		}
 		country_modifier = { #also unlocks the harem_law
