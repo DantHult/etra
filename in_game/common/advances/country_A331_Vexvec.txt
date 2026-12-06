@@ -59,8 +59,8 @@ vexvec_gloom_stalker_riflemen = {
 # ############################
 # Vanilla unlocks the intelligence_agency law with intelligence_agency_advance in the Age of Reformation.
 # Vexvec unlocks it in the Age of Traditions. A second, gated advance for the same law follows vanilla's
-# tribal laws (3_reform_unlocks.txt). For Vexvec the vanilla advance instead enables vexvec_whispering_web_decision
-# (decisions/etra_A331_vexvec_decisions.txt), which unlocks the Whispering Web policy for this law.
+# tribal laws (3_reform_unlocks.txt). For Vexvec the vanilla advance instead enables vexvec_eight_eyes_decision
+# (decisions/etra_A331_vexvec_decisions.txt), which unlocks the Eight Eyes policy for this law.
 vexvec_intelligence_agency_advance = {
 	age = age_1_traditions
 	icon = efficient_spies
