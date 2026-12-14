@@ -1,0 +1,233 @@
+﻿# Debug events for testing Heir/Ruler Kindred (laws/etra_throne_kindred_law.txt) on a test save.
+# Fire them from the console on the country you play, for example: event etra_throne_kindred_debug.1
+# .1 makes the court and the ruler's family another kindred, .2 kills the ruler,
+# .3 kills the ruler and the whole line of succession, .4/.5/.6 switch the policy at no cost,
+# .7 checks that heir_is_allowed in the heir selections really applies the kindred check.
+# They change cultures and kill characters, so never use them in a game you want to keep.
+namespace = etra_throne_kindred_debug
+
+# Every character of the country except the ruler, and every living relative of the ruler,
+# becomes another kindred: Elven (lutin_culture), or Human (heuhian_culture) in an elven country.
+etra_throne_kindred_debug.1 = {
+	type = country_event
+	outcome = neutral
+	title = etra_throne_kindred_debug.1.title
+	desc = etra_throne_kindred_debug.1.desc
+
+	immediate = {
+		if = {
+			limit = { culture = { has_culture_group = culture_group:elven_group } }
+			culture:heuhian_culture = { save_scope_as = etra_debug_other_culture }
+		}
+		else = {
+			culture:lutin_culture = { save_scope_as = etra_debug_other_culture }
+		}
+		every_character = {
+			limit = {
+				is_alive = yes
+				is_ruler = no
+			}
+			etra_debug_make_other_kindred_effect = yes
+		}
+		ruler ?= {
+			dynasty ?= {
+				every_character_in_dynasty = {
+					limit = {
+						is_alive = yes
+						is_ruler = no
+					}
+					etra_debug_make_other_kindred_effect = yes
+				}
+			}
+			every_descendant = {
+				limit = { is_alive = yes }
+				etra_debug_make_other_kindred_effect = yes
+			}
+			every_parent = {
+				every_descendant = {
+					limit = {
+						is_alive = yes
+						is_ruler = no
+					}
+					etra_debug_make_other_kindred_effect = yes
+				}
+			}
+		}
+	}
+
+	option = {
+		name = etra_throne_kindred_debug.1.a
+	}
+}
+
+# Kills the ruler.
+etra_throne_kindred_debug.2 = {
+	type = country_event
+	outcome = neutral
+	title = etra_throne_kindred_debug.2.title
+	desc = etra_throne_kindred_debug.2.desc
+
+	option = {
+		name = etra_throne_kindred_debug.2.a
+		ruler ?= { save_scope_as = etra_debug_victim }
+		if = {
+			limit = { exists = scope:etra_debug_victim }
+			kill_character = scope:etra_debug_victim
+		}
+	}
+}
+
+# Kills everyone in the ruler's line (dynasty, descendants, the parents' other descendants and
+# the current heir), then the ruler.
+etra_throne_kindred_debug.3 = {
+	type = country_event
+	outcome = neutral
+	title = etra_throne_kindred_debug.3.title
+	desc = etra_throne_kindred_debug.3.desc
+
+	option = {
+		name = etra_throne_kindred_debug.3.a
+		heir ?= {
+			kill_character_silently = this
+		}
+		ruler ?= {
+			save_scope_as = etra_debug_victim
+			dynasty ?= {
+				every_character_in_dynasty = {
+					limit = {
+						is_alive = yes
+						is_ruler = no
+					}
+					kill_character_silently = this
+				}
+			}
+			every_descendant = {
+				limit = { is_alive = yes }
+				kill_character_silently = this
+			}
+			every_parent = {
+				every_descendant = {
+					limit = {
+						is_alive = yes
+						is_ruler = no
+					}
+					kill_character_silently = this
+				}
+			}
+		}
+		if = {
+			limit = { exists = scope:etra_debug_victim }
+			kill_character = scope:etra_debug_victim
+		}
+	}
+}
+
+etra_throne_kindred_debug.4 = {
+	type = country_event
+	outcome = neutral
+	title = etra_throne_kindred_debug.4.title
+	desc = etra_throne_kindred_debug.4.desc
+
+	option = {
+		name = etra_throne_kindred_debug.4.a
+		add_policy = policy:etra_kindred_throne
+	}
+}
+
+etra_throne_kindred_debug.5 = {
+	type = country_event
+	outcome = neutral
+	title = etra_throne_kindred_debug.5.title
+	desc = etra_throne_kindred_debug.5.desc
+
+	option = {
+		name = etra_throne_kindred_debug.5.a
+		add_policy = policy:etra_accepted_kindred_throne
+	}
+}
+
+etra_throne_kindred_debug.6 = {
+	type = country_event
+	outcome = neutral
+	title = etra_throne_kindred_debug.6.title
+	desc = etra_throne_kindred_debug.6.desc
+
+	option = {
+		name = etra_throne_kindred_debug.6.a
+		add_policy = policy:etra_open_throne
+	}
+}
+
+# Self-test of the heir_selections injection. Picks a character who is an eligible heir now,
+# turns them into another kindred, asks is_eligible_heir again (which runs the succession law's
+# heir_is_allowed), then restores their culture. Needs Kindred Throne.
+etra_throne_kindred_debug.7 = {
+	type = country_event
+	outcome = neutral
+	title = etra_throne_kindred_debug.7.title
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { has_variable = etra_debug_selftest_works }
+				desc = etra_throne_kindred_debug.7.desc.works
+			}
+			triggered_desc = {
+				trigger = { has_variable = etra_debug_selftest_failed }
+				desc = etra_throne_kindred_debug.7.desc.failed
+			}
+			triggered_desc = {
+				trigger = { always = yes }
+				desc = etra_throne_kindred_debug.7.desc.untested
+			}
+		}
+	}
+
+	immediate = {
+		if = {
+			limit = {
+				has_policy = etra_kindred_throne
+				etra_throne_kindred_is_enforced = yes
+				any_character = {
+					is_alive = yes
+					is_ruler = no
+					is_eligible_heir = root
+				}
+			}
+			if = {
+				limit = { culture = { has_culture_group = culture_group:elven_group } }
+				culture:heuhian_culture = { save_scope_as = etra_debug_other_culture }
+			}
+			else = {
+				culture:lutin_culture = { save_scope_as = etra_debug_other_culture }
+			}
+			random_character = {
+				limit = {
+					is_alive = yes
+					is_ruler = no
+					is_eligible_heir = root
+				}
+				save_scope_as = etra_debug_subject
+				culture = { save_scope_as = etra_debug_original_culture }
+				change_character_culture = scope:etra_debug_other_culture
+			}
+			if = {
+				limit = { scope:etra_debug_subject = { is_eligible_heir = root } }
+				set_variable = etra_debug_selftest_failed
+			}
+			else = {
+				set_variable = etra_debug_selftest_works
+			}
+			scope:etra_debug_subject = {
+				change_character_culture = scope:etra_debug_original_culture
+			}
+		}
+	}
+
+	option = {
+		name = etra_throne_kindred_debug.7.a
+		hidden_effect = {
+			remove_variable = etra_debug_selftest_works
+			remove_variable = etra_debug_selftest_failed
+		}
+	}
+}

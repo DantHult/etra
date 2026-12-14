@@ -1,0 +1,94 @@
+﻿# Heir/Ruler Kindred (laws/etra_throne_kindred_law.txt). The check itself is
+# etra_is_eligible_by_throne_kindred (scripted_triggers/etra_throne_kindred_triggers.txt).
+# Candidates are filtered at the source, in heir_is_allowed. These on_actions only cover what
+# no source hook reaches: the start of the game, a succession with no allowed candidate, rulers
+# crowned by script, births into the ruling family, and a change of primary culture.
+
+# root is not a country. Open Throne tags get their policy. From then on a change of policy
+# starts the cooldown (etra_throne_kindred_policy_changed_effect).
+on_game_start = {
+	on_actions = {
+		etra_throne_kindred_game_start
+	}
+}
+
+etra_throne_kindred_game_start = {
+	effect = {
+		every_country = {
+			limit = { etra_open_throne_exception_trigger = yes }
+			add_policy = policy:etra_open_throne
+		}
+		set_global_variable = {
+			name = etra_throne_kindred_game_started
+			value = 1
+		}
+	}
+}
+
+# root = country; scope:old_ruler. Fires the day after the death, once the engine has picked
+# the successor or started a regency.
+on_ruler_death_delayed = {
+	on_actions = {
+		etra_throne_kindred_succession_check
+	}
+}
+
+# root = country. Catches a regency with no heir that did not start with a death.
+in_regency_yearly_pulse = {
+	on_actions = {
+		etra_throne_kindred_succession_check
+	}
+}
+
+# root = country. No allowed candidate may take the throne: crown the regent if the regent
+# qualifies, otherwise a new ruler of the country's primary culture.
+etra_throne_kindred_succession_check = {
+	trigger = {
+		etra_throne_kindred_needs_new_ruler = yes
+	}
+	effect = {
+		etra_throne_kindred_crown_new_ruler_effect = yes
+		if = {
+			limit = { is_ai = no }
+			trigger_event_non_silently = { id = etra_throne_kindred.2 }
+		}
+	}
+}
+
+# root = country; scope:old_ruler, scope:new_ruler. A ruler crowned by script (an event,
+# rebels, a released subject, a broken union) is checked a day later, after the script has
+# finished. Succession through the candidate list never fails this check.
+on_new_ruler = {
+	events = {
+		delay = { days = 1 }
+		etra_throne_kindred.1
+	}
+}
+
+# root = country, scope:old_culture. The sitting ruler keeps the throne for life; from now on
+# heirs must share the new kindred (heir_is_allowed reads the current primary culture).
+on_culture_changed = {
+	events = {
+		etra_throne_kindred.3
+	}
+}
+
+# root = country, scope:character = the newborn. Hooked in on_action/character.txt, before the
+# racial trait is assigned. Children take their father's culture, so the child of a ruling
+# queen or princess and a husband of another kindred would be barred from the throne. A child
+# born into the ruling family takes the culture of the parent whose kindred may rule instead.
+etra_throne_kindred_birth_culture = {
+	trigger = {
+		etra_throne_kindred_is_enforced = yes
+		scope:character = {
+			NOT = { etra_is_eligible_by_throne_kindred = { COUNTRY = root } }
+			any_parent = { etra_is_in_ruling_family_of = { COUNTRY = root } }
+			any_parent = { etra_is_eligible_by_throne_kindred = { COUNTRY = root } }
+		}
+	}
+	effect = {
+		scope:character = {
+			etra_throne_kindred_birth_culture_effect = yes
+		}
+	}
+}

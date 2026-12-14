@@ -1,0 +1,92 @@
+﻿# Heir/Ruler Kindred: which kindreds may hold the throne or stand as heir.
+# The policies only set the rule. etra_is_eligible_by_throne_kindred
+# (scripted_triggers/etra_throne_kindred_triggers.txt) enforces it in every heir selection
+# (heir_selections/zz_etra_throne_kindred_injects.txt) and in the other succession hooks
+# (on_action/etra_throne_kindred.txt).
+# The engine gives each country the first policy it may take, so every country starts with
+# Kindred Throne. The tags in etra_open_throne_exception_trigger get Open Throne at game start.
+# Policy order matters: keep etra_kindred_throne first.
+etra_throne_kindred_law = {
+	law_category = administrative
+
+	locked = {
+		OR = {
+			hidden_trigger = { is_ai = yes } # the AI keeps the policy it starts with
+			custom_tooltip = {
+				text = etra_recent_throne_kindred_change_locked_tt
+				has_country_modifier = etra_recent_throne_kindred_change
+			}
+		}
+	}
+
+	# The ruler and heir must share the kindred of the primary culture.
+	etra_kindred_throne = {
+		allow = {
+			# A stricter policy never makes the sitting ruler illegitimate.
+			trigger_if = {
+				limit = {
+					exists = ruler_or_heir_if_regent
+					NOT = { etra_throne_kindred_shares_ruler_trigger = yes }
+				}
+				custom_tooltip = {
+					text = etra_kindred_throne_ruler_complies_tt
+					ruler_or_heir_if_regent = {
+						etra_character_has_country_kindred = { COUNTRY = root }
+					}
+				}
+			}
+		}
+		price = etra_throne_kindred_change_price
+		on_activate = {
+			etra_throne_kindred_policy_changed_effect = yes
+		}
+		country_modifier = {
+			nobles_estate_satisfaction_recovery = 0.001
+		}
+		estate_preferences = {
+			nobles_estate
+		}
+		years = 2
+	}
+
+	# The ruler and heir must share the kindred of the primary culture or of an accepted culture.
+	etra_accepted_kindred_throne = {
+		allow = {
+			trigger_if = {
+				limit = {
+					exists = ruler_or_heir_if_regent
+					NOT = { etra_throne_kindred_shares_ruler_trigger = yes }
+				}
+				ruler_or_heir_if_regent = {
+					etra_character_has_accepted_kindred = { COUNTRY = root }
+				}
+			}
+		}
+		price = etra_throne_kindred_change_price
+		on_activate = {
+			etra_throne_kindred_policy_changed_effect = yes
+		}
+		country_modifier = {
+			burghers_estate_satisfaction_recovery = 0.001
+		}
+		estate_preferences = {
+			burghers_estate
+		}
+		years = 2
+	}
+
+	# Any kindred may rule.
+	etra_open_throne = {
+		price = etra_throne_kindred_change_price
+		on_activate = {
+			etra_throne_kindred_policy_changed_effect = yes
+		}
+		country_modifier = {
+			crown_estate_satisfaction_recovery = 0.001
+		}
+		estate_preferences = {
+			crown_estate
+		}
+		years = 2
+	}
+}

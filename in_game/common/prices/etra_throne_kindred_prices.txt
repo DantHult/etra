@@ -1,0 +1,6 @@
+﻿# Changing the Heir/Ruler Kindred policy (laws/etra_throne_kindred_law.txt). Same size as
+# vanilla's jurchen_confederation_law_price.
+etra_throne_kindred_change_price = {
+	government_power = 10
+	stability = 10
+}

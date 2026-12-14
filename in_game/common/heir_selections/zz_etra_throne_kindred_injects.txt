@@ -1,0 +1,1136 @@
+﻿# Heir/Ruler Kindred (laws/etra_throne_kindred_law.txt): adds the throne kindred check to every
+# vanilla and DLC heir selection. heir_is_allowed is evaluated for each candidate with
+# root = the candidate and scope:target = the country, for hereditary, elective and
+# all-in-country laws alike. is_eligible_heir reads it too, so make_regent_ruler,
+# place_relative_on_throne and propose_ruler follow it as well.
+# Etra's own heir selections call the check directly in their files.
+#
+# INJECT works where vanilla's heir_is_allowed is empty. Where it is not, the engine refuses a
+# second block ("Trigger section already read earlier"), so those six laws are REPLACE copies
+# of vanilla 1.4.10 with the lines marked etra added: tanistry_elective,
+# union_of_crowns_succession, guru_election, matrilineal_non_exclusive, bishopric_elective and
+# grandmaster_elective. Re-sync them when the game updates these laws, and check after an update
+# that error.log shows no heir_selections errors and etra_throne_kindred_debug.7 reports WORKS.
+
+# ---- vanilla monarchy.txt ----
+
+INJECT:cognatic_primogeniture = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:absolute_cognatic_primogeniture = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:salic_law = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:semi_salic_law = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:partition_inheritance = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:fratricide_succesion = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:unigeniture = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:mamluk_succesion = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:youngest_son_of_ruler = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+REPLACE:tanistry_elective = {
+	# siblings of current ruler are seen as better than sons
+	# somewhat meritocratic - elect high skilled rulers
+	# should be unstable with lots of pretender wars
+
+	include_ruler_siblings = yes
+	all_in_dynasty = yes
+	through_female = no
+	allow_female = yes	
+	allow_children = no
+	ignore_ruler = yes
+
+	allowed_estates = { nobles_estate }
+	heir_is_allowed = {
+		is_ruler = no
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target } # etra
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule } # etra
+	potential = {
+		OR = {
+			has_reform = government_reform:celtic_traditions_reform
+			culture = { has_culture_group = culture_group:celtic_group }
+		}
+	}
+
+	succession_effect = {
+		add_legitimacy = legitimacy_mild_penalty
+	}
+
+	calc = {
+
+		if = {
+			limit = {
+				exists = root
+			}
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = root.character_age
+			}
+			add = {
+				desc = "HEIR_SELECTION_ADM_DESC"
+				value = root.adm
+			}
+			add = {
+				desc = "HEIR_SELECTION_DIP_DESC"
+				value = root.dip
+			}
+			add = {
+				desc = "HEIR_SELECTION_MIL_DESC"
+				value = root.mil
+			}
+			
+			if = {
+				limit = { is_female = yes }
+				add = {
+					desc = "HEIR_SELECTION_FEMALE_DESC"
+					value = -100
+				}
+			}
+			
+			if = {
+				limit = { 
+					NOT = {
+						scope:target ?= {
+							any_primary_or_accepted_culture = { root.culture = this }
+						}
+					} 
+				}
+				add = {
+					desc = "HEIR_SELECTION_NON_ACCEPTED_CULTURE_DESC"
+					value = -100
+				}
+			}
+
+			if = {
+				limit = { exists = root.father }
+				
+				if = {
+					limit = {
+						any_parent = {
+							trigger_if = {
+								limit = { exists = scope:target.ruler }
+								this = scope:target.ruler
+							}
+							trigger_else = { always = no }
+						}
+					}
+					add = {
+						# it was seen as bad form to elect the current ruler's son
+						desc = "HEIR_SELECTION_PARENT_IS_CURRENT_RULER_DESC"
+						value = -100
+					}
+				}				
+				else = {
+					if = {
+						limit = { 
+							root.father = {
+								is_alive = no
+								any_ruling_countries ?= {
+									this ?= scope:target
+								}
+							}
+						}
+						add = {
+							desc = "HEIR_SELECTION_FATHER_WAS_HISTORICAL_RULER_DESC"
+							value = 100
+						}
+					}
+				}
+						
+				if = {
+					limit = {
+						exists = root.father.father
+						root.father.father = {
+							is_alive = no
+							any_ruling_countries ?= {
+								this ?= scope:target
+							}
+						}
+					}
+					add = {
+						desc = "HEIR_SELECTION_GRANDFATHER_WAS_HISTORICAL_RULER_DESC"
+						value = 100
+					}
+				}
+			}
+			
+			if = {
+				limit = { 
+					OR = {
+						is_general = yes
+						is_admiral = yes
+					}
+				}
+				add = {
+					desc = "HEIR_SELECTION_GENERAL_OR_ADMIRAL_DESC"
+					value = 50
+				}
+			}
+			
+			if = {
+				limit = { 
+					OR = {
+						has_trait_category = general
+						has_trait_category = admiral
+					}
+				}
+				add = {
+					desc = "HEIR_SELECTION_GENERAL_OR_ADMIRAL_TRAIT_DESC"
+					value = 50
+				}
+			}
+			if = { 
+				limit = { modifier:blocked_from_being_ruler = yes }
+				add = {
+					desc = "HEIR_SELECTION_IS_UNSUITED_TO_RULE_DESC"
+					value = -1000 
+				}
+			}
+		}
+
+		
+		# Here it goes the description for explaining the ability
+		if = {
+			limit = {
+				not = { exists = root }
+			}
+			add = {
+				desc = "HEIR_SELECTION_GRANDFATHER_WAS_HISTORICAL_RULER_DESC"
+				value = 100
+			}
+			add = {
+				desc = "HEIR_SELECTION_FATHER_WAS_HISTORICAL_RULER_DESC"
+				value = 100
+			}
+			add = {
+				desc = "HEIR_SELECTION_PARENT_IS_CURRENT_RULER_DESC"
+				value = -100
+			}
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = 1
+			}
+			add = {
+				desc = "HEIR_SELECTION_ADM_DESC"
+				value = 1
+			}
+			add = {
+				desc = "HEIR_SELECTION_DIP_DESC"
+				value = 1
+			}
+			add = {
+				desc = "HEIR_SELECTION_MIL_DESC"
+				value = 1
+			}
+			
+			add = { 
+				desc = "HEIR_SELECTION_FEMALE_DESC"
+				value = -100
+			}
+			add = {
+				desc = "HEIR_SELECTION_NON_ACCEPTED_CULTURE_DESC"
+				value = -100
+			}
+			add = {
+				desc = "HEIR_SELECTION_GENERAL_OR_ADMIRAL_DESC"
+				value = 50
+			}
+			add = {
+				desc = "HEIR_SELECTION_GENERAL_OR_ADMIRAL_TRAIT_DESC"
+				value = 50
+			}
+		}
+	}
+}
+
+INJECT:elective_succession = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:dynastic_elective_succession = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:favorite_son_elective_succession = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+REPLACE:union_of_crowns_succession = {
+	include_ruler_siblings = yes
+	through_female = no
+	allow_female = yes
+	allow_children = yes
+	ignore_ruler = yes
+	allowed_estates = { nobles_estate }
+	custom_tags = { cannot_be_transferred }
+	custom_eligibility_rules = {
+		no_female_heirs_for_poland
+		own_characters_first_rule
+		etra_throne_kindred_rule # etra
+	}
+	heir_is_allowed = {
+		trigger_if = {
+			limit = { scope:target = { has_or_had_tag = POL } }
+			is_female = no
+		}
+		OR = {
+			estate_type = estate_type:crown_estate
+			estate_type = estate_type:nobles_estate
+			is_ruler = yes
+			AND = {
+				has_dynasty = yes
+				scope:target = {
+					exists = last_valid_ruler
+					last_valid_ruler ?= {
+						has_dynasty = yes
+						dynasty ?= root.dynasty
+					}
+				}
+			}
+		}
+		OR = {
+			owner ?= scope:target
+			is_ruler = yes
+			scope:target = {
+				exists = last_valid_ruler
+				last_valid_ruler ?= {
+					is_parent_of = root
+				}
+			}
+		}
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target } # etra
+	}
+	traverse_family_tree = yes
+	depth_first = yes
+	calc = {
+		if = {
+			limit = {
+				exists = root
+			}
+			add = {
+				desc = "HEIR_SELECTION_IS_RULER"
+				if = {
+					limit = { is_ruler = yes }
+					value = 100
+				}
+			}
+			add = {
+				desc = "HEIR_SELECTION_UNION_OF_CROWNS_PACT"
+				if = {
+					limit = {
+						is_ruler = yes
+						owner = { has_mutual_scripted_relation = { type = relation_type:union_of_crowns_pact target = scope:target } }
+					}
+					value = 200
+				}
+			}
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = character_age
+			}
+			add = {
+				desc = "HEIR_SELECTION_IS_UNSUITED_TO_RULE_DESC"
+				if = { limit = { modifier:blocked_from_being_ruler = yes } value = -1000 }
+			}
+		}
+	}
+	sibling_score = {
+		if = {
+			limit = {
+				exists = root
+			}
+			#bonus for males
+			add = {
+				desc = "HEIR_SELECTION_MALE_DESC"
+				if = {
+					limit = {
+						OR = {
+							not = { exists = root }
+							is_female = no
+						}
+					}
+					value = 100
+				}
+			}
+			add = {
+				desc = "HEIR_SELECTION_LEGALLY_MALE_DESC"
+				if = {
+					limit = {
+						is_a_praefecta = yes
+					}
+					value = 100
+				}
+			}
+			if = {
+				limit = {
+					is_female = yes
+					owner ?= {
+						has_or_had_tag = POL
+					}
+				}
+				add = {
+					desc = "HEIR_SELECTION_FEMALE_DESC"
+					value = -1000
+				}
+			}
+
+
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = character_age
+			}
+			add = {
+				desc = "HEIR_SELECTION_IS_UNSUITED_TO_RULE_DESC"
+				if = { limit = { modifier:blocked_from_being_ruler = yes } value = -1000 }
+			}
+		}
+		else = {
+			#description
+			add = {
+				desc = "HEIR_SELECTION_MALE_DESC"
+				value = 100
+			}
+			add = {
+				desc = "HEIR_SELECTION_LEGALLY_MALE_DESC"
+				value = 100
+			}
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = 1
+			}
+			add = {
+				desc = "HEIR_SELECTION_IS_UNSUITED_TO_RULE_DESC"
+				value = -1000
+			}
+			add = {
+				desc = "HEIR_SELECTION_POLAND_FEMALE_DESC"
+				value = -1000
+			}
+		}
+	}
+	include_other_countries = {
+		OR = {
+			has_mutual_scripted_relation = { type = relation_type:union_of_crowns_pact target = scope:target }
+			AND = {
+				scope:target = {
+					exists = last_valid_ruler
+					last_valid_ruler ?= { has_dynasty = yes }
+				}
+				has_ruler = yes
+				ruler ?= {
+					has_dynasty = yes
+					dynasty ?= scope:target.last_valid_ruler.dynasty
+				}
+			}
+		}
+	}
+
+	locked = {
+		# you cannot swap to another heir selection if this is true
+		OR = {
+			succession_law ?= heir_selection:union_of_crowns_succession
+			current_year < 1400
+		}
+	}
+	potential = {
+		succession_law ?= heir_selection:union_of_crowns_succession
+	}
+	succession_effect = {
+		custom_tooltip = union_of_crowns_succession_tt
+	}
+}
+
+INJECT:austrian_cognatic_primogeniture = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:matrilineal_salic_law = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:ibadi_zuhur_heir_selection = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:judicial_election = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:byzantine_succession = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+
+# ---- vanilla republic.txt ----
+
+INJECT:oligarchic_elective = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:republic_4_year_terms = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:republic_2_year_terms = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:lottery_election = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:veche_selection = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:doge_election = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:diarchic_election = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:bank_selection = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:pirate_elective = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:peasant_elective = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:military_dictatorship = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:signoria_selection = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:podesta_elective = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+
+# ---- vanilla specialized.txt ----
+
+INJECT:admiralty_regime_heir_selection = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:general_heir_selection = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+REPLACE:guru_election = {
+	allow_female = yes
+	all_in_country = yes
+	ignore_ruler = yes
+	allow_foreign_ruler = no
+	allow_religious_figure = yes
+	use_election = no
+	term_duration = 0	#0 = until ruler death
+	max_possible_candidates = 0
+
+	allowed_estates = { clergy_estate }
+
+	heir_is_allowed = {
+		religion = scope:target.religion
+		OR = {
+			AND = {
+				religion = religion:sikhism
+				is_saint = yes
+			}
+			is_religious_figure = yes
+			total_abilities >= 200
+		}
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target } # etra
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule } # etra
+
+	potential = {
+		has_reform = government_reform:guru_leadership_reform
+	}
+
+	locked = {
+		has_reform = government_reform:guru_leadership_reform
+	}
+	
+	calc = {
+		if = {
+			limit = {
+				exists = root
+			}
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = character_age
+			}
+			if = { 
+				limit = { modifier:blocked_from_being_ruler = yes }
+				add = {
+					desc = "HEIR_SELECTION_IS_UNSUITED_TO_RULE_DESC"
+					value = -1000 
+				}
+			}
+		}
+
+		# Here it goes the description for explaining a heir gets +1 points per year.
+		if = {
+			limit = {
+				not = { exists = root }
+			}
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = 1
+			}
+		}
+	}
+}
+
+REPLACE:matrilineal_non_exclusive = {
+	allows_noble_marriage = yes
+	potential = {
+		NOR = {
+			succession_law ?= heir_selection:fratricide_succesion
+			succession_law ?= heir_selection:unigeniture
+		}
+		OR = {
+			culture.language = language:malayalam_language
+			culture = culture:tuluva
+			culture = culture:minangkabau_culture
+			culture.language = language:kwa_language
+			culture.language = language:nubian_language
+			culture.language = language:olelo_hawaii_language
+			has_unlocked_heir_selection_trigger = { type = matrilineal_non_exclusive }
+		}
+	}
+	allowed = {
+		NOT = { modifier:disallows_female_rulers = yes }
+	}
+	through_female = yes
+	allow_female = yes
+	allow_male = yes
+	ignore_ruler = yes
+	allow_children = yes
+	
+
+	use_mothers_dynasty = yes
+	all_in_country = yes
+
+	allowed_estates = { nobles_estate clergy_estate burghers_estate}
+	heir_is_allowed = {
+		exists = root.dynasty
+		scope:target.ruler_or_heir_if_regent ?= {
+			dynasty ?= root.dynasty
+		}
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target } # etra
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule } # etra
+	locked = {
+	}
+
+	succession_effect = {
+		if = {
+			limit = {
+				government_type = government_type:steppe_horde
+				modifier:horde_unity_hit_at_ruler_death < 0
+			}
+			custom_tooltip = ON_RULER_DEATH_EFFECT_TT
+			show_as_tooltip = {
+				add_horde_unity = root.modifier:horde_unity_hit_at_ruler_death
+			}
+		}
+		add_political_influence = political_influence_mild_penalty
+	}
+	sibling_score = {
+	}
+
+	calc = {
+		if = {
+			limit = {
+				exists = root
+			}
+			add = {
+				desc = "HEIR_SELECTION_ADM_DESC"
+				value = root.adm
+			}
+			add = {
+				desc = "HEIR_SELECTION_DIP_DESC"
+				value = root.dip
+			}
+			add = {
+				desc = "HEIR_SELECTION_MIL_DESC"
+				value = root.mil
+			}
+			if = {
+				limit = {
+					has_dynasty = yes
+					scope:target.ruler_or_regent ?= {
+						has_dynasty = yes
+						dynasty = prev.dynasty
+					}
+				}
+				add = {
+					desc = "HEIR_SELECTION_SAME_DYNASTY_AS_CURRENT_RULER"
+					value = 100
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						exists = root.father
+						exists = root.mother
+					}
+				}
+
+				if = {
+					limit = {
+						any_parent = {
+							is_ruler_of = scope:target
+						}
+					}
+					add = {
+						desc = "HEIR_SELECTION_PARENT_IS_CURRENT_RULER_DESC"
+						value = 100
+					}
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						is_general = yes
+						is_admiral = yes
+					}
+				}
+				add = {
+					desc = "HEIR_SELECTION_GENERAL_OR_ADMIRAL_DESC"
+					value = 50
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						has_trait_category = general
+						has_trait_category = admiral
+					}
+				}
+				add = {
+					desc = "HEIR_SELECTION_MILITARY_TRAITS"
+					value = 50
+				}
+			}
+			if = {
+				limit = {
+					exists = scope:target.last_valid_ruler
+					mother ?= scope:target.last_valid_ruler
+				}
+				add = {
+					desc = "HEIR_SELECTION_MOTHER_IS_RULER_DESC"
+					value = 500
+				}
+			}
+			if = {
+				limit = {
+					is_female = yes
+					exists = scope:target.last_valid_ruler
+					exists = mother
+					mother.mother ?= scope:target.last_valid_ruler
+				}
+				add = {
+					desc = "HEIR_SELECTION_GRANDMOTHER_IS_RULER_DESC"
+					value = 250
+				}
+			}
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = character_age
+			}
+			add = {
+				desc = "HEIR_SELECTION_IS_UNSUITED_TO_RULE_DESC"
+				if = { limit = { modifier:blocked_from_being_ruler = yes } value = -1000 }
+			}
+		}
+		else = {
+			#description
+			add = {
+				desc = "HEIR_SELECTION_SAME_DYNASTY_AS_CURRENT_RULER"
+				value = 100
+			}
+			add = {
+				desc = "HEIR_SELECTION_PARENT_IS_CURRENT_RULER_DESC"
+				value = 100
+			}
+			add = {
+				desc = "HEIR_SELECTION_GENERAL_OR_ADMIRAL_DESC"
+				value = 50
+			}
+			add = {
+				desc = "HEIR_SELECTION_ADM_DESC"
+				value = 1
+			}
+			add = {
+				desc = "HEIR_SELECTION_DIP_DESC"
+				value = 1
+			}
+			add = {
+				desc = "HEIR_SELECTION_MIL_DESC"
+				value = 1
+			}
+			add = {
+				desc = "HEIR_SELECTION_MILITARY_TRAITS"
+				value = 50
+			}
+			add = {
+				desc = "HEIR_SELECTION_MOTHER_IS_RULER_DESC"
+				value = 500
+			}
+			add = {
+				desc = "HEIR_SELECTION_GRANDMOTHER_IS_RULER_DESC"
+				value = 250
+			}
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = 1
+			}
+		}
+	}
+}
+
+
+# ---- vanilla theocracy.txt ----
+
+REPLACE:bishopric_elective = {
+	include_ruler_siblings = no
+	all_in_country = yes
+	through_female = no
+	allow_female = no
+	ignore_ruler = yes
+	cached = yes
+	allow_foreign_ruler = no
+	custom_tags = { empty_heir_religion_law }
+	allowed_estates = { clergy_estate }
+	custom_eligibility_rules = { supported_heirs_rule etra_throne_kindred_rule } # etra
+	heir_is_allowed = {
+		scope:target = {
+			has_variable_list = supported_heirs
+			is_target_in_variable_list = {
+				name = supported_heirs
+				target = root
+			}
+		}
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target } # etra
+	}
+	calc = {
+		if = {
+			limit = {
+				exists = root
+			}
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = character_age
+				multiply = 3
+			}
+			add = {
+				desc = "HEIR_SELECTION_TOTAL_ABILITIES"
+				value = total_abilities
+			}
+			if = { 
+				limit = { modifier:blocked_from_being_ruler = yes }
+				add = {
+					desc = "HEIR_SELECTION_IS_UNSUITED_TO_RULE_DESC"
+					value = -1000 
+				}
+			}
+		}
+		# Here it goes the description for explaining a heir gets +1 points per year.
+		if = {
+			limit = {
+				not = { exists = root }
+			}
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = 1
+				multiply = 3
+			}
+			add = {
+				desc = "HEIR_SELECTION_TOTAL_ABILITIES"
+				value = 1
+			}
+		}
+	}
+}
+
+INJECT:theocratic_elective = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+REPLACE:grandmaster_elective = {
+	all_in_country = yes
+	through_female = no
+	allow_female = no
+	ignore_ruler = yes
+	allow_foreign_ruler = no
+	custom_tags = { empty_heir_religion_law }
+	allowed_estates = { nobles_estate clergy_estate }
+	custom_eligibility_rules = { supported_heirs_rule etra_throne_kindred_rule } # etra
+	heir_is_allowed = {
+		scope:target = {
+			has_variable_list = supported_heirs
+			is_target_in_variable_list = {
+				name = supported_heirs
+				target = root
+			}
+		}
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target } # etra
+	}
+	calc = {
+		if = {
+			limit = {
+				exists = root
+			}
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = character_age
+				multiply = 3
+			}
+			add = {
+				desc = "HEIR_SELECTION_ADM_DESC"
+				value = adm
+			}
+			add = {
+				desc = "HEIR_SELECTION_DIP_DESC"
+				value = dip
+			}
+			add = {
+				desc = "HEIR_SELECTION_MIL_DESC"
+				value = mil
+				multiply = 3
+			}
+			if = {
+				limit = {
+					has_trait_category = general
+					NOT = { has_trait = unsuited_for_army_command }
+				}
+				add = {
+					desc = "HEIR_SELECTION_GENERAL_TRAIT_DESC"
+					value = 50
+				}
+			}
+			if = { 
+				limit = { modifier:blocked_from_being_ruler = yes }
+				add = {
+					desc = "HEIR_SELECTION_IS_UNSUITED_TO_RULE_DESC"
+					value = -1000 
+				}
+			}
+		}
+		# Here it goes the description for explaining a heir gets +1 points per year.
+		if = {
+			limit = {
+				not = { exists = root }
+			}
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = 1
+				multiply = 3
+			}
+			add = {
+				desc = "HEIR_SELECTION_ADM_DESC"
+				value = 1
+			}
+			add = {
+				desc = "HEIR_SELECTION_DIP_DESC"
+				value = 1
+			}
+			add = {
+				desc = "HEIR_SELECTION_MIL_DESC"
+				value = 3
+			}
+			add = {
+				desc = "HEIR_SELECTION_GENERAL_TRAIT_DESC"
+				value = 50
+			}
+		}
+	}
+}
+
+INJECT:abbot_elective = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:abbess_elective_female = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:papal_election = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+
+# ---- vanilla tribal.txt ----
+
+INJECT:tribal_oldest_male = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:tribal_matrilineal = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+INJECT:ritual_selection = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}
+
+
+# ---- DLC union_succession.txt: TRY_ so it is skipped without the DLC ----
+
+TRY_INJECT:iberian_union_succession = {
+	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target }
+	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
+}

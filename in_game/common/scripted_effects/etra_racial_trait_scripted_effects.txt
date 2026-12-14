@@ -73,6 +73,44 @@ etra_assign_kindred_racial_trait_from_culture = {
 	}
 }
 
+# Character scope. Replaces the kindred trait after the character's culture has changed
+# (etra_throne_kindred_birth_culture_effect). Dragon and Giant of Borili markers stay.
+etra_reassign_kindred_racial_trait_from_culture = {
+	if = {
+		limit = { has_character_modifier = is_undead_modifier }
+		etra_remove_racial_trait = { trait = is_undead_modifier }
+	}
+	if = {
+		limit = { has_character_modifier = is_human_modifier }
+		etra_remove_racial_trait = { trait = is_human_modifier }
+	}
+	if = {
+		limit = { has_character_modifier = is_ratfolk_modifier }
+		etra_remove_racial_trait = { trait = is_ratfolk_modifier }
+	}
+	if = {
+		limit = { has_character_modifier = is_elven_modifier }
+		etra_remove_racial_trait = { trait = is_elven_modifier }
+	}
+	if = {
+		limit = { has_character_modifier = is_giantsborn_modifier }
+		etra_remove_racial_trait = { trait = is_giantsborn_modifier }
+	}
+	if = {
+		limit = { has_character_modifier = is_tiefling_modifier }
+		etra_remove_racial_trait = { trait = is_tiefling_modifier }
+	}
+	if = {
+		limit = { has_character_modifier = is_aasimar_modifier }
+		etra_remove_racial_trait = { trait = is_aasimar_modifier }
+	}
+	if = {
+		limit = { has_character_modifier = is_beastfolk_modifier }
+		etra_remove_racial_trait = { trait = is_beastfolk_modifier }
+	}
+	etra_assign_kindred_racial_trait_from_culture = yes
+}
+
 etra_backfill_all_character_racial_traits = {
 	every_country = {
 		every_character = {

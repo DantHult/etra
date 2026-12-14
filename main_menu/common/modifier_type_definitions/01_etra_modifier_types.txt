@@ -103,3 +103,12 @@ moran_hold_ludi_magni_price_cost_modifier={
 		category=country
 	}
 }
+
+# Heir/Ruler Kindred price (in_game/common/prices/etra_throne_kindred_prices.txt)
+etra_throne_kindred_change_price_cost_modifier={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}

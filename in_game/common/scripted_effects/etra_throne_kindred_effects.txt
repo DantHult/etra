@@ -1,0 +1,144 @@
+﻿# Heir/Ruler Kindred (laws/etra_throne_kindred_law.txt). The checks are in
+# scripted_triggers/etra_throne_kindred_triggers.txt, the hooks in on_action/etra_throne_kindred.txt.
+
+# Country scope. Starts the cooldown after a change of policy. The policies a country gets
+# at the start of the game do not count: on_game_start sets the global variable afterwards.
+etra_throne_kindred_policy_changed_effect = {
+	if = {
+		limit = { has_global_variable = etra_throne_kindred_game_started }
+		add_country_modifier = {
+			modifier = etra_recent_throne_kindred_change
+			years = 20
+			mode = add_and_extend
+		}
+	}
+}
+
+# Country scope. No candidate may take the throne, so crown one of the country's kindred:
+# the regent if the regent qualifies, otherwise a new adult of the primary culture and
+# religion. The new ruler is moved into an estate the succession law allows and, outside
+# republics and theocracies, founds a dynasty at the capital (as make_character_ruler_effect does).
+etra_throne_kindred_crown_new_ruler_effect = {
+	if = {
+		limit = {
+			regent ?= { etra_throne_kindred_can_take_throne = { COUNTRY = root } }
+		}
+		regent = { save_scope_as = etra_throne_kindred_new_ruler }
+	}
+	else_if = {
+		limit = { succession_law ?= { allow_male = no } }
+		hidden_effect = {
+			create_character = {
+				culture = root.culture
+				religion = root.religion
+				estate = estate_type:nobles_estate
+				female = yes
+				age = { 25 40 }
+				save_scope_as = etra_throne_kindred_new_ruler
+			}
+		}
+	}
+	else = {
+		hidden_effect = {
+			create_character = {
+				culture = root.culture
+				religion = root.religion
+				estate = estate_type:nobles_estate
+				female = no
+				age = { 25 40 }
+				save_scope_as = etra_throne_kindred_new_ruler
+			}
+		}
+	}
+	scope:etra_throne_kindred_new_ruler = {
+		hidden_effect = {
+			if = {
+				limit = {
+					exists = root.succession_law
+					NOT = { valid_estate_for_heir_selection = root.succession_law }
+				}
+				if = {
+					limit = { root = { government_type = government_type:theocracy } }
+					change_character_estate = estate_type:clergy_estate
+				}
+				else_if = {
+					limit = { root = { government_type = government_type:republic } }
+					change_character_estate = estate_type:burghers_estate
+				}
+				else = {
+					change_character_estate = estate_type:nobles_estate
+				}
+			}
+			if = {
+				limit = {
+					has_dynasty = no
+					root = {
+						NOR = {
+							government_type = government_type:republic
+							government_type = government_type:theocracy
+						}
+					}
+				}
+				root.capital ?= {
+					create_dynasty_from_location = random
+					last_dynasty_in_location ?= { save_scope_as = etra_throne_kindred_new_dynasty }
+				}
+				if = {
+					limit = { exists = scope:etra_throne_kindred_new_dynasty }
+					change_dynasty = scope:etra_throne_kindred_new_dynasty
+				}
+			}
+		}
+	}
+	set_new_ruler = scope:etra_throne_kindred_new_ruler
+}
+
+# Country scope. A script crowned a ruler the throne kindred rule does not allow
+# (etra_throne_kindred_ruler_needs_replacing). The heir takes the throne if the heir qualifies,
+# otherwise etra_throne_kindred_crown_new_ruler_effect crowns someone. The removed ruler stays
+# at court.
+etra_throne_kindred_replace_ineligible_ruler_effect = {
+	ruler = { save_scope_as = etra_throne_kindred_removed_ruler }
+	if = {
+		limit = {
+			heir ?= {
+				is_alive = yes
+				etra_is_eligible_by_throne_kindred = { COUNTRY = root }
+			}
+		}
+		set_new_ruler = heir
+	}
+	else = {
+		etra_throne_kindred_crown_new_ruler_effect = yes
+	}
+}
+
+# Country scope. Call this BEFORE a script crowns a ruler of another kindred on purpose.
+# The on_new_ruler check (etra_throne_kindred.1) then leaves that ruler alone.
+etra_throne_kindred_allow_next_ruler_effect = {
+	set_variable = {
+		name = etra_throne_kindred_bypass
+		days = 7
+	}
+}
+
+# Character scope (a newborn), root = the country. The child takes the culture of the parent
+# whose kindred may hold the throne, and the racial trait follows the new culture.
+etra_throne_kindred_birth_culture_effect = {
+	random_parent = {
+		limit = { etra_is_eligible_by_throne_kindred = { COUNTRY = root } }
+		save_scope_as = etra_throne_kindred_parent
+	}
+	if = {
+		limit = { exists = scope:etra_throne_kindred_parent }
+		change_character_culture = scope:etra_throne_kindred_parent.culture
+		etra_reassign_kindred_racial_trait_from_culture = yes
+	}
+}
+
+# Character scope. Debug only (events/debug/etra_throne_kindred_debug.txt): makes the character
+# the kindred of scope:etra_debug_other_culture.
+etra_debug_make_other_kindred_effect = {
+	change_character_culture = scope:etra_debug_other_culture
+	etra_reassign_kindred_racial_trait_from_culture = yes
+}

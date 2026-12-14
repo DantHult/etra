@@ -1,0 +1,184 @@
+﻿# Heir/Ruler Kindred (laws/etra_throne_kindred_law.txt).
+# A character's kindred is the kindred culture group of their culture, the same groups that
+# is_etra_kindred_culture_group lists (culture_groups/01_etra_culture_groups.txt). A country's
+# kindred is the kindred of its primary culture. A primary culture without a kindred group
+# (A405-A407 use vanilla cultures) leaves the throne open.
+# When you add a kindred group, add it to the two lists below as well, and give it an
+# etra_throne_requires_<kindred>_tt key in etra_throne_kindred_l_english.yml.
+
+# Country scope. Tags that start with etra_open_throne instead of etra_kindred_throne
+# (on_action/etra_throne_kindred.txt sets it at game start). Add one has_or_had_tag line per tag.
+etra_open_throne_exception_trigger = {
+	OR = {
+		always = no # keeps the list valid while it is empty
+		# has_or_had_tag = A331
+	}
+}
+
+# Country scope. The country shares another country's ruler, so its throne follows that
+# country's law: a junior union partner, or a subject whose type takes the overlord's ruler.
+etra_throne_kindred_shares_ruler_trigger = {
+	OR = {
+		is_junior_partner = yes
+		subject_type ?= { has_overlords_ruler = yes }
+	}
+}
+
+# Country scope. Kindred Throne or Accepted Kindreds applies to this country's succession.
+etra_throne_kindred_is_enforced = {
+	OR = {
+		has_policy = etra_kindred_throne
+		has_policy = etra_accepted_kindred_throne
+	}
+	culture ?= {
+		any_culture_group = { is_etra_kindred_culture_group = yes }
+	}
+	NOT = { etra_throne_kindred_shares_ruler_trigger = yes }
+}
+
+# Character scope. One kindred's part of the Kindred Throne rule: if $COUNTRY$ is of kindred
+# $KINDRED$, the character must be too. Only the country's own kindred applies.
+etra_kindred_throne_rule_for = {
+	trigger_if = {
+		limit = {
+			$COUNTRY$.culture ?= { has_culture_group = culture_group:$KINDRED$_group }
+		}
+		custom_tooltip = {
+			text = etra_throne_requires_$KINDRED$_tt
+			culture ?= { has_culture_group = culture_group:$KINDRED$_group }
+		}
+	}
+}
+
+# Character scope. Kindred Throne rule: the character shares the kindred of the primary
+# culture of $COUNTRY$. Passes when that culture has no kindred.
+etra_character_has_country_kindred = {
+	etra_kindred_throne_rule_for = { COUNTRY = $COUNTRY$ KINDRED = undead }
+	etra_kindred_throne_rule_for = { COUNTRY = $COUNTRY$ KINDRED = human }
+	etra_kindred_throne_rule_for = { COUNTRY = $COUNTRY$ KINDRED = ratfolk }
+	etra_kindred_throne_rule_for = { COUNTRY = $COUNTRY$ KINDRED = elven }
+	etra_kindred_throne_rule_for = { COUNTRY = $COUNTRY$ KINDRED = giantsborn }
+	etra_kindred_throne_rule_for = { COUNTRY = $COUNTRY$ KINDRED = tiefling }
+	etra_kindred_throne_rule_for = { COUNTRY = $COUNTRY$ KINDRED = aasimar }
+	etra_kindred_throne_rule_for = { COUNTRY = $COUNTRY$ KINDRED = beastfolk }
+}
+
+# Character scope. The character is of kindred $KINDRED$, and the primary culture or an
+# accepted culture of $COUNTRY$ is of that kindred too.
+etra_kindred_in_accepted_cultures = {
+	culture ?= { has_culture_group = culture_group:$KINDRED$_group }
+	$COUNTRY$ = {
+		any_primary_or_accepted_culture = { has_culture_group = culture_group:$KINDRED$_group }
+	}
+}
+
+# Character scope. Accepted Kindreds rule: the character shares the kindred of the primary
+# culture or of an accepted culture of $COUNTRY$. Passes when the primary culture has no kindred.
+etra_character_has_accepted_kindred = {
+	custom_tooltip = {
+		text = etra_throne_requires_accepted_kindred_tt
+		OR = {
+			$COUNTRY$.culture ?= {
+				NOT = { any_culture_group = { is_etra_kindred_culture_group = yes } }
+			}
+			etra_kindred_in_accepted_cultures = { COUNTRY = $COUNTRY$ KINDRED = undead }
+			etra_kindred_in_accepted_cultures = { COUNTRY = $COUNTRY$ KINDRED = human }
+			etra_kindred_in_accepted_cultures = { COUNTRY = $COUNTRY$ KINDRED = ratfolk }
+			etra_kindred_in_accepted_cultures = { COUNTRY = $COUNTRY$ KINDRED = elven }
+			etra_kindred_in_accepted_cultures = { COUNTRY = $COUNTRY$ KINDRED = giantsborn }
+			etra_kindred_in_accepted_cultures = { COUNTRY = $COUNTRY$ KINDRED = tiefling }
+			etra_kindred_in_accepted_cultures = { COUNTRY = $COUNTRY$ KINDRED = aasimar }
+			etra_kindred_in_accepted_cultures = { COUNTRY = $COUNTRY$ KINDRED = beastfolk }
+		}
+	}
+}
+
+# Character scope. THE throne kindred check. Every succession hook calls this: heir_is_allowed
+# in every heir selection, has_religion_of_country_heir_law (scripted_triggers/zz_etra_injects.txt),
+# the ruler interactions and the on_actions. $COUNTRY$ is the country whose ruler or heir the
+# character would be. Under Open Throne, or in a country that shares another's ruler, it passes.
+etra_is_eligible_by_throne_kindred = {
+	trigger_if = {
+		limit = {
+			$COUNTRY$ = {
+				etra_throne_kindred_is_enforced = yes
+				has_policy = etra_kindred_throne
+			}
+		}
+		etra_character_has_country_kindred = { COUNTRY = $COUNTRY$ }
+	}
+	trigger_else_if = {
+		limit = {
+			$COUNTRY$ = {
+				etra_throne_kindred_is_enforced = yes
+				has_policy = etra_accepted_kindred_throne
+			}
+		}
+		etra_character_has_accepted_kindred = { COUNTRY = $COUNTRY$ }
+	}
+}
+
+# Character scope. Born into the ruling family of $COUNTRY$: its ruler, its heir, or a member
+# of their dynasty.
+etra_is_in_ruling_family_of = {
+	OR = {
+		is_ruler_of = $COUNTRY$
+		is_heir_of = $COUNTRY$
+		AND = {
+			has_dynasty = yes
+			exists = $COUNTRY$.ruler_or_heir_if_regent.dynasty
+			dynasty = $COUNTRY$.ruler_or_heir_if_regent.dynasty
+		}
+	}
+}
+
+# Character scope. May be crowned by the no-heir fallback in $COUNTRY$: an adult the
+# succession law and the heir religion law allow, of an allowed kindred
+# (has_religion_of_country_heir_law also checks the kindred, see zz_etra_injects.txt).
+etra_throne_kindred_can_take_throne = {
+	is_alive = yes
+	is_adult = yes
+	modifier:blocked_from_being_ruler = no
+	valid_gender_for_heir_selection = $COUNTRY$.succession_law
+	has_religion_of_country_heir_law = { country = $COUNTRY$ }
+}
+
+# Heir selection scope. Laws whose ruler is chosen by script, not by the candidate list. The
+# no-heir fallback leaves them alone: veche (invite a prince), papal conclave, judicial election,
+# fratricide (its own regency) and the Issarsiya diarchy (issarsiya_diarchy_effects.txt).
+etra_throne_kindred_scripted_succession_law = {
+	OR = {
+		this = heir_selection:veche_selection
+		this = heir_selection:papal_election
+		this = heir_selection:judicial_election
+		this = heir_selection:fratricide_succesion
+		this = heir_selection:issarsiya_seasonal_diarchy
+	}
+}
+
+# Country scope. The ruler died or left and no candidate may take the throne: no ruler, no
+# heir, and for elective laws no election candidate. An expedition regency keeps its ruler.
+etra_throne_kindred_needs_new_ruler = {
+	etra_throne_kindred_is_enforced = yes
+	has_ruler = no
+	has_heir = no
+	NOT = { regency_type ?= regency_type:expedition_regency }
+	succession_law ?= {
+		NOT = { etra_throne_kindred_scripted_succession_law = yes }
+	}
+	trigger_if = {
+		limit = { succession_law ?= { uses_elections = yes } }
+		NOT = { any_election_candidates = { always = yes } }
+	}
+}
+
+# Country scope. A script installed a ruler the throne kindred rule does not allow.
+# Scripts that crown another kindred on purpose call etra_throne_kindred_allow_next_ruler_effect.
+etra_throne_kindred_ruler_needs_replacing = {
+	etra_throne_kindred_is_enforced = yes
+	has_ruler = yes
+	NOT = { has_variable = etra_throne_kindred_bypass }
+	ruler = {
+		NOT = { etra_is_eligible_by_throne_kindred = { COUNTRY = root } }
+	}
+}

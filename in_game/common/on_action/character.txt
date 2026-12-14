@@ -2,6 +2,7 @@
 #root = country, scope:character = newborn
 on_character_birth = {
 	on_actions = {
+		etra_throne_kindred_birth_culture # first: may change the culture (on_action/etra_throne_kindred.txt)
 		etra_assign_kindred_racial_trait_on_birth
 	}
 }

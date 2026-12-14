@@ -83,3 +83,33 @@ REPLACE:is_hafsid_governor_trigger = {
 		}
 	}
 }
+
+# Heir/Ruler Kindred (laws/etra_throne_kindred_law.txt). Vanilla scripts that pick an heir
+# or ruler outside the candidate list check this trigger for the heir religion law: the
+# regency events that crown the regent (regencies.1 and others in regency_events.txt),
+# place_relative_on_throne, the support_heir relation and the support_elective_heir objective.
+# The throne kindred check is added to it so those paths follow the kindred law too.
+# Copied from vanilla 1.4.9 in_game/common/scripted_triggers/character_triggers.txt; re-sync
+# it when the game updates this trigger. The only Etra change is the last line.
+REPLACE:has_religion_of_country_heir_law = {
+	trigger_if = {
+		limit = {
+			$country$ = {
+				modifier:heir_of_any_religion = yes
+			}
+		}
+		hidden_trigger = { always = yes }
+	}
+	trigger_else_if = {
+		limit = {
+			$country$ = {
+				modifier:heir_of_same_religion_group = yes
+			}
+		}
+		religion.group = $country$.religion.group
+	}
+	trigger_else = {
+		religion = $country$.religion
+	}
+	etra_is_eligible_by_throne_kindred = { COUNTRY = $country$ } # etra
+}

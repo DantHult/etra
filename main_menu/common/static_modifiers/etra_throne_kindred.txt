@@ -1,0 +1,7 @@
+﻿# Cooldown after changing the Heir/Ruler Kindred policy. While it lasts the law is locked
+# (laws/etra_throne_kindred_law.txt). Added by etra_throne_kindred_policy_changed_effect.
+etra_recent_throne_kindred_change = {
+	game_data = {
+		category = country
+	}
+}

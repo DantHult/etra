@@ -16,7 +16,9 @@ issarsiya_seasonal_diarchy = {
 	allowed_estates = { nobles_estate crown_estate }
 
 	heir_is_allowed = {
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target } # Heir/Ruler Kindred
 	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
 
 	potential = {
 		has_or_had_tag = A410

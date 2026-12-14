@@ -27,7 +27,9 @@ moran_senatorial_acclamation = {
 
 	heir_is_allowed = {
 		moran_decennalia_candidate_trigger = yes
+		etra_is_eligible_by_throne_kindred = { COUNTRY = scope:target } # Heir/Ruler Kindred
 	}
+	custom_eligibility_rules = { etra_throne_kindred_rule }
 
 	succession_effect = {
 		add_legitimacy = legitimacy_mild_penalty

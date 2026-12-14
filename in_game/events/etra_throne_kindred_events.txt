@@ -1,0 +1,96 @@
+﻿# Heir/Ruler Kindred (laws/etra_throne_kindred_law.txt). Fired from on_action/etra_throne_kindred.txt.
+namespace = etra_throne_kindred
+
+# A script crowned a ruler the throne kindred rule does not allow (on_new_ruler, a day later).
+# The heir, or a new ruler of the country's kindred, takes the throne.
+etra_throne_kindred.1 = {
+	type = country_event
+	outcome = neutral
+	title = empty_text
+	desc = empty_text
+	hidden = yes
+
+	trigger = {
+		etra_throne_kindred_ruler_needs_replacing = yes
+	}
+
+	immediate = {
+		etra_throne_kindred_replace_ineligible_ruler_effect = yes
+		if = {
+			limit = { is_ai = no }
+			trigger_event_non_silently = { id = etra_throne_kindred.4 }
+		}
+	}
+}
+
+# No allowed candidate stood in line, so the regent or a new ruler was crowned
+# (etra_throne_kindred_succession_check). Players only.
+etra_throne_kindred.2 = {
+	type = country_event
+	outcome = neutral
+	title = etra_throne_kindred.2.title
+	desc = etra_throne_kindred.2.desc
+	illustration_tags = {
+		10 = regular
+		10 = interior
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+	}
+
+	option = {
+		name = etra_throne_kindred.2.a
+	}
+}
+
+# The primary culture changed and the sitting ruler (or the heir, in a regency) is no longer of
+# the kindred the throne requires. Nothing is taken from them; heirs follow the new kindred.
+# Players only.
+etra_throne_kindred.3 = {
+	type = country_event
+	outcome = neutral
+	title = etra_throne_kindred.3.title
+	desc = etra_throne_kindred.3.desc
+	illustration_tags = {
+		10 = regular
+		10 = interior
+	}
+
+	trigger = {
+		is_ai = no
+		etra_throne_kindred_is_enforced = yes
+		ruler_or_heir_if_regent ?= {
+			NOT = { etra_is_eligible_by_throne_kindred = { COUNTRY = root } }
+		}
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+	}
+
+	option = {
+		name = etra_throne_kindred.3.a
+	}
+}
+
+# etra_throne_kindred.1 replaced a ruler. scope:etra_throne_kindred_removed_ruler is the ruler
+# who lost the throne. Players only.
+etra_throne_kindred.4 = {
+	type = country_event
+	outcome = neutral
+	title = etra_throne_kindred.4.title
+	desc = etra_throne_kindred.4.desc
+	illustration_tags = {
+		10 = regular
+		10 = interior
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+	}
+
+	option = {
+		name = etra_throne_kindred.4.a
+	}
+}
