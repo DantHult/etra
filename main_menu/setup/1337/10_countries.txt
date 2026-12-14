@@ -656,6 +656,7 @@ countries = {
 			country_rank = rank_duchy
 		}
 		A26 = { # Legio I
+			type = army
 			own_control_core = {
 				testprovince220 freehold120
 			}
@@ -664,12 +665,19 @@ countries = {
 				freehold118 freehold122 freehold119 freehold121 etra1
 			}
 
-		include = "eternalist_military_order"
-		include = "expl_western_aduna"
+			include = "eternalist_military_order"
+			include = "expl_western_aduna"
 			government = {
-				type = theocracy
+				type = republic
 				ruler = A26_valerius
-				ruler_term = { character = A26_valerius start_date = 1317.1.1 regnal_number = 1 }
+				heir_selection = general_heir_selection
+				reforms = {
+				   military_regime_reform
+				   legio_stratocracy_reform
+				}
+				ruler_term = { 
+					character = A26_valerius start_date = 1317.1.1 regnal_number = 1 
+				}
 
 				centralization_vs_decentralization = 20
 				aristocracy_vs_plutocracy = -95
