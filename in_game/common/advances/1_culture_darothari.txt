@@ -47,3 +47,39 @@ darothari_webbound_labor = {
 	slave_raid_efficiency = 0.25
 	requires = late_feudal_relations
 }
+
+
+# ############################
+# # age_3
+# ############################
+
+darothari_mining_advance = {
+	age = age_3_discovery
+	potential = {
+		culture = culture:darothari_culture
+	}
+
+	icon = expanded_supply_trains
+
+    requires = rgo_logistics_discovery
+	
+	global_gems_output_modifier = 0.2
+}
+
+# ############################
+# # age_4
+# ############################
+
+darothari_death_to_the_groundwalkers = {
+	age = age_4_reformation
+	icon = glorious_arms
+
+	potential = {
+		culture = culture:darothari_culture
+	}
+
+    damage_done_versus_heathens_modifier = 0.1
+
+	requires = confessionalism_advance
+
+}

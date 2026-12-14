@@ -1,8 +1,9 @@
 ﻿# Vexvec (A331): an early intelligence agency.
 # Vexvec's army is the Darothari culture line (unit_types/culture_darothari_units.txt).
 
+
 # ############################
-# # Early intelligence agency
+# # age 1
 # ############################
 # Vanilla unlocks the intelligence_agency law with intelligence_agency_advance in the Age of Reformation.
 # Vexvec unlocks it in the Age of Traditions. A second, gated advance for the same law follows vanilla's
@@ -16,4 +17,34 @@ vexvec_intelligence_agency_advance = {
 		has_or_had_tag = A331
 	}
 	unlock_law = intelligence_agency
+}
+
+# ############################
+# # age 2
+# ############################
+vexvec_sunless_fields = {
+	age = age_2_renaissance
+	icon = ira_promotion_of_irrigation
+	potential = {
+		has_or_had_tag = A331
+	}
+	expand_rgo_farming_cost_modifier = -0.1
+	requires = merchants_and_trade
+}
+
+
+# ############################
+# # age 5
+# ############################
+vexvec_lamps_mercy_advance = { 
+	age = age_5_absolutism
+	icon = government_size
+	potential = {
+		has_or_had_tag = A331
+	}
+
+	nobles_estate_target_satisfaction = small_permanent_target_satisfaction
+
+	requires = absolute_rulership
+
 }
