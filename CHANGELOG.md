@@ -1,3 +1,45 @@
+# Changelog
 
+All notable changes to Etra: A New Age. Versions follow `MAJOR.MINOR.PATCH`; the mod stays below 1.0 while it is in alpha.
 
+## [0.0.10] - Unreleased
 
+Built against EU5 1.4.9.
+
+### Added
+
+- **Moran Empire**: the Decennalia, the Senate's ten-yearly vote on the Imperator; Roman rites for the Morans (Triumphs, Feriae and Ludi Magni); a tier of Triarii for every age and an upgrade of the Ynarheimian Custodes for every age.
+- **Legio I** is now an army-run stratocracy, with a named and described reform.
+- **Heir/Ruler Kindred law**, which limits the throne to a kindred.
+- **Vexvec**, the Darothari spider matriarchy: castes, court and the Coven Throne; an early spy agency; a reworked matriarchy; the Eight Eyes decision and policy.
+- **Darothari**: their own army line and five new Darothari, Vexvec and Nephion advances.
+- **Spider Heresy** (formerly the Ebony Web): The 888, and its first holy site, The Obsidian Tower. The harem policy now belongs to the spider cult.
+- **Sarusthari** dinosaur cavalry line.
+- **Elves**: a finished army line, elven luxury demand, and the Grove Realm can now outlast the Commonweal.
+- **The Naufragium** and the Drowned Fleet.
+- Coats of arms for many tags, including eight rebuilt from CK3 arms.
+
+### Changed
+
+- Undead are immune to disease.
+- Race share tiers are now the only location effects of a race.
+- How the Verminus Wars end.
+- Vexvec's map: terrain, roads, gallery mouths and new names for its 37 locations.
+- The map around etra_sea207 is redrawn.
+- Pops no longer go to the dhimmi, tribes and cossacks estates.
+- Event chances and religion-change code match vanilla 1.4.9.
+
+### Fixed
+
+- Rise of Tajjev mismatches with Rise of Timur.
+- Moran civil war legitimacy and end conditions.
+- Situation end triggers left over from before 1.4.9, and Swiss laws.
+- 1337 setup: markets, cities, roads, Adnkhala's ports and harbours, six tags that did not exist at the start, and capitals for A405, A406 and A407.
+- Vanilla references to tags and dynasties that are not on Etra's map.
+- Elf facial hair, and outdated copies of vanilla graphics.
+- Darothari horse demand, and the load order of Darothari culture advances.
+- Pink colours and a duplicate coat of arms.
+
+## [0.0.9] - 2026-11-26
+
+First version in this repository: the 1337 start on the map of Edorinn, with its races, faiths and countries.
