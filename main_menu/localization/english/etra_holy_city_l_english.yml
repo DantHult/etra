@@ -3,6 +3,41 @@
  eternal_city_holy_site: "The Eternal City"
  dawn_watch_holy_site: "Dawn's Cathedral"
 
- the_crater_holy_site: "A manyfold temple at Mlaamar, on the inner isles of the Crater."
+ the_crater_holy_site: "The Temple of Mlaamar"
+ the_crater_holy_site_desc: "An [ShowReligionAdjective('manyfold')] temple at Mlaamar, on the inner isles of the Crater, raised at the [ShowLocationName('etra1637')] where [Concept('end_times', 'the Cataclysm')|e] struck deepest."
 
  obsidan_tower_holy_site: "The Obsidian Tower"
+
+ eternal_city_holy_site_desc: "[ShowLocationName('eternalcity1')], heart of the Moranium Imperium, where the [undying_emperor|e] once reigned and the dead woke on the [day_of_apokatastasis|e]. Every Creed, however strange, agrees that the axis of the world runs through its streets."
+ dawn_watch_holy_site_desc: "The cathedral of [ShowLocationName('freehold13')], where the faithful keep the dawn vigil: a watch for the light, held unbroken since [Concept('end_times', 'the Cataclysm')|e] and the long night that followed it."
+ obsidan_tower_holy_site_desc: "The black spire at the heart of [ShowLocationName('aita120')], the city of lights in the darkness. The Webmother is said to have preached her last sermons beneath it, and the Queens of the [ShowCultureName('darothari_culture')] are crowned in its web-hung halls."
+
+ morsensis_necropolis_holy_site: "The Necropolis of Morsensis"
+ morsensis_necropolis_holy_site_desc: "The great city of tombs beside [ShowLocationName('eternalcity2')]. On the [day_of_apokatastasis|e] more of the dead rose here than anywhere outside [ShowLocationName('eternalcity1')] itself, and the Creeds hold its empty sepulchres as proof that the end of death was willed."
+ kerholl_brood_temple_holy_site: "The Brood-Temple of Kerholl"
+ kerholl_brood_temple_holy_site_desc: "A deep temple at [ShowLocationName('aita124')] where the sacred spiders of the [ShowReligionName('spider_heresy_religion')] are bred and tended. Its priestesses read the will of the Weaver in the patterns their charges spin."
+
+ oak_of_oaths_holy_site: "The Oak of Oaths"
+ oak_of_oaths_holy_site_desc: "An ancient oak in the forested hills of [ShowLocationName('etra479')], beneath which the first Jasskadian chieftains are said to have sworn the [ShowReligionName('green_pact_religion')]. Clan chiefs still come here to renew their ancestors' oaths."
+ antolon_greenwood_holy_site: "The Greenwood of Antolon"
+ antolon_greenwood_holy_site_desc: "A sacred wood in the hills of [ShowLocationName('etra268')] where no axe may fall. The wardens of the Pact gather here to settle disputes between the clans and the forest."
+
+ sky_altar_holy_site: "The Sky-Altar of Bolakhan"
+ sky_altar_holy_site_desc: "A great open-air altar at the camp-city of [ShowLocationName('etra743')], set beneath the widest sky of the steppe, where the Khans of Qathar offer sacrifice to Pyrrhakos alone."
+ horizon_barrows_holy_site: "The Horizon Barrows"
+ horizon_barrows_holy_site_desc: "A field of burial mounds on the grasslands near [ShowLocationName('etra634')], raised over the ancestors who ride just beyond the edge of the living world. Riders come here to listen for their hoofbeats."
+
+ ishargha_high_shrine_holy_site: "The High Shrine of Ishargha"
+ ishargha_high_shrine_holy_site_desc: "A shrine on the heights above [ShowLocationName('etra1439')], toward which the Tajjevi face for their dawn prayers. The oldest copies of the canon in Takkev are said to be kept here."
+ chewwayana_wells_holy_site: "The Wells of Chewwayana"
+ chewwayana_wells_holy_site_desc: "Ancient wells on the desert plateau of [ShowLocationName('etra1575')]. The Rites hold that water shared here is shared before the gods, and blood feuds may be ended at their rim."
+
+ great_ziggurat_holy_site: "The Great Ziggurat"
+ great_ziggurat_holy_site_desc: "The vast stepped temple of [ShowLocationName('etra2107')], seat of the Cult of the Pact. In its upper chambers the scribes of [ShowReligionName('codes_of_ammu')] keep the Infernal Ledger, where every oath, debt and punishment in Nephion is recorded and sealed."
+ brimstone_pass_holy_site: "The Brimstone Pass"
+ brimstone_pass_holy_site_desc: "A smoking mountain pass near [ShowLocationName('etra2057')], where the faithful say the first contract with Ammu was signed. Pilgrims climb it to swear the binding oaths that no court of men may undo."
+
+ the_maw_holy_site: "The Maw"
+ the_maw_holy_site_desc: "A chasm at the root of the mountains of [ShowLocationName('etra766')], the absence left when Ur-Khal opened his jaws and swallowed the ruin. Offerings of bread, iron and broken oaths are cast into its dark."
+ darinrto_oath_shaft_holy_site: "The Oath-Shaft of Darinrto"
+ darinrto_oath_shaft_holy_site_desc: "An abandoned lead mine at [ShowLocationName('etra197')], sunk so deep that the miners say they heard stone breathe. Mawite wardens swear their vows at its mouth."

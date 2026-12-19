@@ -1,0 +1,14 @@
+﻿# Tajjevi Rites holy sites (Takkev)
+ishargha_high_shrine_holy_site = {
+    location = etra1439
+    type = temple
+    importance = 4
+	religions = { tajjev_rites }
+}
+
+chewwayana_wells_holy_site = {
+    location = etra1575
+    type = shrine
+    importance = 2
+	religions = { tajjev_rites }
+}

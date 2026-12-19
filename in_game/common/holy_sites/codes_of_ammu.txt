@@ -1,0 +1,14 @@
+﻿# Codes of Ammu holy sites (Nephion)
+great_ziggurat_holy_site = {
+    location = etra2107
+    type = temple
+    importance = 5
+	religions = { codes_of_ammu }
+}
+
+brimstone_pass_holy_site = {
+    location = etra2057
+    type = mountain
+    importance = 2
+	religions = { codes_of_ammu }
+}

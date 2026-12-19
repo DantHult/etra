@@ -1,0 +1,14 @@
+﻿# Green Pact holy sites (Jasskara)
+oak_of_oaths_holy_site = {
+    location = etra479
+    type = shrine
+    importance = 4
+	religions = { green_pact_religion }
+}
+
+antolon_greenwood_holy_site = {
+    location = etra268
+    type = shrine
+    importance = 2
+	religions = { green_pact_religion }
+}
