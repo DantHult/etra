@@ -1,6 +1,5 @@
 ﻿l_english:
  flavor_A325.1.entry:0 ""
- flavor_A325.2.entry:0 ""
  flavor_A325.3.entry:0 ""
  flavor_A325.4.entry:0 ""
  flavor_A325.5.entry:0 ""
@@ -11,15 +10,11 @@
  flavor_A325.10.entry:0 ""
  flavor_A325.11.entry:0 ""
  flavor_A325.12.entry:0 ""
- flavor_A325.1.title: "The Empty Tomb"
- flavor_A325.1.desc: "The doors at [ShowLocationName('etra66')] open onto a house that has been waiting a thousand years. Phaetheon's ancestors lie in ranks of gold and horse-bone. His sun-disk hangs where a corpse should hang. The Kynarides have kept the lock, the hymns, the story of a marriage nobody can document — and they have kept, most carefully, the absence.\n\n[target_character.GetName] stands in the dust and is asked, as every anax is asked, whether to name the emptiness a mystery or a theft. [target_country.GetName] took the cortege into the dark. The tombs are ours. The body is not. To open the doors is to perform legitimacy in a house whose master is elsewhere. To leave them shut is to admit it."
+ flavor_A325.1.title: "The Doors of Ematis"
+ flavor_A325.1.desc: "The doors at [ShowLocationName('etra66')] open onto a house that has been waiting a thousand years. Phaetheon lies among his ancestors in ranks of gold and horse-bone, his sun-disk hung above him. The Kynarides have kept the lock, the hymns, the story of a marriage nobody can document—and they have kept, most carefully, the right to stand here at all.\n\n[target_character.GetName] stands in the dust and is asked, as every anax is asked, whether to open the tomb to the realm. A house that is not his blood keeps his bones. To open the doors is to perform a legitimacy we cannot prove. To leave them shut is to admit we cannot."
  flavor_A325.1.a: "Open the doors. Let them see what we keep."
  flavor_A325.1.b: "Leave them shut. We already know."
 
- flavor_A325.2.title: "The Cortege in the Dark"
- flavor_A325.2.desc: "Phaetheon did not come home. The funeral road turned south and down, and [target_country.GetName] closed the earth behind it. For a thousand years the underdark has had what Ematis was built to hold: the body that makes a claim into a fact.\n\nThe Hawk-Riders still toast a king whose bones are a taunt. [target_character.GetName] can call that an old quarrel, or a war that has not started yet. The Host is not replaceable. Recovering a corpse is not a reason to spend it — unless the corpse is the only argument Hyriosia has never been able to answer."
- flavor_A325.2.a: "The body comes home. Write it as a claim."
- flavor_A325.2.b: "Leave the dead to the dark. We have a Wall to keep."
 
  flavor_A325.3.title: "A Hyriosian Snub"
  flavor_A325.3.desc: "The letter from [target_country.GetName] is courteous in the way commentaries are courteous. We are rustic. We are hawks who learned to sit at table. We fly a Companion's sun and call it Phaetheon's. We are, in short, not quite Golden enough to be addressed as kin.\n\n[target_character.GetName] has an answer that is not a commentary. [target_country_2.GetName] presses the Alar hills. Behind them rides a steppe-host that does not write letters. Hyriosia is alive because we are between them and that. Whether we say so, or swallow the snub and keep the pass in silence, is the whole of Naihan diplomacy."
@@ -70,9 +65,6 @@
  flavor_A325.12.desc: "The three gates are ours: [ShowLocationName('etra74')], [ShowLocationName('etra24')], [ShowLocationName('etra35')]. The Fetters, or the start of something that is not Fetters. From here a Reunited Kingdom is no longer a commentary. It is a decision to spend the Host on purpose — to declare the Kin-Slaying's punishment served by the heirs of the people who last committed it.\n\n[target_character.GetName] can prepare that ride, knowing there will not be a third sun, or keep the garrisons and the Wall and call hegemony enough. Restoration is possible. Expensive victories are how we lose."
  flavor_A325.12.a: "Prepare the Host. If we ride, we ride once."
  flavor_A325.12.b: "Hold the gates. Hegemony is the lesson. Not the map."
-
- cb_a325_stolen_cortege: "The Stolen Cortege"
- cb_a325_stolen_cortege_desc: "Phaetheon's body was taken into the underdark. [GetCountry('A325').GetName] claims the right to recover the cortege from [GetCountry('A331').GetName] and return it to the tombs of Ematis."
 
  STATIC_MODIFIER_NAME_a325_occupation_of_hyriosia: "Occupation of Hyriosia"
  STATIC_MODIFIER_DESC_a325_occupation_of_hyriosia: "Garrisons in a south that hates hawks. Every Companion left on a Hyriosian street is a Companion the Host will not see again."

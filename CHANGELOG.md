@@ -30,6 +30,7 @@ Built against EU5 1.4.10.
 - The map around etra_sea207 is redrawn.
 - Pops no longer go to the dhimmi, tribes and cossacks estates.
 - Event chances and religion-change code match vanilla 1.4.9.
+- **Naiha** no longer hunts for Phaetheon's body: Phaetheon now rests in the tombs of Ematis, and the Stolen Cortege casus belli and its event are gone.
 
 ### Fixed
 

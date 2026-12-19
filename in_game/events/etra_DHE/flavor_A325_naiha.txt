@@ -1,6 +1,6 @@
 ﻿namespace = flavor_A325
 
-# 1. The empty tomb
+# 1. The doors of Ematis
 flavor_A325.1 = {
 	hide_portraits = yes
 	type = country_event
@@ -20,7 +20,6 @@ flavor_A325.1 = {
 		owns = location:etra304
 		at_war = no
 		is_during_bankruptcy = no
-		exists = c:A331
 	}
 
 	illustration_tags = {
@@ -31,7 +30,6 @@ flavor_A325.1 = {
 	immediate = {
 		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:clergy_estate }
 		location:etra66 = { save_scope_as = target_location }
-		c:A331 = { save_scope_as = target_country }
 		ruler_or_regent = { save_scope_as = target_character }
 	}
 
@@ -45,54 +43,6 @@ flavor_A325.1 = {
 	option = {
 		name = flavor_A325.1.b
 		add_prestige = prestige_weak_bonus
-	}
-}
-
-# 2. The cortege in the dark
-flavor_A325.2 = {
-	hide_portraits = yes
-	type = country_event
-	title = flavor_A325.2.title
-	desc = flavor_A325.2.desc
-	fire_only_once = yes
-	outcome = neutral
-	dynamic_historical_event = {
-		tag = A325
-		from = 1338.6.1
-		to = 9999.1.1
-		monthly_chance = 8
-	}
-
-	trigger = {
-		tag = A325
-		exists = c:A331
-		at_war = no
-	}
-
-	illustration_tags = {
-		10 = regular
-		10 = interior
-	}
-
-	immediate = {
-		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
-		c:A331 = { save_scope_as = target_country }
-		ruler_or_regent = { save_scope_as = target_character }
-	}
-
-	option = {
-		name = flavor_A325.2.a
-		historical_option = yes
-		add_casus_belli = {
-			target = scope:target_country
-			type = casus_belli:cb_a325_stolen_cortege
-		}
-		add_prestige = prestige_weak_bonus
-	}
-
-	option = {
-		name = flavor_A325.2.b
-		add_legitimacy = legitimacy_mild_penalty
 	}
 }
 
