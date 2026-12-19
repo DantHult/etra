@@ -1,0 +1,14 @@
+﻿# Pyrrhakic holy sites (Qathar steppe)
+sky_altar_holy_site = {
+    location = etra743
+    type = temple
+    importance = 4
+	religions = { faith_saurethii }
+}
+
+horizon_barrows_holy_site = {
+    location = etra634
+    type = shrine
+    importance = 2
+	religions = { faith_saurethii }
+}

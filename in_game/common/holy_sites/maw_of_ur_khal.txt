@@ -1,0 +1,14 @@
+﻿# Maw of Ur-Khal holy sites (Oðrngorl)
+the_maw_holy_site = {
+    location = etra766
+    type = mountain
+    importance = 4
+	religions = { maw_of_ur_khal }
+}
+
+darinrto_oath_shaft_holy_site = {
+    location = etra197
+    type = shrine
+    importance = 1
+	religions = { maw_of_ur_khal }
+}

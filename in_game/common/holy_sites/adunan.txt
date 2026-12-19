@@ -19,3 +19,11 @@ the_crater_holy_site = {
     importance = 2
 	religions = { manyfold}
 }
+
+
+morsensis_necropolis_holy_site = {
+    location = eternalcity2
+    type = city
+    importance = 3
+	religions = { imperial_creeds }
+}
