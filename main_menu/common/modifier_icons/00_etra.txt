@@ -18,3 +18,33 @@ moran_hold_ludi_magni_price_cost_modifier = {
 verminus_press_claims_price_cost_modifier = {
 	positive = "gfx/interface/icons/modifier_types/rto_press_claims_price_cost_modifier.dds"
 }
+
+# etra: icons for Etra modifiers that had none, borrowed from base-game icons
+etra_rtr_grant_titles_price_cost_modifier = {
+	positive = "gfx/interface/icons/modifier_types/rtr_grant_titles_price_cost_modifier.dds"
+}
+etra_rtr_negotiate_with_rebels_price_cost_modifier = {
+	positive = "gfx/interface/icons/modifier_types/peace_offer_negotiation_power.dds"
+}
+etra_rtr_rein_in_area_price_cost_modifier = {
+	positive = "gfx/interface/icons/modifier_types/red_turban_rebellion_severity_modifier.dds"
+}
+etra_rtr_demand_annexation_price_cost_modifier = {
+	positive = "gfx/interface/icons/modifier_types/diplomatic_annexation_cost.dds"
+}
+etra_rtr_appease_the_court_price_cost_modifier = {
+	positive = "gfx/interface/icons/modifier_types/appease_nobles_estate_from_shogun_court_cost_modifier.dds"
+}
+etra_throne_kindred_change_price_cost_modifier = {
+	positive = "gfx/interface/icons/modifier_types/change_heir_selection_cost_modifier.dds"
+}
+monthly_towards_xenophile = {
+	positive = "gfx/interface/icons/modifier_types/monthly_towards_conciliatory.dds"
+}
+monthly_towards_xenophobe = {
+	positive = "gfx/interface/icons/modifier_types/monthly_towards_belligerent.dds"
+}
+caverns_proximity_impact = {
+	positive = "gfx/interface/icons/modifier_types/mountains_proximity_impact.dds"
+	negative = "gfx/interface/icons/modifier_types/mountains_proximity_impact.dds"
+}

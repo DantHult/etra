@@ -46,6 +46,9 @@ Built against EU5 1.4.10.
 - The list that silences unused base-game modifiers, updated for 1.4.10.
 - The charismatic-negotiator option in the race petition events never showing, and the Undead petition showing raw keys.
 - A413 starting with a reform that does not exist.
+- 1337 setup: starting tar kilns, lumber mills, sergeantries and a bank office where they cannot stand; extra ruler traits for Kvos and Alric Sunbreaker; the missing von Monheim dynasty; Alarico's birth date; random rulers without `ruler = random`; three locations with no default culture or religion; testprovince250 removed from the Morans.
+- The empty Gallowglass levy, Pwasciard units upgrading into units nobody can build, two portraits missing Etra's skin-hue and ear genes, and an invalid decal blend mode.
+- Icons for nine Etra modifiers, and 32 files saved without a UTF-8 BOM.
 
 ## [0.0.9] - 2026-11-26
 
