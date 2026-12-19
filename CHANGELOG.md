@@ -19,6 +19,7 @@ Built against EU5 1.4.10.
 - **Elves**: a finished army line, elven luxury demand, and the Grove Realm can now outlast the Commonweal.
 - **The Naufragium** and the Drowned Fleet.
 - Coats of arms for many tags, including eight rebuilt from CK3 arms.
+- **Épitoise** now belongs to the Moran Empire, with its own pops, culture and faith.
 
 ### Changed
 
@@ -47,7 +48,7 @@ Built against EU5 1.4.10.
 - The list that silences unused base-game modifiers, updated for 1.4.10.
 - The charismatic-negotiator option in the race petition events never showing, and the Undead petition showing raw keys.
 - A413 starting with a reform that does not exist.
-- 1337 setup: starting tar kilns, lumber mills, sergeantries and a bank office where they cannot stand; extra ruler traits for Kvos and Alric Sunbreaker; the missing von Monheim dynasty; Alarico's birth date; random rulers without `ruler = random`; three locations with no default culture or religion; testprovince250 removed from the Morans.
+- 1337 setup: starting tar kilns, lumber mills, sergeantries and a bank office where they cannot stand; extra ruler traits for Kvos and Alric Sunbreaker; the missing von Monheim dynasty; Alarico's birth date; random rulers without `ruler = random`; three locations with no default culture or religion.
 - The empty Gallowglass levy, Pwasciard units upgrading into units nobody can build, two portraits missing Etra's skin-hue and ear genes, and an invalid decal blend mode.
 - Icons for nine Etra modifiers, and 32 files saved without a UTF-8 BOM.
 
