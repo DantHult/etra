@@ -1,10 +1,13 @@
-﻿# Undead Moran legion buildings.
-# Necropolis Legionis: the undead Moran take on the vanilla korean_barracks (00_unique_buildings_to_make_obsolete.txt).
-# A tomb-barracks where risen legionaries drill half their time and lie waiting in their niches the other half.
-# Unlocked by etra_necropolis_legionis_advance (advances/culture_group_moran_army.txt).
+﻿# Undead Moran culture buildings — unlocked by advances (advances/culture_group_moran_army.txt)
+# Only for countries whose primary culture is both Moran and Undead (is_undead_moran_country).
+
+
+
+# Necropolis Legionis — tomb-barracks of the risen legions (etra_necropolis_legionis_advance)
+# The undead Moran take on the vanilla korean_barracks (00_unique_buildings_to_make_obsolete.txt):
+# legionaries drill half their time and lie waiting in their niches the other half.
 # Unlike the Korean barracks it is not made obsolete by the armory: the legions are standing, not a stopgap.
 # Like the Korean barracks it needs a location whose dominant culture is the owner's primary or accepted culture.
-
 etra_necropolis_legionis = {
 	audio_tier = 1
 	is_special = yes
@@ -20,12 +23,12 @@ etra_necropolis_legionis = {
 	build_time = soldier_building
 
 	country_potential = {
-		etra_is_undead_moran_country = yes
+		is_undead_moran_country = yes
 	}
 	allow = { owner = { has_primary_or_accepted_culture = prev.dominant_culture } }
 	remove_if = {
 		OR = {
-			location.owner ?= { NOT = { etra_is_undead_moran_country = yes } }
+			location.owner ?= { NOT = { is_undead_moran_country = yes } }
 			NOT = { owner = { has_primary_or_accepted_culture = prev.location.dominant_culture } }
 		}
 	}

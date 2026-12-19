@@ -121,7 +121,7 @@ etra_necropolis_legionis_advance = {
 	age = age_1_traditions
 	icon = feudalism_advance
 	potential = {
-		etra_is_undead_moran_country = yes
+		is_undead_moran_country = yes
 	}
 	unlock_building = etra_necropolis_legionis
 	requires = feudalism_advance
