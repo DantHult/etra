@@ -2,18 +2,7 @@
 	monthly_spawn_chance = monthly_spawn_chance_unique
 	hint_tag = hint_columbian_exchange
 	
-	can_start = {
-		#At least absolutism
-		current_age = age_5_absolutism
-				
-		#Any location in america has an owner of the old world
-		continent:america = {
-			any_location_in_continent = {
-				population > 0
-				owner_from_old_world = yes
-			}
-		}		
-	}
+	can_start = { always = no } # etra: switched off, Old World/New World exchange, could start if anyone owns land on Etra's america continent; vanilla block was 12 lines
 	
 	can_end = {
 		columbian_exchange_end_trigger = yes

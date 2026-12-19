@@ -4,12 +4,7 @@
 	voters = nanbokuchou_voters
 	hint_tag = hint_nanbokuchou
 	
-	can_start = {
-		current_date > 1336.1.1
-		international_organization:japanese_shogunate ?= {
-			"num_countries_with_special_status(special_status:japanese_emperor)" > 1
-		}
-	}
+	can_start = { always = no } # etra: switched off, needs the Japanese shogunate; vanilla block was 6 lines
 	
 	can_end = {
 		always = no # etra: was nanbokuchou_end_trigger = yes, a 1.4.9-removed scripted trigger; this situation can't start on Etra's map

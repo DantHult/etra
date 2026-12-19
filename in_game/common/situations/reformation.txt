@@ -1,9 +1,7 @@
 ﻿reformation = {
 	monthly_spawn_chance = monthly_spawn_chance_high
 	hint_tag = hint_reformation
-	can_start = {
-		current_year >= 1510
-	}
+	can_start = { always = no } # etra: switched off, Christian Reformation, would start in 1510 and spawn Lutheranism on Etra's europe continent; vanilla block was 3 lines
 	
 	can_end = {
 		reformation_end_trigger = yes

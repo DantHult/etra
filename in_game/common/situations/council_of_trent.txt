@@ -3,18 +3,7 @@
 	hint_tag = hint_council_of_trent
 	international_organization_type = catholic_church
 	voters = council_of_trent_voters
-	can_start = {
-		reformation_is_enabled = yes
-		current_year >= 1530
-		exists = religion:catholic
-		religion:catholic = {
-			reform_desire >= 0.25
-		}
-		exists = international_organization:catholic_church
-		international_organization:catholic_church = {
-			exists = leader_country
-		}
-	}
+	can_start = { always = no } # etra: switched off, needs the Catholic Church and the Reformation; vanilla block was 12 lines
 	can_end = {
 		OR = {
 			always = no # etra: was council_of_trent_end_trigger = yes, a 1.4.9-removed scripted trigger; this situation can't start on Etra's map

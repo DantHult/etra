@@ -4,16 +4,7 @@
 	resolution = "western_schism_resolution"
 	international_organization_type = catholic_church
 	
-	can_start = {
-		current_date > 1360.1.1
-		current_date < 1402.1.1
-		country_exists = c:PAP
-		c:PAP = {
-			has_regent = yes
-			regency_type = regency_type:papal_election_regency
-			num_cardinals > 0
-		}
-	}
+	can_start = { always = no } # etra: switched off, needs the Papal States (PAP), not on Etra's map; vanilla block was 10 lines
 	
 	can_end = {
 		always = no # etra: was western_schism_end_trigger = yes, a 1.4.9-removed scripted trigger; this situation can't start on Etra's map
