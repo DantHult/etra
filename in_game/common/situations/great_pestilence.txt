@@ -4,9 +4,7 @@
 	#https://en.wikipedia.org/wiki/Native_American_disease_and_epidemics
 	monthly_spawn_chance = monthly_spawn_chance_unique
 	hint_tag = hint_great_pestilence
-	can_start = {
-		disease_is_active = disease:great_pestilence
-	}
+	can_start = { always = no } # etra: switched off, New World epidemics, could start if anyone owns land on Etra's america continent; vanilla block was 3 lines
 
 	can_end = {
 		#We make sure that all important regions have been infected before ending the situation

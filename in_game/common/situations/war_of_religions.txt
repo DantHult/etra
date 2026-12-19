@@ -1,31 +1,7 @@
 ﻿war_of_religions = {
 	monthly_spawn_chance = monthly_spawn_chance_ultimate
 	hint_tag = hint_war_of_religions
-	can_start = {
-		current_year >= 1590
-		situation:council_of_trent = {
-			situation_is_active = no
-			situation_has_ended = yes
-		}
-		reformation_is_enabled = yes
-
-		any_war = { #Is a catholic country at war with a protestant country
-			any_war_participant = { religion = religion:catholic }
-			any_war_participant = { is_protestant = yes }
-		}
-		exists = international_organization:hre
-		international_organization:hre = {
-			exists = leader_country
-			any_international_organization_member = { 
-				is_subject = no
-				religion = religion:catholic
-			}
-			any_international_organization_member = { 
-				is_subject = no
-				is_protestant = yes
-			}
-		}
-	}
+	can_start = { always = no } # etra: switched off, Catholic vs Protestant wars in the HRE; vanilla block was 25 lines
 	
 	can_end = { #War never changes but it does need to end
 		always = no # etra: was war_of_religions_end_trigger = yes, a 1.4.9-removed scripted trigger; this situation can't start on Etra's map

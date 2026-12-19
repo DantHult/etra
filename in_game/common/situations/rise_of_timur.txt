@@ -1,12 +1,7 @@
 ﻿rise_of_timur = {
 	monthly_spawn_chance = monthly_spawn_chance_unique
 	hint_tag = hint_rise_of_timur
-	can_start = {
-		has_enabled_situation_trigger = { type = rise_of_timur }
-		country_exists = c:TIM
-		has_global_variable = timur_character
-		global_var:timur_character = { is_alive = yes }
-	}	
+	can_start = { always = no } # etra: switched off, needs Timur (TIM), not on Etra's map; vanilla block was 6 lines
 	can_end = {
 		always = no # etra: was rise_of_timur_end_conditions = yes, a 1.4.9-removed scripted trigger; this situation can't start on Etra's map
 	}	

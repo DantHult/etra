@@ -2,9 +2,7 @@
 	monthly_spawn_chance = monthly_spawn_chance_unique
 	hint_tag = hint_little_ice_age
 	
-	can_start = {
-		current_year >= 1645
-	}
+	can_start = { always = no } # etra: switched off, Earth's Little Ice Age, would start in 1645; its regions are not on Etra's map; vanilla block was 3 lines
 	
 	can_end = {
 		little_ice_age_end_trigger = yes
