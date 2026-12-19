@@ -111,3 +111,18 @@ INJECT:noble_resilience = {
 INJECT:international_nobility = {
 	unlock_levy = levy_a_triarii_6
 }
+
+######################
+# Buildings
+######################
+# The undead Moran counterpart of kor_korean_barracks_advance (vanilla country_kor.txt), on the same prerequisite.
+
+etra_necropolis_legionis_advance = {
+	age = age_1_traditions
+	icon = feudalism_advance
+	potential = {
+		etra_is_undead_moran_country = yes
+	}
+	unlock_building = etra_necropolis_legionis
+	requires = feudalism_advance
+}

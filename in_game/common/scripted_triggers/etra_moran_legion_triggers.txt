@@ -1,0 +1,11 @@
+﻿# Undead Moran legion triggers. Used by the Necropolis Legionis (building_types/etra_moran_legion_buildings.txt)
+# and its unlock advance (advances/culture_group_moran_army.txt).
+
+# Country scope. Primary culture is both Moran and Undead: the risen cultures of the Empire-That-Was
+# (early, high, late and novus Moran). Living Morans (vivum_moran_culture) are not undead and don't qualify.
+etra_is_undead_moran_country = {
+	culture ?= {
+		has_culture_group = culture_group:moran_group
+		has_culture_group = culture_group:undead_group
+	}
+}
