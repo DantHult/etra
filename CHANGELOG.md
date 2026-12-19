@@ -44,6 +44,8 @@ Built against EU5 1.4.10.
 - The Heir/Ruler Kindred check, the theocracy heir score for generals, and the AI weighting for Purge Kindred.
 - Sarusthari horse demand.
 - The list that silences unused base-game modifiers, updated for 1.4.10.
+- The charismatic-negotiator option in the race petition events never showing, and the Undead petition showing raw keys.
+- A413 starting with a reform that does not exist.
 
 ## [0.0.9] - 2026-11-26
 
