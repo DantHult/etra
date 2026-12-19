@@ -10,6 +10,7 @@ Built against EU5 1.4.10.
 
 - **Moran Empire**: the Decennalia, the Senate's ten-yearly vote on the Imperator; Roman rites for the Morans (Triumphs, Feriae and Ludi Magni); a tier of Triarii for every age and an upgrade of the Ynarheimian Custodes for every age.
 - **Legio I** is now an army-run stratocracy, with a named and described reform.
+- **Necropolis Legionis**, a tomb-barracks for undead Moran countries (Legio I, the Moran Empire, the Drowned Fleet), modeled on the Korean barracks. The Moran Empire starts with seven and Legio I with one.
 - **Heir/Ruler Kindred law**, which limits the throne to a kindred.
 - **Vexvec**, the Darothari spider matriarchy: castes, court and the Coven Throne; an early spy agency; a reworked matriarchy; the Eight Eyes decision and policy.
 - **Darothari**: their own army line and five new Darothari, Vexvec and Nephion advances.

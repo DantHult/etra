@@ -1,4 +1,4 @@
-﻿# Moran culture-group army unlocks
+﻿# Undead Moran culture-group advances: army unlocks and the Necropolis Legionis
 # Injects Moran infantry/cavalry twins into the shared vanilla army advance tree.
 # Recruitment remains gated by unit country_potential (moran_group and undead_group primary culture).
 
@@ -110,4 +110,19 @@ INJECT:noble_resilience = {
 
 INJECT:international_nobility = {
 	unlock_levy = levy_a_triarii_6
+}
+
+######################
+# Buildings
+######################
+# The undead Moran counterpart of kor_korean_barracks_advance (vanilla country_kor.txt), on the same prerequisite.
+
+undead_moran_standing_legions = {
+	age = age_1_traditions
+	icon = feudalism_advance
+	potential = {
+		is_undead_moran_country = yes
+	}
+	unlock_building = undead_moran_necropolis_legionis
+	requires = feudalism_advance
 }

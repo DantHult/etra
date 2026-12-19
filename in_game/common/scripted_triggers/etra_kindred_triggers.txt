@@ -121,3 +121,12 @@ pop_matches_active_purge_kindred = {
 
 }
 
+# Primary culture is both Moran and Undead: the risen cultures of the Empire-That-Was
+# (early, high, late and novus Moran). Living Morans (vivum_moran_culture) don't qualify.
+# Used by building_types/culture_undead_moran_buildings.txt and its advance.
+is_undead_moran_country = {
+	culture ?= {
+		has_culture_group = culture_group:moran_group
+		has_culture_group = culture_group:undead_group
+	}
+}
