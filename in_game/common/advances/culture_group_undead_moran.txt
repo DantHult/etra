@@ -117,12 +117,12 @@ INJECT:international_nobility = {
 ######################
 # The undead Moran counterpart of kor_korean_barracks_advance (vanilla country_kor.txt), on the same prerequisite.
 
-etra_necropolis_legionis_advance = {
+undead_moran_standing_legions = {
 	age = age_1_traditions
 	icon = feudalism_advance
 	potential = {
 		is_undead_moran_country = yes
 	}
-	unlock_building = etra_necropolis_legionis
+	unlock_building = undead_moran_necropolis_legionis
 	requires = feudalism_advance
 }

@@ -3,19 +3,18 @@
 
 
 
-# Necropolis Legionis — tomb-barracks of the risen legions (etra_necropolis_legionis_advance)
+# Necropolis Legionis — tomb-barracks of the risen legions (undead_moran_standing_legions)
 # The undead Moran take on the vanilla korean_barracks (00_unique_buildings_to_make_obsolete.txt):
 # legionaries drill half their time and lie waiting in their niches the other half.
 # Unlike the Korean barracks it is not made obsolete by the armory: the legions are standing, not a stopgap.
 # Like the Korean barracks it needs a location whose dominant culture is the owner's primary or accepted culture.
-etra_necropolis_legionis = {
+undead_moran_necropolis_legionis = {
 	audio_tier = 1
 	is_special = yes
 	is_foreign = no
 	pop_type = soldiers
 	max_levels = 1
 	category = military_category
-	forbidden_for_estates = yes
 	employment_size = manpower_employment
 	town = yes
 	city = yes
@@ -23,8 +22,12 @@ etra_necropolis_legionis = {
 	build_time = soldier_building
 
 	country_potential = {
+		has_advance = undead_moran_standing_legions
 		is_undead_moran_country = yes
 	}
+
+	icon = korean_barracks
+
 	allow = { owner = { has_primary_or_accepted_culture = prev.dominant_culture } }
 	remove_if = {
 		OR = {
@@ -44,9 +47,7 @@ etra_necropolis_legionis = {
 
 	# The Korean barracks upkeep without firearms: an age 1 legion fights with steel.
 	unique_production_methods = {
-		etra_necropolis_legionis_maintenance = {
-			icon_type = building_type
-			icon = korean_barracks
+		undead_moran_necropolis_legionis_upkeep = {
 			leather = 0.09
 			cloth = 0.018
 			paper = 0.036
