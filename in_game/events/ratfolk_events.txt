@@ -99,8 +99,8 @@ ratfolk_events.2 = {
 	option = {
 		name = ratfolk_events.2.e
 		trigger = {
-			ruler_or_regent = {
-				has_personality = charismatic_negotiator_personality
+			ruler_or_regent ?= {
+				has_trait = charismatic_negotiator
 			}
 		}
 		historical_option = yes
