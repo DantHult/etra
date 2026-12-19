@@ -4,7 +4,7 @@ All notable changes to Etra: A New Age. Versions follow `MAJOR.MINOR.PATCH`; the
 
 ## [0.0.10] - Unreleased
 
-Built against EU5 1.4.9.
+Built against EU5 1.4.10.
 
 ### Added
 
@@ -39,6 +39,11 @@ Built against EU5 1.4.9.
 - Elf facial hair, and outdated copies of vanilla graphics.
 - Darothari horse demand, and the load order of Darothari culture advances.
 - Pink colours and a duplicate coat of arms.
+- Two stray braces in the subunit nicknames that cut off the rest of the file.
+- Coat of arms lists that called base-game triggers Etra had switched off.
+- The Heir/Ruler Kindred check, the theocracy heir score for generals, and the AI weighting for Purge Kindred.
+- Sarusthari horse demand.
+- The list that silences unused base-game modifiers, updated for 1.4.10.
 
 ## [0.0.9] - 2026-11-26
 

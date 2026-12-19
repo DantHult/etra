@@ -50,8 +50,10 @@
 				limit = {
 					is_general = yes
 				}
-				desc = HEIR_SELECTION_GENERAL_DESC
-				value = 100
+				add = {
+					desc = "HEIR_SELECTION_GENERAL_DESC"
+					value = 100
+				}
 			}
 		}
 

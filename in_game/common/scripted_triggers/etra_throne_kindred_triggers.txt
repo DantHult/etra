@@ -116,6 +116,9 @@ etra_is_eligible_by_throne_kindred = {
 		}
 		etra_character_has_accepted_kindred = { COUNTRY = $COUNTRY$ }
 	}
+	trigger_else = {
+		always = yes
+	}
 }
 
 # Character scope. Born into the ruling family of $COUNTRY$: its ruler, its heir, or a member

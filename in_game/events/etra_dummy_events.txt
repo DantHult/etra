@@ -17,12 +17,12 @@ etra_dummy_events.1 = {
 		add_country_modifier = { modifier = absense_of_influential_figurine days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = abusing_royal_prerogative days = 1 mode = replace } }
 		add_country_modifier = { modifier = accomplished_overseeing days = 1 mode = replace }
+		add_country_modifier = { modifier = accurate_charts days = 1 mode = replace }
 		add_country_modifier = { modifier = ach_avoided_byzantine_civil_war days = 1 mode = replace }
 		add_country_modifier = { modifier = ach_bolster_calls_for_restoration days = 1 mode = replace }
 		add_country_modifier = { modifier = ach_compromise_wth_the_greeks days = 1 mode = replace }
 		add_country_modifier = { modifier = ach_crowning_of_a_new_emperor days = 1 mode = replace }
 		add_country_modifier = { modifier = ach_crush_the_purple_phoenix days = 1 mode = replace }
-		add_country_modifier = { modifier = ach_favored_the_french days = 1 mode = replace }
 		add_country_modifier = { modifier = ach_focus_on_diplomacy days = 1 mode = replace }
 		add_country_modifier = { modifier = ach_focus_on_restoration days = 1 mode = replace }
 		add_country_modifier = { modifier = ach_focus_on_rule days = 1 mode = replace }
@@ -32,10 +32,17 @@ etra_dummy_events.1 = {
 		ruler = { add_character_modifier = { modifier = al_qaim_bi_amrillah_modifier days = 1 mode = replace } }
 		add_country_modifier = { modifier = allowed_provincial_barter_markets days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = almaden_base days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = alpujarras_silk_base days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = amber_coast_base days = 1 mode = replace } }
+		add_country_modifier = { modifier = andalusia_resurgent_modifier days = 1 mode = replace }
+		add_country_modifier = { modifier = angkor_architecture_modifier days = 1 mode = replace }
+		add_country_modifier = { modifier = anti_genoese_pact_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = apaturia_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = apellai_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = appanage_greater_autonomy days = 1 mode = replace }
+		add_country_modifier = { modifier = application_of_chinese_legal_practices_modifier days = 1 mode = replace }
+		ruler = { add_character_modifier = { modifier = ara_curtailing_the_union days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = ara_political_gathering days = 1 mode = replace } }
 		add_country_modifier = { modifier = architect_of_felicity_modifier days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = artillery_maestro days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = artist_enrollment_surge days = 1 mode = replace } }
@@ -64,6 +71,9 @@ etra_dummy_events.1 = {
 		capital = { add_location_modifier = { modifier = bavaria_internal_division days = 1 mode = replace } }
 		add_country_modifier = { modifier = beard_tax days = 1 mode = replace }
 		add_country_modifier = { modifier = ben_restored_nobles_rights days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = benefits_from_mining_discoveries_modifier days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = bengal_cotton_base days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = bilbao_iron_base days = 1 mode = replace } }
 		add_country_modifier = { modifier = blue_stockings_society days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = boh_hussite_king days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = bolstering_hormuz_island days = 1 mode = replace } }
@@ -76,6 +86,7 @@ etra_dummy_events.1 = {
 		add_country_modifier = { modifier = brilliant_diplomacy days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = bul_conqueror_of_constantinople days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = bul_patron_of_bulgarias_revival days = 1 mode = replace } }
+		ruler = { add_character_modifier = { modifier = bul_unhappy_marriage days = 1 mode = replace } }
 		add_country_modifier = { modifier = bustling_trade_hub days = 1 mode = replace }
 		add_country_modifier = { modifier = by_grace_of_national_assembly days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = byz_born_in_the_purple_modifier days = 1 mode = replace } }
@@ -88,12 +99,17 @@ etra_dummy_events.1 = {
 		ruler = { add_character_modifier = { modifier = BYZ_out_of_monarchs_favor days = 1 mode = replace } }
 		add_country_modifier = { modifier = BYZ_underhanded_techniques days = 1 mode = replace }
 		add_country_modifier = { modifier = BYZ_violated_agreement days = 1 mode = replace }
+		add_country_modifier = { modifier = calicut_trade_rights days = 1 mode = replace }
+		add_country_modifier = { modifier = cape_route_established days = 1 mode = replace }
+		add_country_modifier = { modifier = cape_route_pioneer days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = cardinal_richelieu_proficiency days = 1 mode = replace } }
 		add_country_modifier = { modifier = carneia_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = cas_azpilicuetas_theory days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = cas_catalan_crackdown days = 1 mode = replace } }
 		add_country_modifier = { modifier = cas_converted_behetrias days = 1 mode = replace }
 		add_country_modifier = { modifier = cas_herreras_innovation days = 1 mode = replace }
 		add_country_modifier = { modifier = cas_magellan_expedition days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = cas_naples_crackdown days = 1 mode = replace } }
 		add_country_modifier = { modifier = cas_rights_of_behetrias days = 1 mode = replace }
 		add_country_modifier = { modifier = cas_spanish_dollar days = 1 mode = replace }
 		add_country_modifier = { modifier = cas_spanish_dollar_not_adopted days = 1 mode = replace }
@@ -202,6 +218,7 @@ etra_dummy_events.1 = {
 		add_country_modifier = { modifier = cotswold_olimpick_games days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = cotton_gin days = 1 mode = replace } }
 		add_country_modifier = { modifier = courting_dervishes_modifier days = 1 mode = replace }
+		add_country_modifier = { modifier = crusade_victor days = 1 mode = replace }
 		add_country_modifier = { modifier = curtailed_ambitions days = 1 mode = replace }
 		add_country_modifier = { modifier = cuspinian_diplomacy days = 1 mode = replace }
 		add_country_modifier = { modifier = cuspinian_educator days = 1 mode = replace }
@@ -234,7 +251,10 @@ etra_dummy_events.1 = {
 		add_country_modifier = { modifier = dlh_slaves_in_cabinet days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = dlh_the_mad_sultan days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = drunkard days = 1 mode = replace } }
+		add_country_modifier = { modifier = east_africa_trade_dominance days = 1 mode = replace }
+		add_country_modifier = { modifier = east_india_intelligence days = 1 mode = replace }
 		add_country_modifier = { modifier = efficient_customs_dues_modifier days = 1 mode = replace }
+		add_country_modifier = { modifier = efficient_mining_expansion_plans_modifier days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = elevated_official_modifier days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = emperor_of_rome days = 1 mode = replace } }
 		add_country_modifier = { modifier = endorsed_simony_religion days = 1 mode = replace }
@@ -242,6 +262,7 @@ etra_dummy_events.1 = {
 		add_country_modifier = { modifier = eng_gordon_riots days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = eng_paved_with_gold_actually days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = eng_paved_with_gold_rumor days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = england_wool_base days = 1 mode = replace } }
 		add_country_modifier = { modifier = eth_mil_aid_from_portugal days = 1 mode = replace }
 		add_country_modifier = { modifier = eth_reduced_clergy_power days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = eth_writing_book days = 1 mode = replace } }
@@ -258,11 +279,14 @@ etra_dummy_events.1 = {
 		add_country_modifier = { modifier = fine_cloth_exports_banned days = 1 mode = replace }
 		add_country_modifier = { modifier = fine_cloth_imports_banned days = 1 mode = replace }
 		add_country_modifier = { modifier = fine_tuned_diplomacy days = 1 mode = replace }
+		add_country_modifier = { modifier = first_circumnavigation days = 1 mode = replace }
 		add_country_modifier = { modifier = fiscal_responsibility days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = flanders_fine_cloth_base days = 1 mode = replace } }
 		add_country_modifier = { modifier = flo_economic_downturn days = 1 mode = replace }
 		add_country_modifier = { modifier = flo_harsh_economic_policies days = 1 mode = replace }
 		add_country_modifier = { modifier = flo_lack_of_financial_credibility days = 1 mode = replace }
 		add_country_modifier = { modifier = flo_medici_giraffe_renown days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = flo_societas_alum_mine days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = fontainebleau_hunting_lodge days = 1 mode = replace } }
 		add_country_modifier = { modifier = foreign_coinage_ban days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = forlorn days = 1 mode = replace } }
@@ -431,13 +455,21 @@ etra_dummy_events.1 = {
 		capital = { add_location_modifier = { modifier = gazette_subscription_surge days = 1 mode = replace } }
 		add_country_modifier = { modifier = geheimer_konferenz days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = geo_centralization_efforts_modifier days = 1 mode = replace } }
+		ruler = { add_character_modifier = { modifier = ghazi_warrior days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = giants_of_borili days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = golconda_base days = 1 mode = replace } }
+		add_country_modifier = { modifier = gold_coast_feitoria days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = golden_age_florence_adm_modifier days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = golden_age_florence_balanced_modifier days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = golden_age_florence_dip_modifier days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = golden_age_florence_mil_modifier days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = good_omen_modifier days = 1 mode = replace } }
+		ruler = { add_character_modifier = { modifier = gra_a_general_too_powerful days = 1 mode = replace } }
+		ruler = { add_character_modifier = { modifier = gra_a_rising_star days = 1 mode = replace } }
+		ruler = { add_character_modifier = { modifier = gra_a_wordly_general days = 1 mode = replace } }
+		ruler = { add_character_modifier = { modifier = gra_exiled_threat days = 1 mode = replace } }
+		ruler = { add_character_modifier = { modifier = gra_prominent_leader days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = granada_pottery_base days = 1 mode = replace } }
 		add_country_modifier = { modifier = grand_remonstrance_compromise days = 1 mode = replace }
 		add_country_modifier = { modifier = grand_remonstrance_refused days = 1 mode = replace }
 		add_country_modifier = { modifier = grand_vizier_hegemony days = 1 mode = replace }
@@ -450,9 +482,12 @@ etra_dummy_events.1 = {
 		ruler = { add_character_modifier = { modifier = guesclin_constable_of_france days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = guesclin_eagle_of_brittany days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = guesclin_fabian_strats days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = gujarat_cotton_base days = 1 mode = replace } }
 		add_country_modifier = { modifier = gymnopaedia_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = hab_recatholicization days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = habsburg_capital days = 1 mode = replace } }
+		add_country_modifier = { modifier = hajj_pious_return days = 1 mode = replace }
+		ruler = { add_character_modifier = { modifier = hajji_pilgrim days = 1 mode = replace } }
 		add_country_modifier = { modifier = halieia_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = heavily_restricted_gin_production days = 1 mode = replace }
 		add_country_modifier = { modifier = heraclean_games_modifier days = 1 mode = replace }
@@ -462,6 +497,12 @@ etra_dummy_events.1 = {
 		capital = { add_location_modifier = { modifier = huancavelica_base days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = hun_city_league_obligation days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = hun_city_leagues_protected days = 1 mode = replace } }
+		add_country_modifier = { modifier = iberian_culture_christian_physicians days = 1 mode = replace }
+		capital.province = { add_province_modifier = { modifier = iberian_culture_fishing_brotherhood days = 1 mode = replace } }
+		add_country_modifier = { modifier = iberian_culture_mudejar_physicians days = 1 mode = replace }
+		add_country_modifier = { modifier = iberian_culture_songs_of_the_reconquista_battle days = 1 mode = replace }
+		add_country_modifier = { modifier = iberian_culture_songs_of_the_reconquista_recruitment days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = iberian_culture_whitewashed_houses days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = ibn_khaldun_mourning days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = idrija_base days = 1 mode = replace } }
 		add_country_modifier = { modifier = illiterate_bureaucracy days = 1 mode = replace }
@@ -529,7 +570,9 @@ etra_dummy_events.1 = {
 		ruler = { add_character_modifier = { modifier = is_lbv_heinrich_xiv_wittelsbach days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = is_sun_king_prestige_rule days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = is_sun_king_stability_rule days = 1 mode = replace } }
+		ruler = { add_character_modifier = { modifier = is_tim_timur days = 1 mode = replace } }
 		add_country_modifier = { modifier = italian_merchant_taxes_modifier days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = iw_fortify_key_location_modifier days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = jacques_coeur_master_of_mint days = 1 mode = replace } }
 		add_country_modifier = { modifier = janissary_custodianship days = 1 mode = replace }
 		add_country_modifier = { modifier = jap_board_of_retainers days = 1 mode = replace }
@@ -574,6 +617,7 @@ etra_dummy_events.1 = {
 		ruler = { add_character_modifier = { modifier = jean_bureau_master_gunner days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = jenny_spinner_riots days = 1 mode = replace } }
 		add_country_modifier = { modifier = jerusalem_resurgent_modifier days = 1 mode = replace }
+		add_country_modifier = { modifier = jihad_victor days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = kalita days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = kett_rebellion days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = kie_crown_controlled_metropolitan days = 1 mode = replace } }
@@ -583,6 +627,7 @@ etra_dummy_events.1 = {
 		add_country_modifier = { modifier = kni_smyrniote_crusade days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = kni_tripoli_fortified days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = kni_tripoli_harbor days = 1 mode = replace } }
+		add_country_modifier = { modifier = kongo_diplomatic_contact days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = kor_ambitious_heir days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = kor_cotton_seed days = 1 mode = replace } }
 		add_country_modifier = { modifier = kor_diplomatic_issues days = 1 mode = replace }
@@ -619,7 +664,9 @@ etra_dummy_events.1 = {
 		capital = { add_location_modifier = { modifier = lat_restoration_of_the_constantinople_patriarchate days = 1 mode = replace } }
 		add_country_modifier = { modifier = lat_strike_the_beyliks days = 1 mode = replace }
 		add_country_modifier = { modifier = lat_support_from_the_papacy days = 1 mode = replace }
+		ruler = { add_character_modifier = { modifier = leading_hajj_caravan days = 1 mode = replace } }
 		add_country_modifier = { modifier = legacy_of_alexis_modifier days = 1 mode = replace }
+		add_country_modifier = { modifier = lessors_from_the_port_of_martaban_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = limited_indulgences_religion days = 1 mode = replace }
 		add_country_modifier = { modifier = liquor_imports_banned days = 1 mode = replace }
 		add_country_modifier = { modifier = lit_conversion_efforts_modifier days = 1 mode = replace }
@@ -631,6 +678,8 @@ etra_dummy_events.1 = {
 		capital = { add_location_modifier = { modifier = louvre_fortress days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = louvre_palace_renovations days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = loyal_mamluks_in_high_positions days = 1 mode = replace } }
+		add_country_modifier = { modifier = luc_expansion_of_borders days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = luc_fine_cloth_productions days = 1 mode = replace } }
 		add_country_modifier = { modifier = lykaia_modifier days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = magnet_for_scholars days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = mai_and_strategist_modifier days = 1 mode = replace } }
@@ -643,13 +692,16 @@ etra_dummy_events.1 = {
 		ruler = { add_character_modifier = { modifier = maj_works_of_faith_modifier days = 1 mode = replace } }
 		add_country_modifier = { modifier = mal_power_to_the_council days = 1 mode = replace }
 		add_country_modifier = { modifier = mal_searching_lost_expedition days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = malaga_sweet_wine_base days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = mali_gold_mines_base days = 1 mode = replace } }
+		add_country_modifier = { modifier = malindi_alliance days = 1 mode = replace }
 		add_country_modifier = { modifier = mam_bedoin_warfare days = 1 mode = replace }
 		add_country_modifier = { modifier = mam_bedoin_warfare_severe days = 1 mode = replace }
 		add_country_modifier = { modifier = mam_division_of_egypt_modifier days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = mam_granary_of_the_mediterranean days = 1 mode = replace } }
 		add_country_modifier = { modifier = mam_political_instability_modifier days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = mamluk_commander days = 1 mode = replace } }
+		add_country_modifier = { modifier = manila_galleon_route days = 1 mode = replace }
 		add_country_modifier = { modifier = maps_of_piri_reis_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = matters_of_the_burghers_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = matters_of_the_crown_modifier days = 1 mode = replace }
@@ -664,11 +716,26 @@ etra_dummy_events.1 = {
 		add_country_modifier = { modifier = mexica_period_of_expansion_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = mexica_period_of_passive_growth_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = mexica_period_of_stability_modifier days = 1 mode = replace }
+		add_country_modifier = { modifier = mfa_elevation_modifier days = 1 mode = replace }
+		add_country_modifier = { modifier = mfa_honored_claim days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = milan_weaponry_base days = 1 mode = replace } }
 		add_country_modifier = { modifier = military_influencer days = 1 mode = replace }
-		add_country_modifier = { modifier = mines_of_tzantzakon_modifier days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = mines_of_tzantzakon_modifier days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = mining_rush days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = mint_of_elentir_modifier days = 1 mode = replace } }
 		add_country_modifier = { modifier = minting_of_the_franc days = 1 mode = replace }
+		add_country_modifier = { modifier = mll_burghers_assisted_rebuilding_trade_influence days = 1 mode = replace }
+		add_country_modifier = { modifier = mll_court_rebuilding_trade_influence days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = mll_curry_favor_with_montpellier_nobles days = 1 mode = replace } }
+		add_country_modifier = { modifier = mll_divert_resources_from_the_crown days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = mll_expansion_of_coastal_fortifications days = 1 mode = replace } }
+		add_country_modifier = { modifier = mll_levy_new_crown_tax days = 1 mode = replace }
+		add_country_modifier = { modifier = mll_rejected_rebuilding_trade_influence days = 1 mode = replace }
+		add_country_modifier = { modifier = mll_rely_on_the_nobility days = 1 mode = replace }
+		add_country_modifier = { modifier = mll_viceroyalty_focus_on_the_balearics days = 1 mode = replace }
+		add_country_modifier = { modifier = mll_viceroyalty_focus_on_the_mediterranean days = 1 mode = replace }
+		add_country_modifier = { modifier = mll_viceroyalty_rejected days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = mll_walls_of_alcudia days = 1 mode = replace } }
 		add_country_modifier = { modifier = mlo_french_governance days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = MLO_library_arts days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = MLO_library_research days = 1 mode = replace } }
@@ -680,6 +747,9 @@ etra_dummy_events.1 = {
 		ruler = { add_character_modifier = { modifier = mongol_intolerance days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = monomachia days = 1 mode = replace } }
 		add_country_modifier = { modifier = mor_andalucian_moors days = 1 mode = replace }
+		add_country_modifier = { modifier = mor_granadan_submission_modifier days = 1 mode = replace }
+		add_country_modifier = { modifier = mozambique_trading_rights days = 1 mode = replace }
+		add_country_modifier = { modifier = muslim_hajj days = 1 mode = replace }
 		add_country_modifier = { modifier = nap_donation_of_contantine_exposed days = 1 mode = replace }
 		add_country_modifier = { modifier = nap_exposed_papacy days = 1 mode = replace }
 		add_country_modifier = { modifier = nap_favor_monarchy days = 1 mode = replace }
@@ -690,6 +760,22 @@ etra_dummy_events.1 = {
 		capital = { add_location_modifier = { modifier = nap_state_of_the_presidi days = 1 mode = replace } }
 		add_country_modifier = { modifier = nap_struggle_for_independence days = 1 mode = replace }
 		add_country_modifier = { modifier = national_assembly_opposed days = 1 mode = replace }
+		add_country_modifier = { modifier = nav_abandoned_claims_to_french_throne days = 1 mode = replace }
+		add_country_modifier = { modifier = nav_allowed_feud_clashes days = 1 mode = replace }
+		add_country_modifier = { modifier = nav_clamp_down_on_family_clashes days = 1 mode = replace }
+		add_country_modifier = { modifier = nav_contacts_in_the_french_court days = 1 mode = replace }
+		add_country_modifier = { modifier = nav_early_family_feuds days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = nav_encouraged_anarchy days = 1 mode = replace } }
+		add_country_modifier = { modifier = nav_equal_administration_of_territories days = 1 mode = replace }
+		add_country_modifier = { modifier = nav_focus_on_french_holdings days = 1 mode = replace }
+		add_country_modifier = { modifier = nav_focus_on_navarre days = 1 mode = replace }
+		add_country_modifier = { modifier = nav_fra_marcel_military_support days = 1 mode = replace }
+		add_country_modifier = { modifier = nav_fra_marcel_siphoning_french_treasury days = 1 mode = replace }
+		add_country_modifier = { modifier = nav_haro_family_displeased days = 1 mode = replace }
+		add_country_modifier = { modifier = nav_haro_family_pleased days = 1 mode = replace }
+		add_country_modifier = { modifier = nav_siphoning_french_treasury_income days = 1 mode = replace }
+		ruler = { add_character_modifier = { modifier = nav_the_ambitions_of_charles_ii days = 1 mode = replace } }
+		add_country_modifier = { modifier = nav_towards_a_new_future days = 1 mode = replace }
 		add_country_modifier = { modifier = necker_reforms days = 1 mode = replace }
 		add_country_modifier = { modifier = ned_bank_crisis days = 1 mode = replace }
 		add_country_modifier = { modifier = ned_secured_baltic_grain days = 1 mode = replace }
@@ -721,8 +807,8 @@ etra_dummy_events.1 = {
 		add_country_modifier = { modifier = nov_reliance_on_other_currencies days = 1 mode = replace }
 		add_country_modifier = { modifier = nov_study_of_gunpowder days = 1 mode = replace }
 		add_country_modifier = { modifier = nov_ushkuiniks_dissolved days = 1 mode = replace }
-		add_country_modifier = { modifier = obstructing_industrialization days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = office_of_new_converts days = 1 mode = replace } }
+		ruler = { add_character_modifier = { modifier = on_grand_embassy days = 1 mode = replace } }
 		add_country_modifier = { modifier = open_trade_markets_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = opposed_parliament days = 1 mode = replace }
 		add_country_modifier = { modifier = orbans_bombard_modifier days = 1 mode = replace }
@@ -754,9 +840,13 @@ etra_dummy_events.1 = {
 		add_country_modifier = { modifier = parliament_influenced days = 1 mode = replace }
 		add_country_modifier = { modifier = period_of_instability_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = philosophical_transactions days = 1 mode = replace }
+		ruler = { add_character_modifier = { modifier = pilgrim_ruler days = 1 mode = replace } }
 		add_country_modifier = { modifier = pilgrimage_of_grace_rebellion days = 1 mode = replace }
 		add_country_modifier = { modifier = piotrokow_wislica_statutes_impact_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = pirate_shipwrights_modifier days = 1 mode = replace }
+		add_country_modifier = { modifier = pis_condottieri_contracts days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = pis_gem_of_sardinia days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = pis_salted_the_soil days = 1 mode = replace } }
 		add_country_modifier = { modifier = plc_capital_change_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = plc_diplomatic_efforts_to_unify_churches days = 1 mode = replace }
 		add_country_modifier = { modifier = plc_kurland_colonial_ambitions days = 1 mode = replace }
@@ -766,13 +856,21 @@ etra_dummy_events.1 = {
 		capital = { add_location_modifier = { modifier = plc_start_of_a_navy days = 1 mode = replace } }
 		add_country_modifier = { modifier = plc_zaluski_library_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = pol_blocked_from_marriage_betrothal days = 1 mode = replace }
-		add_country_modifier = { modifier = pol_cracovian_salt_mines days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = pol_cracovian_salt_mines days = 1 mode = replace } }
+		add_country_modifier = { modifier = pol_enlightenment_reforms_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = pol_excellent_noble_education days = 1 mode = replace }
 		add_country_modifier = { modifier = pol_honored_agreement days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = pol_krakow_university_modifier days = 1 mode = replace } }
+		add_country_modifier = { modifier = pol_may_constitution_modifier days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = pol_paragon_of_chivalric_values_modifier days = 1 mode = replace } }
 		add_country_modifier = { modifier = pol_prosperity_works_modifier days = 1 mode = replace }
+		add_country_modifier = { modifier = pol_saxon_administration_modifier days = 1 mode = replace }
+		add_country_modifier = { modifier = pol_sobieski_crown_authority_modifier days = 1 mode = replace }
+		add_country_modifier = { modifier = POR_brazilian_gold_rush days = 1 mode = replace }
 		add_country_modifier = { modifier = por_castro_family_influences days = 1 mode = replace }
+		add_country_modifier = { modifier = POR_discourage_brazilian_slavery days = 1 mode = replace }
+		ruler = { add_character_modifier = { modifier = POR_emerald_hunter days = 1 mode = replace } }
+		add_country_modifier = { modifier = POR_encourage_brazilian_slavery days = 1 mode = replace }
 		add_country_modifier = { modifier = por_esmeraldo_do_situ_orbis_modifier days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = por_estudo_geral days = 1 mode = replace } }
 		add_country_modifier = { modifier = por_focusing_on_own_buildings days = 1 mode = replace }
@@ -782,7 +880,9 @@ etra_dummy_events.1 = {
 		capital = { add_location_modifier = { modifier = por_patronage_of_navigator_location days = 1 mode = replace } }
 		add_country_modifier = { modifier = por_printing_ordinances_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = por_refused_ordinances days = 1 mode = replace }
+		ruler = { add_character_modifier = { modifier = POR_restorer days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = por_wool_town days = 1 mode = replace } }
+		add_country_modifier = { modifier = portuguese_african_network days = 1 mode = replace }
 		add_country_modifier = { modifier = posolsky_prikaz_excelling days = 1 mode = replace }
 		add_country_modifier = { modifier = potato_varieties_introduced days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = potosi_base days = 1 mode = replace } }
@@ -790,6 +890,14 @@ etra_dummy_events.1 = {
 		capital = { add_location_modifier = { modifier = preserved_vijayanagar days = 1 mode = replace } }
 		add_country_modifier = { modifier = printing_boom days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = privileges_revoked days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = productive_alum_workings days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = productive_coal_seam days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = productive_gem_pit days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = productive_marble_quarry days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = productive_mercury_mine days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = productive_salt_mine days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = productive_saltpeter_workings days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = productive_stone_quarry days = 1 mode = replace } }
 		add_country_modifier = { modifier = prolific_architects_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = promoted_hesychastic_influences_modifier days = 1 mode = replace }
 		capital.province = { add_province_modifier = { modifier = PRU_crime_ridden days = 1 mode = replace } }
@@ -826,12 +934,20 @@ etra_dummy_events.1 = {
 		capital = { add_location_modifier = { modifier = repopulation_of_anatolia_modifier days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = restricted_to_teaching days = 1 mode = replace } }
 		add_country_modifier = { modifier = restructuring days = 1 mode = replace }
+		ruler = { add_character_modifier = { modifier = returned_from_grand_tour days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = rich_copper_lode days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = rich_gold_strike days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = rich_iron_seam days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = rich_lead_seam days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = rich_silver_vein days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = rich_tin_lode days = 1 mode = replace } }
 		add_country_modifier = { modifier = rise_of_timur_impact days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = roman_garisson days = 1 mode = replace } }
 		add_country_modifier = { modifier = rome_lost_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = rome_reborn days = 1 mode = replace }
 		add_country_modifier = { modifier = rome_reclaimed_modifier days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = royal_dowry_modifier days = 1 mode = replace } }
+		ruler = { add_character_modifier = { modifier = royal_mistress days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = ruble days = 1 mode = replace } }
 		add_country_modifier = { modifier = rus_decembrist_movement days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = sahara_salt_mines_base days = 1 mode = replace } }
@@ -880,6 +996,7 @@ etra_dummy_events.1 = {
 		add_country_modifier = { modifier = sco_summoning_of_parliament days = 1 mode = replace }
 		add_country_modifier = { modifier = sco_traditional_warfare_preferred days = 1 mode = replace }
 		add_country_modifier = { modifier = seal_of_hansa_modifier days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = seat_of_governance_modifier days = 1 mode = replace } }
 		add_country_modifier = { modifier = ser_burgher_borderlands_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = ser_clergy_borderlands_modifier days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = ser_defenses_neglected days = 1 mode = replace } }
@@ -892,6 +1009,8 @@ etra_dummy_events.1 = {
 		capital = { add_location_modifier = { modifier = shoring_up_defenses days = 1 mode = replace } }
 		add_country_modifier = { modifier = sicily_in_safe_hands days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = sicily_sulfur_mines days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = sie_golden_age_of_siena days = 1 mode = replace } }
+		ruler = { add_character_modifier = { modifier = sie_machiavellian_thinker days = 1 mode = replace } }
 		add_country_modifier = { modifier = siege_artillery_engineer days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = sikar_copper_mines_base days = 1 mode = replace } }
 		add_country_modifier = { modifier = silver_based_coinage days = 1 mode = replace }
@@ -901,6 +1020,7 @@ etra_dummy_events.1 = {
 		capital = { add_location_modifier = { modifier = skane_herring_market days = 1 mode = replace } }
 		add_country_modifier = { modifier = slash_and_burn_foresting days = 1 mode = replace }
 		add_country_modifier = { modifier = south_sea_bubble days = 1 mode = replace }
+		add_country_modifier = { modifier = southern_return_route days = 1 mode = replace }
 		add_country_modifier = { modifier = spa_castrato_of_ensenada days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = spa_efficient_market_system days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = spa_implemented_nueva_planta days = 1 mode = replace } }
@@ -918,6 +1038,16 @@ etra_dummy_events.1 = {
 		add_country_modifier = { modifier = stringent_fasting_and_prayer days = 1 mode = replace }
 		add_country_modifier = { modifier = sultanate_of_women days = 1 mode = replace }
 		add_country_modifier = { modifier = suppressed_hesychastic_influences_modifier days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = surveyed_amber_coast days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = surveyed_dye_coast days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = surveyed_fishing_grounds days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = surveyed_lumber_coast days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = surveyed_pearl_beds days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = surveyed_reef_passage days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = surveyed_safe_harbour days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = surveyed_salt_pans days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = surveyed_smugglers_cove days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = surveyed_vineyard_coast days = 1 mode = replace } }
 		add_country_modifier = { modifier = tax_tobacco days = 1 mode = replace }
 		add_country_modifier = { modifier = tea_imports_banned days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = tempest_engineer days = 1 mode = replace } }
@@ -941,19 +1071,27 @@ etra_dummy_events.1 = {
 		ruler = { add_character_modifier = { modifier = the_queens_chief_minister days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = the_sun_king_bonus days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = theatrical_monopoly_granted days = 1 mode = replace } }
+		add_country_modifier = { modifier = thorough_survey days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = tim_empress_of_the_people days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = tim_reincarnation_of_allah days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = tin_mining_reduced days = 1 mode = replace } }
+		add_country_modifier = { modifier = tle_support_of_the_tribes days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = tle_wehran_privileges days = 1 mode = replace } }
+		capital.province = { add_province_modifier = { modifier = tle_zayyanid_tribe_support days = 1 mode = replace } }
 		add_country_modifier = { modifier = tobacco_imports_banned days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = toledo_weaponry_base days = 1 mode = replace } }
 		add_country_modifier = { modifier = tolerated_simony_religion days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = tonnage_and_poundage_denied days = 1 mode = replace } }
+		ruler = { add_character_modifier = { modifier = took_the_cross days = 1 mode = replace } }
 		add_country_modifier = { modifier = trading_in_firearms_iro days = 1 mode = replace }
 		add_country_modifier = { modifier = trusting_old_guard days = 1 mode = replace }
+		add_country_modifier = { modifier = tun_hafsid_caliphate_spending days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = tur_active_firman_modifier days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = tur_public_cats days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = tur_skanderbeg_modifier days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = turda_salt_mines_base days = 1 mode = replace } }
 		add_country_modifier = { modifier = turgots_economic_reforms days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = tuscany_fine_cloth_base days = 1 mode = replace } }
 		add_country_modifier = { modifier = ubv_philipp_apian_map days = 1 mode = replace }
 		add_country_modifier = { modifier = unattended_crops days = 1 mode = replace }
 		add_country_modifier = { modifier = unlimited_sale_indulgences_religion days = 1 mode = replace }
@@ -964,17 +1102,19 @@ etra_dummy_events.1 = {
 		add_country_modifier = { modifier = ven_mare_nostrum days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = ven_murano_glass_industry days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = ven_reforms_of_lazzaretto_vecchio days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = venice_glass_base days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = vexvec_gallery_mouth days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = vexvec_the_river_gate days = 1 mode = replace } }
 		capital = { add_location_modifier = { modifier = vexvec_the_wellspring days = 1 mode = replace } }
+		capital = { add_location_modifier = { modifier = vignoso_garrison_modifier days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = vij_arirayavibhada days = 1 mode = replace } }
 		add_country_modifier = { modifier = vij_astadiggajas_modifier days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = vij_bukka_raya_reign days = 1 mode = replace } }
 		ruler = { add_character_modifier = { modifier = vij_curtailed_tamil_rebels days = 1 mode = replace } }
 		add_country_modifier = { modifier = viziernomics_modifier days = 1 mode = replace }
 		capital = { add_location_modifier = { modifier = walls_of_vienna days = 1 mode = replace } }
-		add_country_modifier = { modifier = war_against_verona_modifier days = 1 mode = replace }
 		add_country_modifier = { modifier = war_at_court days = 1 mode = replace }
+		add_country_modifier = { modifier = western_ocean_pioneer days = 1 mode = replace }
 		add_country_modifier = { modifier = wheat_exports_banned days = 1 mode = replace }
 		add_country_modifier = { modifier = wine_imports_banned days = 1 mode = replace }
 		ruler = { add_character_modifier = { modifier = witch_doctor days = 1 mode = replace } }
@@ -982,6 +1122,7 @@ etra_dummy_events.1 = {
 		ruler = { add_character_modifier = { modifier = wonder_translator days = 1 mode = replace } }
 		add_country_modifier = { modifier = wool_imports_banned days = 1 mode = replace }
 		add_country_modifier = { modifier = working_from_within days = 1 mode = replace }
+		capital = { add_location_modifier = { modifier = yorkshire_cloth_base days = 1 mode = replace } }
 		add_country_modifier = { modifier = yua_dictator_powers days = 1 mode = replace }
 		add_country_modifier = { modifier = yua_hostile_court days = 1 mode = replace }
 		add_country_modifier = { modifier = yua_purge_of_han_bureaucrats days = 1 mode = replace }
