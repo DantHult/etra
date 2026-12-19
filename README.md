@@ -31,14 +31,6 @@ Requires Europa Universalis V, version **1.4.9**.
 
 The mod replaces the base game's map and setup, so it is not compatible with other map or setup mods.
 
-## Repository layout
-
-| Folder | Contents |
-| --- | --- |
-| `.metadata/` | Mod descriptor (`metadata.json`): name, version, supported game version |
-| `in_game/` | Game content: common scripts, events, map data, GUI, graphics, localization |
-| `main_menu/` | Content loaded before the game starts: setup for the 1337 start, coats of arms, flags, game concepts |
-| `loading_screen/` | Loading screen art |
 
 ## Changes
 
