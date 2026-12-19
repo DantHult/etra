@@ -3639,3 +3639,22 @@ coa_def_african_colonies_trigger = {
 		# }
 	# }
 # }
+
+
+# etra: stubs for base-game coat of arms triggers that the template lists still name.
+# Their real versions above are commented out because they point at Earth dynasties and
+# tags. Without these stubs the template lists fail to parse; with them the entries never match.
+coa_def_ARA_ensign_trigger = { always = no }
+coa_def_CAS_ensign_trigger = { always = no }
+coa_def_ENG_ensign_trigger = { always = no }
+coa_def_FRA_ensign_trigger = { always = no }
+coa_def_NAV_ensign_trigger = { always = no }
+coa_def_POR_ensign_trigger = { always = no }
+coa_def_SPA_ensign_trigger = { always = no }
+coa_def_aragon_dynasty_trigger = { always = no }
+coa_def_burgundy_dynasty_trigger = { always = no }
+coa_def_burgundy_portugal_trigger = { always = no }
+coa_def_capetian_semy_trigger = { always = no }
+coa_def_castile_dynasty_trigger = { always = no }
+coa_def_lara_dynasty_trigger = { always = no }
+coa_def_plantagenet_trigger = { always = no }

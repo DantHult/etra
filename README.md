@@ -22,7 +22,7 @@ The mod is an **alpha**. It is fully playable but still light on content. A side
 
 ## Installing
 
-Requires Europa Universalis V, version **1.4.9**.
+Requires Europa Universalis V, version **1.4.10**.
 
 1. Download or clone this repository.
 2. Put the `etra` folder in your EU5 mod folder:
