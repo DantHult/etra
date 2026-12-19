@@ -219,8 +219,6 @@ building_manager = {
 
    sand_pit = { tag = A03 level = 2 location = freehold5 }
    clay_pit = { tag = A03 level = 2 location = freehold5 }
-   tar_kiln = { tag = A03 level = 2 location = freehold5 }
-   tar_kiln = { tag = A03 level = 1 location = freehold3 }
    scriptorium = { tag = A03 level = 2 location = freehold5 }
    castle = { tag = A03 level = 1 location = freehold1 }
    sergeantry = { tag = A03 level = 1 location = freehold5 }
@@ -230,21 +228,16 @@ building_manager = {
    royal_court = { tag = A01 level = 1 location = eternalcity1 }
    sand_pit = { tag = A01 level = 1 location = eternalcity1 }
    clay_pit = { tag = A01 level = 1 location = eternalcity1 }
-   tar_kiln = { tag = A01 level = 1 location = eternalcity1 }
    the_amphitheatrum = { tag = A01 level = 1 location = eternalcity1 }
    scriptorium = { tag = A01 level = 3 location = eternalcity1 }
    tannery = { tag = A01 level = 2 location = eternalcity1 }
    market_warehouse = { tag = A01 level = 1 location = eternalcity1 }
    sand_pit = { tag = A04 level = 1 location = freehold10 }
    clay_pit = { tag = A04 level = 1 location = freehold10 }
-   tar_kiln = { tag = A04 level = 1 location = freehold10 }
    sand_pit = { tag = A13 level = 2 location = freehold50 }
    clay_pit = { tag = A13 level = 2 location = freehold50 }
-   tar_kiln = { tag = A13 level = 2 location = freehold50 }
    lumber_mill = { tag = A13 level = 1 location = freehold49 }
-   lumber_mill = { tag = A13 level = 1 location = freehold102 }
    lumber_mill = { tag = A01 level = 1 location = godhand25 }
-   lumber_mill = { tag = A01 level = 1 location = godhand71 }
    stone_quarry = { tag = A01 level = 2 location = godhand71 }
    stone_quarry = { tag = A23 level = 1 location = testprovince236 }
    university = { tag = A304 level = 1 location = aita58 }
@@ -309,20 +302,17 @@ building_manager = {
 	# Issarsiya frost capital. Same capital fields as etra370 and freehold5.
 	castle = { tag = A410 level = 1 location = etra2038 }
 	marketplace = { tag = A410 level = 1 location = etra2038 }
-	sergeantry = { tag = A410 level = 1 location = etra2038 }
 	issarsiya_diarchy_seat = { tag = A410 level = 1 location = etra2038 }
 
 	# Issarsiya fire seat. Castle only. levant_city already supplies the urban package.
 	castle = { tag = A410 level = 1 location = etra2205 }
 	issarsiya_diarchy_seat = { tag = A410 level = 1 location = etra2205 }
-	sergeantry = { tag = A410 level = 1 location = etra2205 }
 	
 	sergeantry = { tag = A413 level = 1 location = etra2107 }	
 	
 	
 	banking_office = { tag = A424 level = 1 location = etra2107 }
 	banking_office = { tag = A424 level = 1 location = etra1886 }
-	banking_office = { tag = A424 level = 1 location = etra1842 }
 	
 	
 	sergeantry = { tag = A331 level = 1 location = aita120 }

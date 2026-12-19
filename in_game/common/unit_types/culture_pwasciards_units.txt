@@ -21,7 +21,7 @@ a_pwasciards_marines = {
 		has_unlocked_unit_trigger = { type = a_pwasciards_marines }
 	}
 
-	upgrades_to = a_age_4_reformation_light_infantry
+	upgrades_to = a_arquebusiers
 
 	gfx_tags = { light_tag sword_tag }
 }
@@ -44,5 +44,5 @@ n_pwasciards_peninsula_galley = {
 		has_unlocked_unit_trigger = { type = n_pwasciards_peninsula_galley }
 	}
 
-	upgrades_to = n_age_3_discovery_galley
+	upgrades_to = n_war_galley
 }

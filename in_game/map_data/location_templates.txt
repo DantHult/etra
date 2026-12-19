@@ -1980,7 +1980,7 @@ etra_sea145 = { topography = inland_sea climate = mediterranean}
 etra220 = { topography = mountains vegetation = grasslands climate = continental religion = manyfold culture = wetsuweten_culture raw_material = legumes}
 etra195 = { topography = hills vegetation = grasslands climate = continental religion = manyfold culture = wetsuweten_culture raw_material = coal}
 etra199 = { topography = hills vegetation = grasslands climate = continental religion = manyfold culture = wetsuweten_culture raw_material = stone}
-etra201 = { topography = mountains vegetation = grasslands climate = continental raw_material = legumes}
+etra201 = { topography = mountains vegetation = grasslands climate = continental religion = manyfold culture = zilaanian_culture raw_material = legumes}
 etra2008 = { topography = hills vegetation = grasslands climate = continental religion = dreamtime_religion culture = barunggam_culture raw_material = wild_game}
 etra1042 = { topography = mountain_wasteland vegetation = forest climate = arctic}
 etra225 = { topography = hills vegetation = woods climate = subtropical religion = manyfold culture = wetsuweten_culture raw_material = stone}
@@ -2043,7 +2043,7 @@ etra193 = { topography = hills vegetation = grasslands climate = subtropical rel
 etra192 = { topography = hills vegetation = grasslands climate = subtropical religion = manyfold culture = wetsuweten_culture raw_material = lumber}
 etra181 = { topography = hills vegetation = grasslands climate = subtropical religion = manyfold culture = wetsuweten_culture raw_material = lumber}
 etra198 = { topography = hills vegetation = grasslands climate = continental religion = manyfold culture = wetsuweten_culture raw_material = livestock}
-etra200 = { topography = mountains vegetation = grasslands climate = continental raw_material = livestock}
+etra200 = { topography = mountains vegetation = grasslands climate = continental religion = manyfold culture = hyriovari_culture raw_material = livestock}
 etra2018 = { topography = hills vegetation = sparse climate = continental religion = dreamtime_religion culture = guwa_culture raw_material = clay}
 etra202 = { topography = hills vegetation = grasslands climate = continental religion = manyfold culture = wetsuweten_culture raw_material = stone}
 etra194 = { topography = hills vegetation = grasslands climate = continental religion = manyfold culture = wetsuweten_culture raw_material = silver}
@@ -3243,7 +3243,7 @@ etra1791 = { topography = hills vegetation = woods climate = oceanic religion = 
 etra1706 = { topography = hills vegetation = woods climate = oceanic religion = dreamtime_religion culture = wik_culture raw_material = salt}
 etra1713 = { topography = hills vegetation = grasslands climate = oceanic religion = dreamtime_religion culture = kaantju_culture raw_material = wheat}
 etra1734 = { topography = hills vegetation = grasslands climate = arid religion = dreamtime_religion culture = badtjala_culture raw_material = wheat}
-adune110 = { topography = flatland vegetation = grasslands climate = arid raw_material = wild_game}
+adune110 = { topography = flatland vegetation = grasslands climate = arid religion = tajjev_rites culture = takkev_culture raw_material = wild_game}
 etra1694 = { topography = flatland vegetation = grasslands climate = mediterranean religion = dreamtime_religion culture = ganggalida_culture raw_material = legumes natural_harbor_suitability = 0.00}
 etra1740 = { topography = flatland vegetation = grasslands climate = oceanic religion = dreamtime_religion culture = biripi_culture raw_material = fiber_crops natural_harbor_suitability = 0.00}
 etra1699 = { topography = flatland vegetation = grasslands climate = oceanic religion = dreamtime_religion culture = yadhaigana_culture raw_material = medicaments natural_harbor_suitability = 0.00}

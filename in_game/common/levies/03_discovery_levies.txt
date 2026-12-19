@@ -117,15 +117,15 @@ levy_a_late_longbowmen = {
 	unit = a_late_longbowmen
 }
 
-levy_a_late_gallowglass = {
-	size = levy_generic_infantry_size
+# levy_a_late_gallowglass = {
+	# size = levy_generic_infantry_size
 	
 	# allow = {
 		# unit_gallowglass_pop_trigger = yes
 	# }
 	
 	# unit = a_late_gallowglass
-}
+# }
 
 # levy_a_paik = {
 	# size = levy_generic_infantry_size

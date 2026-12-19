@@ -27,7 +27,7 @@ countries = {
 				godhand64 godhand65 godhand66 godhand67 godhand68 godhand69 godhand70 godhand71 godhand72 godhand73 godhand74
 				godhand75 godhand76 godhand77 godhand78 godhand79 godhand80 godhand81 godhand82 godhand83 godhand87 godhand88
 				godhand94 testprovince192 testprovince200 testprovince79 testprovince208 testprovince199 testprovince103
-				testprovince169 testprovince209 testprovince250
+				testprovince169 testprovince209
 			}
 
 			own_control_integrated = {
@@ -404,6 +404,9 @@ countries = {
 			
 			include = "eternalist_military_order"
 			include = "expl_western_aduna"
+			government = {
+				ruler = random
+			}
 			country_rank = rank_county
 			capital = aita71
 		}
@@ -8060,6 +8063,7 @@ countries = {
 			include = "expl_western_aduna"
 			include = "maithya_tribe_no_coast"
 			government = {
+				ruler = random
 				type = tribe
 				heir_selection = tribal_oldest_male
 			}
@@ -8072,6 +8076,7 @@ countries = {
 			include = "expl_western_aduna"
 			include = "maithya_tribe_no_coast"
 			government = {
+				ruler = random
 				type = tribe
 				heir_selection = tribal_oldest_male
 			}
@@ -8104,6 +8109,7 @@ countries = {
 
 
 			government = {
+				ruler = random
 				type = tribe
 				heir_selection = tribal_oldest_male
 			}
@@ -8116,6 +8122,7 @@ countries = {
 			include = "expl_western_aduna"
 			include = "maithya_tribe_no_coast"
 			government = {
+				ruler = random
 				type = tribe
 				heir_selection = tribal_oldest_male
 			}
@@ -8128,6 +8135,7 @@ countries = {
 			include = "expl_western_aduna"
 			include = "maithya_tribe_no_coast"
 			government = {
+				ruler = random
 				type = tribe
 				heir_selection = tribal_oldest_male
 			}
@@ -8140,6 +8148,7 @@ countries = {
 
 			capital = crelzerte
 			government = {
+				ruler = random
 				type = republic
 				heir_selection = bank_selection
 				reforms = {	banking_country }

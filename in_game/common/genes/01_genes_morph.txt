@@ -920,7 +920,7 @@ morph_genes = {
 						{ 1.0 1.0 }
 					}
 					blend_modes = {
-						normal = add
+						normal = replace
 					}
 					age = age_preset_child_features
 				}
