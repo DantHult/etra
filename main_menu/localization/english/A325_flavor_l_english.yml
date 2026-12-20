@@ -32,13 +32,13 @@
  flavor_A325.5.b: "Name neither. The anax is first. That is the lesson."
 
  flavor_A325.6.title: "The Phalanx in the Hills"
- flavor_A325.6.desc: "A drill-master from Ematis has written what every Foot Companion already knows and what every restorationist pretends not to: on the flat, the pike is a single animal. In hills and wood the files open, the hedge breaks, and the animal becomes men who can be killed one at a time.\n\nPhaetheon chose his ground. The men who spent the Host after him did not. [target_character.GetName] can treat this as scripture — refuse battles the terrain has already lost — or treat it as an insult to the drill. Quality is not a plan if you fight in the broken ground."
+ flavor_A325.6.desc: "A drill-master from Ematis has written what every Foot Companion already knows and what every restorationist pretends not to: on the flat, the pike is a single animal. In hills and wood the files open, the hedge breaks, and the animal becomes men who can be killed one at a time.\n\nPhaetheon chose his ground. The men who spent the Host after him did not. [target_character.GetName] can treat this as scripture—refuse battles the terrain has already lost—or treat it as an insult to the drill. Quality is not a plan if you fight in the broken ground."
  flavor_A325.6.a: "We fight where the pike can breathe. Nowhere else."
  flavor_A325.6.b: "The Host goes where the anax points. Ground is an excuse."
 
- flavor_A325.7.title: "A Fetter or a Province"
- flavor_A325.7.desc: "[target_country.GetName] sits on the old road into Hyriosia. Phaetheon would have put a garrison in the gate, taken tribute and troops, and left the duchy to hate its neighbors more than it hated him. Annexation would have meant occupying people who despise us: levies that never come home, a Host spent on streets that will never love a hawk.\n\n[target_character.GetName] is being asked, as if it were a new question, whether Naiha wants a Fetter or a province. One of those is hegemony. The other is a second sun, and we have already seen how those end."
- flavor_A325.7.a: "Restore the garrison. Tribute and troops. Not the map."
+ flavor_A325.7.title: "Hyriosia or the Wall"
+ flavor_A325.7.desc: "[target_country.GetName] sits on the old road into Hyriosia, close enough to take. Taking it would mean occupying people who despise us: levies that never come home, a Host spent on streets that will never love a hawk, and fewer pikes on the Wall the year the north comes down.\n\n[target_character.GetName] is being asked, as if it were a new question, whether Naiha wants a province or a Wall. One of those keeps us alive. The other is a second sun, and we have already seen how those end."
+ flavor_A325.7.a: "Let Hyriosia sneer. The Host stays on the Wall."
  flavor_A325.7.b: "Take the land. Spend the Host if we must."
  flavor_A325.7.b.tt: "Annexing Hyriosia will drain the Host: occupation is a levy we cannot refill."
 
@@ -53,23 +53,23 @@
  flavor_A325.9.b: "Give them a cut. The Host needs houses that will still ride."
 
  flavor_A325.10.title: "Brother Against Brother"
- flavor_A325.10.desc: "The Kin-Slaying is not a story we tell about other people. [target_character.GetName] wants a second sun: Hyriosia under the banner, the Fetters melted into provinces, the Host spent on purpose because glory is a kind of arithmetic he prefers. [target_character_2.GetName] wants the Wall, the garrisons, the subsidies, a kingdom that can still field a pike in twenty years.\n\nThey will not share [target_character_3.GetName]'s tomb. One of them will keep the keys. The other will be an example. We are the heirs of Companions who carved a hegemony the day a king died. This is not a new crime. It is the family business."
+ flavor_A325.10.desc: "The Kin-Slaying is not a story we tell about other people. [target_character.GetName] wants a second sun: Hyriosia under the banner, its duchies made provinces, the Host spent on purpose because glory is a kind of arithmetic he prefers. [target_character_2.GetName] wants the Wall, the subsidies, a kingdom that can still field a pike in twenty years.\n\nThey will not share [target_character_3.GetName]'s tomb. One of them will keep the keys. The other will be an example. We are the heirs of Companions who carved a hegemony the day a king died. This is not a new crime. It is the family business."
  flavor_A325.10.a: "The restorationist. Damn the casualty list."
  flavor_A325.10.b: "The accommodationist. Keep the Host. Keep the Wall."
 
  flavor_A325.11.title: "Occupation of Hyriosia"
- flavor_A325.11.desc: "We have taken the land. The duchies are gone, or gone enough, and the streets that used to pay tribute now pay garrison. Hyriosia does not love hawks. Every Companion left to hold a gate is a Companion who will not refill the Host. [target_character.GetName] has bought a map at the price Phaetheon refused to pay.\n\nThis is what annexation costs. The south is permanently one winter away from revolting. The arithmetic does not change because we won."
+ flavor_A325.11.desc: "We have taken the land. The duchies are gone, or gone enough, and their streets now need our garrisons. Hyriosia does not love hawks. Every Companion left to hold a Hyriosian street is a Companion who will not refill the Host. [target_character.GetName] has bought a map at the price Phaetheon refused to pay.\n\nThis is what annexation costs. The south is permanently one winter away from revolting. The arithmetic does not change because we won."
  flavor_A325.11.a: "We will hold it. We will pay."
 
  flavor_A325.12.title: "A Second Sun"
- flavor_A325.12.desc: "The three gates are ours: [ShowLocationName('etra74')], [ShowLocationName('etra24')], [ShowLocationName('etra35')]. The Fetters, or the start of something that is not Fetters. From here a Reunited Kingdom is no longer a commentary. It is a decision to spend the Host on purpose — to declare the Kin-Slaying's punishment served by the heirs of the people who last committed it.\n\n[target_character.GetName] can prepare that ride, knowing there will not be a third sun, or keep the garrisons and the Wall and call hegemony enough. Restoration is possible. Expensive victories are how we lose."
+ flavor_A325.12.desc: "The duchy seats are ours: [ShowLocationName('etra11')], [ShowLocationName('etra79')], [ShowLocationName('etra24')], [ShowLocationName('etra48')]. Hyriosia is held, if not loved. From here a Reunited Kingdom is no longer a commentary. It is a decision to spend the Host on purpose—to declare the Kin-Slaying's punishment served by the heirs of the people who last committed it.\n\n[target_character.GetName] can prepare that ride, knowing there will not be a third sun, or keep the Host on the Wall and call what we hold enough. Restoration is possible. Expensive victories are how we lose."
  flavor_A325.12.a: "Prepare the Host. If we ride, we ride once."
- flavor_A325.12.b: "Hold the gates. Hegemony is the lesson. Not the map."
+ flavor_A325.12.b: "Hold what we have. The Wall is the lesson. Not the map."
 
  STATIC_MODIFIER_NAME_a325_occupation_of_hyriosia: "Occupation of Hyriosia"
  STATIC_MODIFIER_DESC_a325_occupation_of_hyriosia: "Garrisons in a south that hates hawks. Every Companion left on a Hyriosian street is a Companion the Host will not see again."
  STATIC_MODIFIER_NAME_a325_pages_of_carcos: "Pages of Carcos"
- STATIC_MODIFIER_DESC_a325_pages_of_carcos: "Sons of Companion houses kept at court as pages — hostages with better manners, and a reminder that the anax is first."
+ STATIC_MODIFIER_DESC_a325_pages_of_carcos: "Sons of Companion houses kept at court as pages—hostages with better manners, and a reminder that the anax is first."
  STATIC_MODIFIER_NAME_a325_the_wall_kept: "The Wall Kept"
  STATIC_MODIFIER_DESC_a325_the_wall_kept: "The northern pass was held. Hyriosia may remain unimpressed. The Host knows what it did."
  STATIC_MODIFIER_NAME_a325_preparing_the_second_sun: "Preparing the Second Sun"

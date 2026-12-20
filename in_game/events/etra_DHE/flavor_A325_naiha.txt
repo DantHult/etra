@@ -36,12 +36,18 @@ flavor_A325.1 = {
 	option = {
 		name = flavor_A325.1.a
 		historical_option = yes
+		ai_chance = {
+			factor = 0.75
+		}
 		add_legitimacy = legitimacy_mild_bonus
 		add_prestige = prestige_weak_penalty
 	}
 
 	option = {
 		name = flavor_A325.1.b
+		ai_chance = {
+			factor = 0.25
+		}
 		add_prestige = prestige_weak_bonus
 	}
 }
@@ -63,6 +69,7 @@ flavor_A325.3 = {
 
 	trigger = {
 		tag = A325
+		exists = c:A354
 		at_war = no
 		any_neighbor_country = {
 			OR = {
@@ -101,12 +108,18 @@ flavor_A325.3 = {
 	option = {
 		name = flavor_A325.3.a
 		historical_option = yes
+		ai_chance = {
+			factor = 0.6
+		}
 		add_legitimacy = legitimacy_mild_bonus
 		add_prestige = prestige_weak_penalty
 	}
 
 	option = {
 		name = flavor_A325.3.b
+		ai_chance = {
+			factor = 0.4
+		}
 		add_prestige = prestige_mild_penalty
 	}
 }
@@ -129,6 +142,7 @@ flavor_A325.4 = {
 	trigger = {
 		tag = A325
 		exists = c:A354
+		exists = c:A330
 		any_neighbor_country = { tag = A354 }
 		owns = location:etra181
 	}
@@ -149,6 +163,9 @@ flavor_A325.4 = {
 	option = {
 		name = flavor_A325.4.a
 		historical_option = yes
+		ai_chance = {
+			factor = 0.75
+		}
 		scope:target_location = {
 			change_prosperity = prosperity_mild_penalty
 		}
@@ -165,6 +182,9 @@ flavor_A325.4 = {
 
 	option = {
 		name = flavor_A325.4.b
+		ai_chance = {
+			factor = 0.25
+		}
 		change_gold_effect = { scale = -2 }
 		add_legitimacy = legitimacy_mild_penalty
 		scope:target_location = {
@@ -209,6 +229,9 @@ flavor_A325.5 = {
 
 	option = {
 		name = flavor_A325.5.a
+		ai_chance = {
+			factor = 0.3
+		}
 		add_estate_satisfaction = { type = estate_type:nobles_estate value = estate_satisfaction_weak_penalty }
 		add_prestige = prestige_weak_bonus
 	}
@@ -216,6 +239,9 @@ flavor_A325.5 = {
 	option = {
 		name = flavor_A325.5.b
 		historical_option = yes
+		ai_chance = {
+			factor = 0.7
+		}
 		add_stability = stability_weak_penalty
 		add_estate_satisfaction = { type = estate_type:nobles_estate value = estate_satisfaction_weak_bonus }
 	}
@@ -254,11 +280,17 @@ flavor_A325.6 = {
 	option = {
 		name = flavor_A325.6.a
 		historical_option = yes
+		ai_chance = {
+			factor = 0.9
+		}
 		add_prestige = prestige_weak_penalty
 	}
 
 	option = {
 		name = flavor_A325.6.b
+		ai_chance = {
+			factor = 0.1
+		}
 		add_country_modifier = {
 			modifier = a325_broken_ground
 			years = 5
@@ -267,7 +299,7 @@ flavor_A325.6 = {
 	}
 }
 
-# 7. A fetter or a province
+# 7. Hyriosia or the Wall
 flavor_A325.7 = {
 	hide_portraits = yes
 	type = country_event
@@ -321,15 +353,17 @@ flavor_A325.7 = {
 	option = {
 		name = flavor_A325.7.a
 		historical_option = yes
-		add_casus_belli = {
-			target = scope:target_country
-			type = casus_belli:cb_subjugation
+		ai_chance = {
+			factor = 0.75
 		}
-		add_prestige = prestige_weak_bonus
+		add_legitimacy = legitimacy_mild_bonus # etra: was a subjugation CB (the Fetters, removed)
 	}
 
 	option = {
 		name = flavor_A325.7.b
+		ai_chance = {
+			factor = 0.25
+		}
 		add_casus_belli = {
 			target = scope:target_country
 			type = casus_belli:cb_annex
@@ -379,6 +413,9 @@ flavor_A325.8 = {
 	option = {
 		name = flavor_A325.8.a
 		historical_option = yes
+		ai_chance = {
+			factor = 0.6
+		}
 		add_country_modifier = {
 			modifier = a325_pages_of_carcos
 			years = 20
@@ -389,6 +426,9 @@ flavor_A325.8 = {
 
 	option = {
 		name = flavor_A325.8.b
+		ai_chance = {
+			factor = 0.4
+		}
 		add_estate_satisfaction = { type = estate_type:nobles_estate value = estate_satisfaction_weak_bonus }
 		add_prestige = prestige_weak_penalty
 	}
@@ -431,12 +471,18 @@ flavor_A325.9 = {
 	option = {
 		name = flavor_A325.9.a
 		historical_option = yes
+		ai_chance = {
+			factor = 0.7
+		}
 		add_estate_satisfaction = { type = estate_type:nobles_estate value = estate_satisfaction_weak_penalty }
 		change_gold_effect = { scale = 2 }
 	}
 
 	option = {
 		name = flavor_A325.9.b
+		ai_chance = {
+			factor = 0.3
+		}
 		add_estate_satisfaction = { type = estate_type:nobles_estate value = estate_satisfaction_mild_bonus }
 		change_gold_effect = { scale = -2 }
 	}
@@ -479,6 +525,9 @@ flavor_A325.10 = {
 
 	option = {
 		name = flavor_A325.10.a
+		ai_chance = {
+			factor = 0.8
+		}
 		kill_character = {
 			target = character:A325_menesthion
 			reason = execution
@@ -491,6 +540,9 @@ flavor_A325.10 = {
 	option = {
 		name = flavor_A325.10.b
 		historical_option = yes
+		ai_chance = {
+			factor = 0.2
+		}
 		kill_character = {
 			target = character:A325_alkaion
 			reason = execution
@@ -518,21 +570,21 @@ flavor_A325.11 = {
 
 	trigger = {
 		tag = A325
-		OR = {
-			AND = {
-				owns = location:etra24
-				NOT = { exists = c:A328 }
-			}
-			AND = {
-				owns = location:etra35
-				NOT = { exists = c:A327 }
-			}
+		OR = { # each Hyriosian duchy's 1337 capital, taken by Naiha
 			AND = {
 				owns = location:etra11
 				NOT = { exists = c:A326 }
 			}
 			AND = {
-				owns = location:etra74
+				owns = location:etra79
+				NOT = { exists = c:A327 }
+			}
+			AND = {
+				owns = location:etra24
+				NOT = { exists = c:A328 }
+			}
+			AND = {
+				owns = location:etra48
 				NOT = { exists = c:A359 }
 			}
 		}
@@ -577,9 +629,10 @@ flavor_A325.12 = {
 
 	trigger = {
 		tag = A325
-		owns = location:etra74
+		owns = location:etra11 # the four Hyriosian duchy capitals
+		owns = location:etra79
 		owns = location:etra24
-		owns = location:etra35
+		owns = location:etra48
 	}
 
 	illustration_tags = {
@@ -594,6 +647,9 @@ flavor_A325.12 = {
 
 	option = {
 		name = flavor_A325.12.a
+		ai_chance = {
+			factor = 0.3
+		}
 		add_country_modifier = {
 			modifier = a325_preparing_the_second_sun
 			years = 25
@@ -605,6 +661,9 @@ flavor_A325.12 = {
 	option = {
 		name = flavor_A325.12.b
 		historical_option = yes
+		ai_chance = {
+			factor = 0.7
+		}
 		add_legitimacy = legitimacy_mild_bonus
 		add_prestige = prestige_weak_penalty
 	}

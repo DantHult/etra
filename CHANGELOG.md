@@ -31,9 +31,12 @@ Built against EU5 1.4.10.
 - Pops no longer go to the dhimmi, tribes and cossacks estates.
 - Event chances and religion-change code match vanilla 1.4.9.
 - **Naiha** no longer hunts for Phaetheon's body: Phaetheon now rests in the tombs of Ematis, and the Stolen Cortege casus belli and its event are gone.
+- **Naiha** no longer has the Fetters: the advance is gone, "A Fetter or a Province" is now "Hyriosia or the Wall" (keep the Host home, or take an annexation casus belli), and "Occupation of Hyriosia" and "A Second Sun" now look at the four Hyriosian duchy capitals instead of the old gates.
+- **Naiha**'s history now covers The Day and the Long Winter at the Alar pass, and its texts no longer name real-world places.
 
 ### Fixed
 
+- **Naiha**: the AI now weighs its event choices and keeps its heir in Brother Against Brother; two events no longer break if Zilaan or Qathar is gone; A Second Hegemony now helps annexation, as its text says.
 - Rise of Tajjev mismatches with Rise of Timur.
 - Moran civil war legitimacy and end conditions.
 - Situation end triggers left over from before 1.4.9, and Swiss laws.
