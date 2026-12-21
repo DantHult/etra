@@ -22,7 +22,7 @@ a_moran_arquebusiers = {
 		pop_type = burghers
 		multiply = 0.1
 	}
-	gfx_tags = { musket_tag medium_tag }
+	gfx_tags = { musket_tag medium_tag undead_tag }
 }
 
 a_moran_pikemen = {
@@ -50,7 +50,7 @@ a_moran_pikemen = {
 	maintenance_demand =  pikemen_maintenance
 	construction_demand = pikemen_construction
 
-	gfx_tags = { pike_tag medium_tag }
+	gfx_tags = { pike_tag medium_tag undead_tag }
 }
 
 
@@ -67,7 +67,7 @@ a_triarii_levy_4 = {
 		culture ?= { has_culture_group = culture_group:moran_group }
 		culture = { has_culture_group = culture_group:undead_group }
 	}
-	gfx_tags = { pike_tag medium_tag }
+	gfx_tags = { pike_tag medium_tag undead_tag }
 }
 
 a_moran_flintlock_levy = {
@@ -75,7 +75,7 @@ a_moran_flintlock_levy = {
 	copy_from = a_age_4_reformation_undead_light_infantry
 	buildable = no
 	levy = yes
-	gfx_tags = { musket_tag light_tag }
+	gfx_tags = { musket_tag light_tag undead_tag }
 		country_potential = {
 		culture ?= { has_culture_group = culture_group:moran_group }
 		culture = { has_culture_group = culture_group:undead_group }

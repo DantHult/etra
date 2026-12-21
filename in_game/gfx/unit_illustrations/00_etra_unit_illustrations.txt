@@ -1,0 +1,80 @@
+﻿# Etra unit illustrations. Identity-tier entries (priority 800000 and up): the art is the unit.
+# Tags are set in unit_types (raptor_tag: Sarusthari light cavalry; undead_tag: Moran infantry).
+
+army_cavalry_raptor_tag = {
+	texture = "gfx/interface/illustrations/units/army_cavalry_raptor_tag.dds"
+	priority = 800000
+	trigger = {
+		OR = {
+			unit_category = army_light_cavalry
+			unit_category = army_heavy_cavalry
+		}
+		has_gfx_tag = raptor_tag
+	}
+}
+
+# Above vanilla's crossbow, archer and legionary art (up to 825005), so Moran crossbowmen stay undead.
+army_infantry_undead_tag = {
+	texture = "gfx/interface/illustrations/units/army_infantry_undead_tag.dds"
+	priority = 826000
+	trigger = {
+		OR = {
+			unit_category = army_light_infantry
+			unit_category = army_heavy_infantry
+		}
+		has_gfx_tag = undead_tag
+	}
+}
+
+army_cavalry_spider_tag = {
+	texture = "gfx/interface/illustrations/units/army_cavalry_spider_tag.dds"
+	priority = 800000
+	trigger = {
+		OR = {
+			unit_category = army_light_cavalry
+			unit_category = army_heavy_cavalry
+		}
+		has_gfx_tag = spider_tag
+	}
+}
+
+# Moran gunpowder art. One above army_infantry_undead_tag so it wins for these units.
+army_infantry_undead_musket_tag = {
+	texture = "gfx/interface/illustrations/units/army_infantry_undead_musket_tag.dds"
+	priority = 826001
+	trigger = {
+		OR = {
+			unit_category = army_light_infantry
+			unit_category = army_heavy_infantry
+		}
+		has_gfx_tag = undead_tag
+		has_gfx_tag = musket_tag
+	}
+}
+
+army_infantry_undead_rifle_tag = {
+	texture = "gfx/interface/illustrations/units/army_infantry_undead_rifle_tag.dds"
+	priority = 826001
+	trigger = {
+		OR = {
+			unit_category = army_light_infantry
+			unit_category = army_heavy_infantry
+		}
+		has_gfx_tag = undead_tag
+		has_gfx_tag = rifle_tag
+	}
+}
+
+# Culture art (ratfolk), age 1. culture_prio is 5000, from verman_gfx.
+army_infantry_1_vermen_gfx = {
+	texture = "gfx/interface/illustrations/units/army_infantry_1_vermen_gfx.dds"
+	priority = 560000
+	trigger = {
+		OR = {
+			unit_category = army_light_infantry
+			unit_category = army_heavy_infantry
+		}
+		min_age = age_1_traditions
+		scope:culture ?= { gfx_culture_applicable = verman_gfx }
+	}
+}

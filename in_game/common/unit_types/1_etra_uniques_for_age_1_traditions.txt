@@ -238,7 +238,7 @@ a_legionary_levy = {
 	buildable = no
 	levy = yes
 
-	gfx_tags = {  sword_tag heavy_tag }
+	gfx_tags = {  sword_tag heavy_tag undead_tag }
 }
 
 a_legionary = {
@@ -264,7 +264,7 @@ a_legionary = {
 		multiply = 0.3
 	}
 	upgrades_to = a_moran_men_at_arms
-	gfx_tags = { sword_tag medium_tag }
+	gfx_tags = { sword_tag medium_tag undead_tag }
 }
 
 a_bone_legion_age_1 = {
@@ -289,7 +289,7 @@ a_bone_legion_age_1 = {
 	
 
 
-	gfx_tags = {  sword_tag heavy_tag }
+	gfx_tags = {  sword_tag heavy_tag undead_tag }
 }
 
 # Triarii: the Moran noble levy line, one unit per age (a_triarii_levy, then _2 to _6 in the
@@ -308,7 +308,7 @@ a_triarii_levy = {
 		culture ?= { has_culture_group = culture_group:moran_group }
 		culture = { has_culture_group = culture_group:undead_group }
 	}
-	gfx_tags = {  sword_tag heavy_tag }
+	gfx_tags = {  sword_tag heavy_tag undead_tag }
 }
 
 a_accensi_levy = {
@@ -318,7 +318,7 @@ a_accensi_levy = {
 	
 	buildable = no
 	levy = yes
-	gfx_tags = { light_tag }
+	gfx_tags = { light_tag undead_tag }
 	
 	country_potential = {
 		culture ?= { has_culture_group = culture_group:moran_group }

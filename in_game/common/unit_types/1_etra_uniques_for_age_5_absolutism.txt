@@ -23,7 +23,7 @@
 		pop_type = burghers
 		multiply = 0.1
 	}
-	gfx_tags = { rifle_tag medium_tag }
+	gfx_tags = { rifle_tag medium_tag undead_tag }
 	color = unit_rifle_green
 }
 
@@ -51,7 +51,7 @@ a_moran_musketeers = {
 	construction_demand = heavy_infantry_construction
 
 	
-	gfx_tags = { musket_tag medium_tag }
+	gfx_tags = { musket_tag medium_tag undead_tag }
 }
 
 # Triarii tier 5 (see a_triarii_levy). Needs no combat_power bonus: the template alone is
@@ -67,7 +67,7 @@ a_triarii_levy_5 = {
 		culture ?= { has_culture_group = culture_group:moran_group }
 		culture = { has_culture_group = culture_group:undead_group }
 	}
-	gfx_tags = { musket_tag medium_tag }
+	gfx_tags = { musket_tag medium_tag undead_tag }
 }
 
 a_moran_militiamen = {
@@ -75,7 +75,7 @@ a_moran_militiamen = {
 	copy_from = a_age_5_absolutism_undead_light_infantry
 	buildable = no
 	levy = yes
-	gfx_tags = { musket_tag light_tag }
+	gfx_tags = { musket_tag light_tag undead_tag }
 	country_potential = {
 		culture ?= { has_culture_group = culture_group:moran_group }
 		culture = { has_culture_group = culture_group:undead_group }

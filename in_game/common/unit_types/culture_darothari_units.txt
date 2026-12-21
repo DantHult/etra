@@ -86,7 +86,7 @@ a_darothari_spider_riders = {
 		is_darothari_country = yes
 	}
 
-	gfx_tags = { medium_tag }
+	gfx_tags = { medium_tag spider_tag }
 }
 
 a_darothari_matron_riders = {
@@ -99,7 +99,7 @@ a_darothari_matron_riders = {
 		is_darothari_country = yes
 	}
 
-	gfx_tags = { heavy_tag }
+	gfx_tags = { heavy_tag spider_tag }
 }
 
 ########################
@@ -194,7 +194,7 @@ a_darothari_brood_riders = {
 		is_darothari_country = yes
 	}
 
-	gfx_tags = { medium_tag }
+	gfx_tags = { medium_tag spider_tag }
 }
 
 a_darothari_brood_knights = {
@@ -207,7 +207,7 @@ a_darothari_brood_knights = {
 		is_darothari_country = yes
 	}
 
-	gfx_tags = { heavy_tag }
+	gfx_tags = { heavy_tag spider_tag }
 }
 
 ########################
@@ -262,7 +262,7 @@ a_darothari_vaultrunners = {
 		is_darothari_country = yes
 	}
 
-	gfx_tags = { spear_tag medium_tag }
+	gfx_tags = { spear_tag medium_tag spider_tag }
 }
 
 a_darothari_hallbreakers = {
@@ -275,7 +275,7 @@ a_darothari_hallbreakers = {
 		is_darothari_country = yes
 	}
 
-	gfx_tags = { spear_tag heavy_tag }
+	gfx_tags = { spear_tag heavy_tag spider_tag }
 }
 
 ########################
@@ -330,7 +330,7 @@ a_darothari_ceiling_pistoleers = {
 		is_darothari_country = yes
 	}
 
-	gfx_tags = { pistol_tag medium_tag }
+	gfx_tags = { pistol_tag medium_tag spider_tag }
 }
 
 a_darothari_hallbreaker_lancers = {
@@ -343,7 +343,7 @@ a_darothari_hallbreaker_lancers = {
 		is_darothari_country = yes
 	}
 
-	gfx_tags = { spear_tag heavy_tag }
+	gfx_tags = { spear_tag heavy_tag spider_tag }
 }
 
 ########################
@@ -399,7 +399,7 @@ a_darothari_hatchery_hussars = {
 		is_darothari_country = yes
 	}
 
-	gfx_tags = { medium_tag }
+	gfx_tags = { medium_tag spider_tag }
 }
 
 a_darothari_hatchery_chargers = {
@@ -412,7 +412,7 @@ a_darothari_hatchery_chargers = {
 		is_darothari_country = yes
 	}
 
-	gfx_tags = { heavy_tag }
+	gfx_tags = { heavy_tag spider_tag }
 }
 
 ########################
@@ -478,7 +478,7 @@ a_darothari_web_dragoons = {
 		is_darothari_country = yes
 	}
 
-	gfx_tags = { musket_tag medium_tag }
+	gfx_tags = { musket_tag medium_tag spider_tag }
 }
 
 a_darothari_deep_cuirassiers = {
@@ -489,7 +489,7 @@ a_darothari_deep_cuirassiers = {
 		is_darothari_country = yes
 	}
 
-	gfx_tags = { cuirassier_tag heavy_tag }
+	gfx_tags = { cuirassier_tag heavy_tag spider_tag }
 }
 
 ########################
@@ -524,7 +524,7 @@ a_darothari_matron_household = {
 		caverns = 0.15
 	}
 
-	gfx_tags = { heavy_tag }
+	gfx_tags = { heavy_tag spider_tag }
 }
 
 a_darothari_noble_spider_riders = {
@@ -549,7 +549,7 @@ a_darothari_noble_spider_riders = {
 		caverns = 0.15
 	}
 
-	gfx_tags = { medium_tag }
+	gfx_tags = { medium_tag spider_tag }
 }
 
 a_darothari_hold_riders = {
@@ -571,5 +571,5 @@ a_darothari_hold_riders = {
 		caverns = 0.15
 	}
 
-	gfx_tags = { heavy_tag }
+	gfx_tags = { heavy_tag spider_tag }
 }

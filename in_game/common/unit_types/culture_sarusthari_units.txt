@@ -46,7 +46,7 @@ a_sarusthari_light_cavalry_1 = {
 	maintenance_demand = sarusthari_raptor_early_maintenance
 	construction_demand = sarusthari_raptor_early_construction
 
-	gfx_tags = { archer_tag light_tag }
+	gfx_tags = { archer_tag raptor_tag light_tag }
 }
 
 a_sarusthari_light_cavalry_levy_1 = {
@@ -55,7 +55,7 @@ a_sarusthari_light_cavalry_levy_1 = {
 	upgrades_to = a_sarusthari_light_cavalry_levy_2
 	buildable = no
 	levy = yes
-	gfx_tags = { archer_tag light_tag }
+	gfx_tags = { archer_tag raptor_tag light_tag }
 }
 
 a_sarusthari_light_cavalry_2 = {
@@ -83,7 +83,7 @@ a_sarusthari_light_cavalry_2 = {
 	maintenance_demand = sarusthari_raptor_early_maintenance
 	construction_demand = sarusthari_raptor_early_construction
 
-	gfx_tags = { archer_tag light_tag }
+	gfx_tags = { archer_tag raptor_tag light_tag }
 }
 
 a_sarusthari_light_cavalry_levy_2 = {
@@ -92,7 +92,7 @@ a_sarusthari_light_cavalry_levy_2 = {
 	upgrades_to = a_sarusthari_light_cavalry_levy_3
 	buildable = no
 	levy = yes
-	gfx_tags = { archer_tag light_tag }
+	gfx_tags = { archer_tag raptor_tag light_tag }
 }
 
 a_sarusthari_light_cavalry_3 = {
@@ -121,7 +121,7 @@ a_sarusthari_light_cavalry_3 = {
 	maintenance_demand = sarusthari_raptor_early_maintenance
 	construction_demand = sarusthari_raptor_early_construction
 
-	gfx_tags = { spear_tag medium_tag }
+	gfx_tags = { spear_tag medium_tag raptor_tag }
 }
 
 a_sarusthari_light_cavalry_levy_3 = {
@@ -130,7 +130,7 @@ a_sarusthari_light_cavalry_levy_3 = {
 	upgrades_to = a_sarusthari_light_cavalry_levy_4
 	buildable = no
 	levy = yes
-	gfx_tags = { spear_tag medium_tag }
+	gfx_tags = { spear_tag medium_tag raptor_tag }
 }
 
 a_sarusthari_light_cavalry_4 = {
@@ -159,7 +159,7 @@ a_sarusthari_light_cavalry_4 = {
 	maintenance_demand = sarusthari_raptor_late_maintenance
 	construction_demand = sarusthari_raptor_late_construction
 
-	gfx_tags = { pistol_tag medium_tag }
+	gfx_tags = { pistol_tag medium_tag raptor_tag }
 }
 
 a_sarusthari_light_cavalry_levy_4 = {
@@ -168,7 +168,7 @@ a_sarusthari_light_cavalry_levy_4 = {
 	upgrades_to = a_sarusthari_light_cavalry_levy_5
 	buildable = no
 	levy = yes
-	gfx_tags = { pistol_tag medium_tag }
+	gfx_tags = { pistol_tag medium_tag raptor_tag }
 }
 
 a_sarusthari_light_cavalry_5 = {
@@ -197,7 +197,7 @@ a_sarusthari_light_cavalry_5 = {
 	maintenance_demand = sarusthari_raptor_late_maintenance
 	construction_demand = sarusthari_raptor_late_construction
 
-	gfx_tags = { medium_tag }
+	gfx_tags = { medium_tag raptor_tag }
 }
 
 a_sarusthari_light_cavalry_levy_5 = {
@@ -206,7 +206,7 @@ a_sarusthari_light_cavalry_levy_5 = {
 	upgrades_to = a_sarusthari_light_cavalry_levy_6
 	buildable = no
 	levy = yes
-	gfx_tags = { medium_tag }
+	gfx_tags = { medium_tag raptor_tag }
 }
 
 a_sarusthari_light_cavalry_6 = {
@@ -234,7 +234,7 @@ a_sarusthari_light_cavalry_6 = {
 	maintenance_demand = sarusthari_raptor_late_maintenance
 	construction_demand = sarusthari_raptor_late_construction
 
-	gfx_tags = { medium_tag }
+	gfx_tags = { medium_tag raptor_tag }
 }
 
 a_sarusthari_light_cavalry_levy_6 = {
@@ -242,7 +242,7 @@ a_sarusthari_light_cavalry_levy_6 = {
 	copy_from = a_sarusthari_light_cavalry_6
 	buildable = no
 	levy = yes
-	gfx_tags = { medium_tag }
+	gfx_tags = { medium_tag raptor_tag }
 }
 
 ########################

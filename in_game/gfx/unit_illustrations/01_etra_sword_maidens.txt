@@ -1,0 +1,7 @@
+army_infantry_a_ardrainien_sword_maiden = {
+	texture = "gfx/interface/illustrations/units/army_infantry_a_ardrainien_sword_maiden.dds"
+	priority = 900000
+	trigger = {
+		is_unit_type = a_ardrainien_sword_maiden
+	}
+}

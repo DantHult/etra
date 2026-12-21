@@ -23,7 +23,7 @@ a_moran_early_arquebusiers = {
 		pop_type = burghers
 		multiply = 0.1
 	}
-	gfx_tags = { musket_tag medium_tag }
+	gfx_tags = { musket_tag medium_tag undead_tag }
 }
 
 a_moran_halberdiers = {
@@ -50,7 +50,7 @@ a_moran_halberdiers = {
 	maintenance_demand =  early_heavy_infantry_maintenance
 	construction_demand = early_heavy_infantry_construction
 
-	gfx_tags = { polearm_tag medium_tag }
+	gfx_tags = { polearm_tag medium_tag undead_tag }
 }
 
 a_moran_matchlock_levy = {
@@ -68,7 +68,7 @@ a_moran_matchlock_levy = {
 	buildable = no
 	levy = yes
 
-	gfx_tags = { musket_tag light_tag }
+	gfx_tags = { musket_tag light_tag undead_tag }
 }
 
 # Triarii tier 3 (see a_triarii_levy). combat_power 0.8 puts it at 5.17, above Cavaliers (4.65).
@@ -84,7 +84,7 @@ a_triarii_levy_3 = {
 		culture ?= { has_culture_group = culture_group:moran_group }
 		culture = { has_culture_group = culture_group:undead_group }
 	}
-	gfx_tags = { polearm_tag medium_tag }
+	gfx_tags = { polearm_tag medium_tag undead_tag }
 }
 
 a_lutin_bladesinger = {

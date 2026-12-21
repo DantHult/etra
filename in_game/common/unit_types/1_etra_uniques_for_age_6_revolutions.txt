@@ -22,7 +22,7 @@ a_moran_sharpshooters = {
 		pop_type = burghers
 		multiply = 0.1
 	}
-	gfx_tags = { rifle_tag medium_tag }
+	gfx_tags = { rifle_tag medium_tag undead_tag }
 	color = unit_rifle_green 
 }
 
@@ -47,7 +47,7 @@ a_moran_fusiliers = {
 	maintenance_demand =  heavy_infantry_maintenance
 	construction_demand = heavy_infantry_construction
 
-	gfx_tags = { musket_tag medium_tag }
+	gfx_tags = { musket_tag medium_tag undead_tag }
 }
 
 
@@ -65,7 +65,7 @@ a_triarii_levy_6 = {
 		culture ?= { has_culture_group = culture_group:moran_group }
 		culture = { has_culture_group = culture_group:undead_group }
 	}
-	gfx_tags = { musket_tag medium_tag }
+	gfx_tags = { musket_tag medium_tag undead_tag }
 }
 
 a_moran_conscripts = {
@@ -73,7 +73,7 @@ a_moran_conscripts = {
 	copy_from = a_age_6_undead_revolutions_light_infantry
 	buildable = no
 	levy = yes
-	gfx_tags = { musket_tag light_tag }
+	gfx_tags = { musket_tag light_tag undead_tag }
 		country_potential = {
 		culture ?= { has_culture_group = culture_group:moran_group }
 		culture = { has_culture_group = culture_group:undead_group }

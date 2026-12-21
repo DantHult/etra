@@ -28,7 +28,7 @@ a_moran_men_at_arms = {
 	maintenance_demand =  early_heavy_infantry_maintenance
 	construction_demand = early_heavy_infantry_construction
 	
-	gfx_tags = { medium_tag }
+	gfx_tags = { medium_tag undead_tag }
 }
 
 a_moran_crossbowmen = {
@@ -55,7 +55,7 @@ a_moran_crossbowmen = {
 		pop_type = burghers
 		multiply = 0.1
 	}
-	gfx_tags = { crossbow_tag medium_tag }
+	gfx_tags = { crossbow_tag medium_tag undead_tag }
 }
 
 
@@ -89,7 +89,7 @@ a_moran_handgonners = {
 		pop_type = burghers
 		multiply = 0.1
 	}
-	gfx_tags = { musket_tag medium_tag }
+	gfx_tags = { musket_tag medium_tag undead_tag }
 }
 
 a_moran_men_at_arms_levy = {
@@ -113,7 +113,7 @@ a_moran_men_at_arms_levy = {
 		pop_type = burghers
 		multiply = 0.1
 	}
-	gfx_tags = { medium_tag }
+	gfx_tags = { medium_tag undead_tag }
 }
 
 a_moran_peasant_levy = {
@@ -121,7 +121,7 @@ a_moran_peasant_levy = {
 	copy_from = a_age_2_renaissance_undead_light_infantry
 	buildable = no
 	levy = yes
-	gfx_tags = { light_tag }
+	gfx_tags = { light_tag undead_tag }
 }
 
 # Triarii tier 2 (see a_triarii_levy). combat_power 1.15 puts it at 4.12, above Plated Knights (3.72).
@@ -137,6 +137,6 @@ a_triarii_levy_2 = {
 		culture ?= { has_culture_group = culture_group:moran_group }
 		culture = { has_culture_group = culture_group:undead_group }
 	}
-	gfx_tags = { sword_tag heavy_tag }
+	gfx_tags = { sword_tag heavy_tag undead_tag }
 }
 
