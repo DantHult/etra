@@ -83,7 +83,7 @@ ardrainien_knights_errant = {
 }
 
 ardrainien_sisterhood_of_the_sword_maiden = {
-	age = age_1_traditions
+	age = age_2_renaissance
 	icon = preserve_theogony_advance
 	potential = {
 		or = {
@@ -96,7 +96,7 @@ ardrainien_sisterhood_of_the_sword_maiden = {
 	}
 	unlock_unit = a_ardrainien_sword_maiden
 	land_morale_modifier = 0.05
-	requires = ardrainien_chivalric_code
+	requires = medieval_military
 }
 
 #Age of Discovery#
