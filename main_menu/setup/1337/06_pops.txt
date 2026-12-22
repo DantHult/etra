@@ -34440,7 +34440,32 @@ etra1871 = {
 	testprovince246 = { }
 	testprovince247 = { }
 	testprovince248 = { }
-	testprovince250 = { }
+   testprovince250 = {
+      define_pop = {
+         culture = early_moran_culture
+         religion = imperial_creeds
+         size = 0.008
+         type = clergy
+      }
+      define_pop = {
+         culture = early_moran_culture
+         religion = imperial_creeds
+         size = 6.617
+         type = peasants
+      }
+      define_pop = {
+         culture = novus_moran_culture
+         religion = imperial_creeds
+         size = 0.732
+         type = peasants
+      }
+      define_pop = {
+         culture = high_moran_culture
+         religion = imperial_creeds
+         size = 0.074
+         type = peasants
+      }
+   }
 	testprovince251 = { }
 	testprovince252 = { }
 	testprovince253 = { }

@@ -1178,7 +1178,7 @@ godhand11 = { topography = flatland vegetation = sparse climate = mediterranean 
 godhand20 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = median raw_material = livestock natural_harbor_suitability = 0.20}
 testprovince200 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = median raw_material = beeswax natural_harbor_suitability = 0.20}
 godhand28 = { topography = hills vegetation = sparse climate = oceanic religion = catholic culture = median raw_material = fish natural_harbor_suitability = 0.60}
-testprovince250 = { topography = flatland_wasteland vegetation = grasslands climate = mediterranean raw_material = fish natural_harbor_suitability = 0.00}
+testprovince250 = { topography = flatland vegetation = grasslands climate = mediterranean religion = imperial_creeds culture = early_moran_culture raw_material = fish natural_harbor_suitability = 0.00}
 godhand52 = { topography = hills vegetation = grasslands climate = oceanic religion = catholic culture = median raw_material = fur}
 godhand53 = { topography = hills vegetation = grasslands climate = oceanic religion = catholic culture = median raw_material = olives}
 godhand10 = { topography = hills vegetation = sparse climate = oceanic religion = catholic culture = median raw_material = wool}
