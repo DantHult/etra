@@ -38,13 +38,13 @@
 
  flavor_A378.30.title: "Catastrophic Rains in [target_province.GetNameWithNoTooltip]"
  flavor_A378.30.entry: "Catastrophic Rains and the Iborric Waterways"
- flavor_A378.30.desc: "A series of catastrophic weather events has struck [target_province.GetName], causing widespread devastation and suffering. That alone is a calamity, but the downpour has swollen the great inland waterways of [ShowRegionName('iboros_region')], flooding fields and severing the arteries that feed [location:etra1159.GetName].\n\nThough this damage can theoretically be repaired, it would come at a significant cost which we cannot easily bear in our current state. But can [ROOT.GetCountry.GetName] survive with its rivers in ruin?"
+ flavor_A378.30.desc: "The rains came and did not stop. Across [target_province.GetName] the fields have drowned, granaries have rotted, and the poorest villages have simply washed away. That alone would be a calamity, but the downpour has also swollen the great inland waterways of [ShowRegionName('iboros_region')], flooding the plains and severing the arteries that feed [location:etra1159.GetName].\n\nThe damage can be repaired, in theory, at a cost we can hardly bear in our present state. But can [ROOT.GetCountry.GetName] survive with its rivers in ruin?"
  flavor_A378.30.a: "Tragedy has struck our nation."
 
  flavor_A378.122.title: "Flood Management"
- flavor_A378.122.desc: "The recent catastrophic rains have broken the courses of several major rivers in [ShowRegionName('iboros_region')]. Flooding has brought misery and death, and worse still disrupted the inland routes that supply [location:etra1159.GetName] with food from the wider empire. Our ministers propose assembling a vast labor force to restore the rivers to their proper beds."
- flavor_A378.122.a: "We shall work on the project ceaselessly."
- flavor_A378.122.b: "Such a project is too costly for us."
+ flavor_A378.122.desc: "The catastrophic rains have broken the courses of several great rivers in [ShowRegionName('iboros_region')]. The floods have brought misery and death, and worse, they have cut the inland routes that carry the empire's grain to [location:etra1159.GetName]. Our ministers propose raising a vast labor draft to return the rivers to their proper beds, whatever it costs."
+ flavor_A378.122.a: "Dig, and do not stop until the rivers obey."
+ flavor_A378.122.b: "The treasury cannot carry this."
 
  flavor_A378.123.title: "River Works Disrupted"
  flavor_A378.123.desc: "A vile agitator has been spreading wicked propaganda among the laborers drafted to restore the flooded rivers. As per our records, the character in question is [target_character.GetName], a Manyfold zealot who prophesies the imminent downfall of the [ROOT.GetCountry.GetName] dynasty. We believe his followers buried a one-eyed stone idol along the works so that the diggers would uncover it—inscribed with a curse spelling the end of imperial rule.\n\nThough our forces did their best to stop this upstart from drawing workers away, many defected. As of now, we are not sure of the whereabouts of this chieftain of unrest."
@@ -52,18 +52,18 @@
  flavor_A378.123.a.entry: "$common_string_curses$"
 
  flavor_A378.124.title: "Flood Works Complete"
- flavor_A378.124.desc: "After months of restless labor—and despite the work of messianic charlatans—the laborers enlisted for the flood works have finally completed their assignment. This should alleviate some of the unrest and misery in the heart of the [GetInternationalOrganizationType('iboric_mandate').GetName]."
+ flavor_A378.124.desc: "After months of ceaseless labor, and despite the best efforts of messianic charlatans, the laborers of the flood works have finished their task. The rivers run in their old beds again, and some of the misery in the heart of the [GetInternationalOrganizationType('iboric_mandate').GetName] should ease with them."
  flavor_A378.124.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_A378.124.a.entry: "$common_string_brilliant$"
 
  flavor_A378.125.title: "The Case of [target_character.GetNameWithNoTooltip]"
  flavor_A378.125.entry: "The Case of the Red Brotherhood Agitator"
- flavor_A378.125.desc: "[target_character.GetName] is a vicious dissident operating near [location:etra1008.GetName]. [target_character.GetHeShe|U] claims a sacred right to rule and is a vivid agitator of millenarian Manyfold sects. During the flood works, [target_character.GetHeShe] garnered many supporters among the laborers, disrupting the process all the while.\n\nRecently we have received intel on the exact whereabouts of [target_character.GetNameWithNoTooltip], giving us the chance to finally arrest this public enemy. However, such a move could provoke a bold reaction from [target_character.GetHerHis] fervent red-turbaned supporters."
- flavor_A378.125.a: "We must make the arrest."
+ flavor_A378.125.desc: "[target_character.GetName] is a dangerous dissident operating near [location:etra1008.GetName]. [target_character.GetHeShe|U] claims a sacred right to rule and preaches for the millenarian Manyfold sects. During the flood works [target_character.GetHeShe] won many followers among the laborers and slowed the project at every turn.\n\nWe have finally learned where [target_character.GetNameWithNoTooltip] is hiding, and with it the chance to arrest this enemy of the throne. Yet such a move could provoke a bold reply from [target_character.GetHerHis] fervent, red-turbaned followers."
+ flavor_A378.125.a: "Make the arrest."
  flavor_A378.125.b: "[ROOT.GetCountry.Custom('common_string_nothing_we_can_do')]"
  flavor_A378.125.b.entry: "$common_string_nothing_we_can_do_about_it$"
 
  flavor_A378.126.title: "The [ROOT.GetCountry.GetAdjectiveWithNoTooltip] Army Humiliated"
  flavor_A378.126.entry: "$flavor_A378.126.title$"
- flavor_A378.126.desc: "Recently, one of our armies has gotten into a bout with a local rebel band. Their provocative action forced our forces into an unfavorable skirmish, where our troops suffered a disastrous defeat. Enemies of the throne already trumpet this as proof that the imperial army is rotting from within. Their foolish arrogance will be their downfall."
- flavor_A378.126.a: "Our army is not falling apart—yours is!"
+ flavor_A378.126.desc: "A rebel band has goaded one of our armies into a skirmish on ground of its own choosing, and our troops have suffered a disastrous defeat. The enemies of the throne already trumpet it as proof that the imperial army is rotting from within. Their arrogance will be their undoing."
+ flavor_A378.126.a: "Let them trumpet. They will not trumpet for long."

@@ -1,7 +1,7 @@
 ﻿l_english:
  rise_of_tajjev: "Rise of Tajjev"
  rise_of_tajjev_desc: "An exiled Iborric noble forges the highland tribes of Takkev into a conquering host."
- TOTAL_CASUALTIES_TAJJEV: "#T Kills in Battles#! The amount of enemies slain ascends to [SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('tajjev_battle_kill_counter').GetValue]"
+ TOTAL_CASUALTIES_TAJJEV: "#T Kills in Battles#! The number of enemies slain stands at [SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('tajjev_battle_kill_counter').GetValue]"
 
  tajjev_empire: "Tajjev Empire"
  tajjev_empire_desc: "The highland conqueror’s realm, reformed from tribal warband into an enduring empire."

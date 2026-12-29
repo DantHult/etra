@@ -33,9 +33,11 @@ Built against EU5 1.4.10.
 - **Naiha** no longer hunts for Phaetheon's body: Phaetheon now rests in the tombs of Ematis, and the Stolen Cortege casus belli and its event are gone.
 - **Naiha** no longer has the Fetters: the advance is gone, "A Fetter or a Province" is now "Hyriosia or the Wall" (keep the Host home, or take an annexation casus belli), and "Occupation of Hyriosia" and "A Second Sun" now look at the four Hyriosian duchy capitals instead of the old gates.
 - **Naiha**'s history now covers The Day and the Long Winter at the Alar pass, and its texts no longer name real-world places.
+- Flavor text across the mod is tightened and proofread: events, advances, country histories, units and faiths.
 
 ### Fixed
 
+- Text bugs: a church event in the Moran civil war named the ruler as the rebel, garbled dashes in the Cyrewin events, stray code in a Commonweal event, a placeholder name in Vexvec's history, and modifier descriptions filed under the wrong key.
 - **Naiha**: the AI now weighs its event choices and keeps its heir in Brother Against Brother; two events no longer break if Zilaan or Qathar is gone; A Second Hegemony now helps annexation, as its text says.
 - Rise of Tajjev mismatches with Rise of Timur.
 - Moran civil war legitimacy and end conditions.

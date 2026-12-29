@@ -1,7 +1,7 @@
 ﻿l_english:
  # Regiment
  a_legionary: "Legionarii Skeletici"
- a_legionary_desc: "The professional heavy infantryman remains the cornerstone of the Moran war machine. These veterans were honored, retired, and laid to rest; their deeds praised long after they were safely dead and buried. Now the living must face them again. They re-enlist not out of duty or devotion, but because un-death offers few alternatives. Undead, eternal, and tireless.\n\nAlmost nothing has changed: The centurion's bark, the optio's whip, the daily call to muster, trench-digging, monotonous drills, all of it followed them into the grave. Once, they shattered tribes whose names have long since been forgotten. Now they carve down crusading heroes and rival Morans. It makes no difference. They no longer fight for the state, for glory, for gods, for honor, for comrades, or even for themselves. They fight because it is the only thing they have ever known. And so they march on in perfect lockstep, skeletal fingers wrapped around finely-crafted steel."
+ a_legionary_desc: "The professional heavy infantryman remains the cornerstone of the Moran war machine. These veterans were honored, retired, and laid to rest, their deeds praised long after they were safely dead and buried. Now the living must face them again. They re-enlist not out of duty or devotion, but because undeath offers few alternatives. Undead, eternal, and tireless.\n\nAlmost nothing has changed: the centurion's bark, the optio's whip, the daily call to muster, trench-digging, monotonous drills, all of it followed them into the grave. Once they shattered tribes whose names have long since been forgotten. Now they carve down crusading heroes and rival Morans. It makes no difference. They no longer fight for the state, for glory, for gods, for honor, for comrades, or even for themselves. They fight because it is the only thing they have ever known. And so they march on in perfect lockstep, skeletal fingers wrapped around finely forged steel."
  
  a_undead_age_1_base: "Undead Base"
  a_undead_age_1_base_desc: "This is the base template used for Undead units, and shouldnt be seeing this, if you are seeing this please report the bug"
@@ -9,7 +9,7 @@
  a_legionary_levy_desc: "$a_legionary_desc$"
  
  a_ynarheimian: "Ynarheimian Custodes"
- a_ynarheimian_desc: "The memory of cold steel sliding between the ribs comes back, a flare of heat through the cold dead. Nothing instills a healthy paranoia quite like being stabbed in the back by one's closest friends, champions, bodyguards and, more often than one might suppose, the cooks. For this reason several patricians have continued the ancient practice of hiring their personal bodyguards from foreign stock: outsiders to Moran, untangled from its loyalties and intrigues, and faithful for it.\n\nNone are more prized than the Ynarheimian Custodes. Descendants of giants, seventh sons of seventh sons, destined at home for meagre scraps, the Goliaths set forth from their lands of frost and horror to earn their keep in the lands of the dead. For their ,often times, thuggish loyalty, great accolades and fabulous wealth have been heaped upon them. Against foes living and dead, they have earned every coin: hulking towers of muscle and finely-forged steel, wielding axes the size of men."
+ a_ynarheimian_desc: "The memory of cold steel sliding between the ribs comes back, a flare of heat through the cold dead. Nothing instills a healthy paranoia quite like being stabbed in the back by one's closest friends, champions, bodyguards, and, more often than one might suppose, the cooks. For this reason, several patricians have kept up the ancient practice of hiring their bodyguards from foreign stock: outsiders to Moras, untangled from its loyalties and intrigues, and faithful for it.\n\nNone are more prized than the Ynarheimian Custodes. Descendants of giants, seventh sons of seventh sons, destined at home for meager scraps, the Goliaths set forth from their lands of frost and horror to earn their keep in the lands of the dead. For their often thuggish loyalty, great honors and fabulous wealth have been heaped upon them. Against foes living and dead, they have earned every coin: hulking towers of muscle and finely forged steel, wielding axes the size of men."
  a_ynarheimian_2: "Forged Custodes"
  a_ynarheimian_2_desc: "$a_ynarheimian_desc$"
  a_ynarheimian_3: "Custodes Bipennifers"
@@ -29,7 +29,7 @@
  a_bone_legion_age_1_desc: "Skeletal giants from the ruin of many, each Titan the ultimate representation of empire. When their usefulness expired, these soldiers were tipped into unmarked pits, perpetrators and victims of the same machine, indistinguishable in the ground. When The Day came, most Morans were restored. And from the mass graves rose the first Bone Titans: ribcages interlocked into barrel chests, fused spines, extra arms and scythe-blades sprouting from each shoulder.\n\nInside each is the storm. A wedding never had, the exact angle of a sword going in, a name called from somewhere behind. The memories tide through them, and they move with the unnatural certainty of a hundred dying men remembering at once how to fight. Silent until commanded, they wait beneath necropolises and old battlefields for the only thing left to them."
  
  a_triarii_levy: "Most Exalted Triarii"
- a_triarii_levy_desc: "Horses, and most other other mammals, grow anxious and panicked in the presence of an undead Moran. Every breeding program for a mount capable of bearing an undead rider has ended in failure. Thus, unlike in the mortal world the nobility of the Moranium Imperium march to war as their great forefaters once did: on foot, armored and disciplined, as heavy infantry bearing the name of those old units."
+ a_triarii_levy_desc: "Horses, and most other beasts, grow anxious and panicked in the presence of an undead Moran, and every attempt to breed a mount that will bear an undead rider has failed. So, unlike the nobles of the mortal world, the nobility of the Moranium Imperium march to war as their great forefathers once did: on foot, armored and disciplined, as heavy infantry bearing the name of those old units."
  a_triarii_levy_2: "Triarii Loricati"
  a_triarii_levy_2_desc: "$a_triarii_levy_desc$"
  a_triarii_levy_3: "Triarii Hallebardii"
@@ -42,7 +42,7 @@
  a_triarii_levy_6_desc: "$a_triarii_levy_desc$"
  
  a_accensi_levy: "Accensi Levies"
- a_accensi_levy_desc: "Drawn from the lowest strata of society, those individuals whose civic contributions are designated ‘non-critical,’ the Accensi constitute the most expendable regiments of the Empire. Lightly and barely armed, they are deployed as screens, casualty absorptive formations, or diversionary assets, thus enabling the true Legions advance unimpeded."
+ a_accensi_levy_desc: "Drawn from the lowest strata of society, from those individuals whose civic contributions are designated ‘non-critical’, the Accensi are the most expendable regiments of the Empire. Lightly and barely armed, they are deployed as screens, casualty-absorbing formations, or diversionary assets, enabling the true Legions to advance unimpeded."
  
  a_moran_men_at_arms: "Reformed Legionarii Skeletici"
  a_moran_men_at_arms_desc: "There are no veterans of the Crusades. There are only the men who fought them and are still fighting. The Reformed Legions are not new soldiers. They are the same soldiers, the same skulls, the same century-old grudges over which centurion got which billet at Three Oaks. What changed is the steel they wear and the cadence they answer to.\n\nA soldier who has served two centuries does not enjoy being told everything he knew was wrong. He learns it anyway. He learned it at Moras, with crusader swords ringing on the gate, and he carries the lesson now in finer steel and tighter ranks. The officers giving him his new orders are sometimes men who served beneath him in the recent or distant past. He takes the orders. He has nothing else to do."
@@ -60,7 +60,7 @@
  a_moran_peasant_levy_desc: ""
  
  a_moran_early_arquebusiers: "Early Arcubusierii"
- a_moran_early_arquebusiers_desc: "The arquebus is the first weapon in the Eternal Empire's arsenal that no living Moran ever held. The pilum and gladius they learned in breath. The plate and halberd were strange but adjacent, heavier iron, longer hafts, the same body remembered in different proportions. The gun has no ancestor.\n\nYet, they are very good at it. The arquebus rewards patience, indifference to fear, willingness to stand in rank while the man beside you is unmade and to fire on the same beat regardless. The living arquebusier is a man performing fine motor work in smoke and noise; he flinches, he fumbles, he breaks. The Moran arquebusier loads at the same cadence under cavalry charge as in the parade yard. He does not flinch because he cannot. He does not fumble because he has done this ten thousand times. He breaks only when his bones do."
+ a_moran_early_arquebusiers_desc: "The arquebus is the first weapon in the Eternal Empire's arsenal that no living Moran ever held. The pilum and gladius they learned in breath. The plate and halberd were strange but adjacent: heavier iron, longer hafts, the same body remembered in different proportions. The gun has no ancestor.\n\nYet they are very good at it. The arquebus rewards patience, indifference to fear, and the willingness to stand in rank while the man beside you is unmade and fire on the same beat regardless. The living arquebusier is a man performing fine work in smoke and noise; he flinches, he fumbles, he breaks. The Moran arquebusier loads at the same cadence under a cavalry charge as in the parade yard. He does not flinch, because he cannot. He does not fumble, because he has done this ten thousand times. He breaks only when his bones do."
  
  a_moran_halberdiers: "Hallebardii"
  a_moran_halberdiers_desc: ""
@@ -99,7 +99,7 @@
  a_a332_winged_dragoons_desc: "$a_a332_winged_dragoon_desc$"
  a_a332_late_winged_dragoons: "Late Winged Dragoons"
  a_a332_late_winged_dragoons_desc: "$a_a332_winged_dragoon_desc$"
- a_a332_winged_dragoon_desc: "Dressed in characteristic wings and donning illustrious armor, these dragoons are a force to be reckoned with when it comes to their powerful charges, dealing immense damage and shattering the enemy's morale."
+ a_a332_winged_dragoon_desc: "Armored lancers who ride beneath great spans of draconic wing, their fire-lances couched for the charge. It breaks upon the foe like dragonfire, and few lines hold long enough to meet the second rank."
 
  a_lutin_bladesinger: "Bladesinger"
  a_lutin_bladesinger_desc: "Soldiers trained in the elven art of blade-singing. As they sing their war-songs, their weapons take flight, directed by pitch, tempo, and intensity."
@@ -295,7 +295,7 @@
  a_pwasciards_marines_desc: "Infantry raised from sailors and dockworkers who have traded the deck for the field. Trained for amphibious landings and fighting in the wetlands and shores of the peninsula, they bring discipline and sea-hardened morale to the line."
 
  n_pwasciards_peninsula_galley: "Tideblades"
- n_pwasciards_peninsula_galley_desc: "Galleys built in Pwasciards ports for coastal dominance and escort duty. With a larger crew and improved speed for their class, they embody the Pwasiard's early naval pride and tactical doctrine."
+ n_pwasciards_peninsula_galley_desc: "Galleys built in Pwasciards ports for coastal dominance and escort duty. With larger crews and better speed than others of their class, they embody the early naval pride and tactical doctrine of the Pwasciards."
 
  a_ratfolk_warren_guard: "Warren Guard"
  a_ratfolk_warren_guard_desc: "Elite ratfolk infantry raised from the deepest warrens, trained to hold tunnels and fortified burrows. They fight in tight formations with spear and buckler, bred for endurance and stubborn defense in confined spaces."
@@ -716,7 +716,7 @@
  a_darothari_hunters: "Lantern Hunters"
  a_darothari_hunters_desc: "Riflemen of the deep who fight by lantern-glow and muzzle-flash alone, shooting at the lights an enemy carries. Lantern Hunters work in pairs, one to shoot and one to carry a shuttered lamp that is opened only to draw fire. Surface officers learn quickly to put out their lanterns, and then they find out how dark the deep really is."
  a_darothari_musketeers: "Deep Musketeers"
- a_darothari_musketeers_desc: "Linear musket tactics do not fit a tunnel, so the Darothari adapted them, with ranks two or three deep that fire, step aside into alcoves and let the next rank through. The drill is harder than anything practised on the surface, and the musketeers are proud of it. On open ground they form a line like any other army."
+ a_darothari_musketeers_desc: "Linear musket tactics do not fit a tunnel, so the Darothari adapted them, with ranks two or three deep that fire, step aside into alcoves, and let the next rank through. The drill is harder than anything practiced on the surface, and the musketeers are proud of it. On open ground they form a line like any other army."
  a_darothari_militiamen: "Darothari Militiamen"
  a_darothari_militiamen_desc: "Local militia of the deep holds, mustered with muskets to defend their own passages. They are at their best within a day's walk of home."
  a_darothari_hatchery_hussars: "Hatchery Hussars"

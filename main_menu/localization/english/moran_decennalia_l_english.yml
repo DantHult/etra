@@ -1,7 +1,7 @@
 ﻿l_english:
  ###Heir selection###
  moran_senatorial_acclamation: "Senatorial Acclamation"
- moran_senatorial_acclamation_desc: "It is a type of [heir_selection|e] of a [ShowGovernmentTypeName('monarchy')] in which the Senatus Sempiternus holds the Decennalia every ten years and either renews the Imperator's mandate or gives the laurel to another. Undead members of the [ShowEstateTypeName('nobles_estate')] and the [ShowEstateTypeName('clergy_estate')] may stand, and the sitting Imperator may stand again as often as the Senate allows. If the Imperator ever truly dies, the Senate holds an [election|e] at once."
+ moran_senatorial_acclamation_desc: "A form of [heir_selection|e] for a [ShowGovernmentTypeName('monarchy')] in which the Senatus Sempiternus holds the Decennalia every ten years and either renews the Imperator's mandate or gives the laurel to another. Undead members of the [ShowEstateTypeName('nobles_estate')] and the [ShowEstateTypeName('clergy_estate')] may stand, and the sitting Imperator may stand again as often as the Senate allows. If the Imperator ever truly dies, the Senate holds an [election|e] at once."
  MORAN_DECENNALIA_ESTATE_SUPPORT_DESC: "• Backing from their [estate|e], by its [estate_satisfaction|e]"
  MORAN_DECENNALIA_FAVOR_DESC: "• Canvassed the Senate"
  MORAN_DECENNALIA_PLOTTING_DESC: "• Plotting rebellion"

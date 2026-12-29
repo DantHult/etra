@@ -29,18 +29,18 @@
  verminus_wars.1.desc: "The death of Rattokar the Great left no strong hand on the throne. Rattopaese is ruled in name only by an infant heir, and every Verminus prince now measures his claim in spears and scheming. The Lands of the Rat brace for a generation of war."
  verminus_wars.1.desc.crown: "Our regency is beset on every side. Uncle-kings who once bent the knee now treat Rattopaese as just another prize in the succession. If Cecilia and young Ratticar falter, the Verminus line may be extinguished in fratricide."
  verminus_wars.1.a: "We must endure until the boy is king."
- verminus_wars.1.b: "Our claim is as good as any."
+ verminus_wars.1.b: "Our claim is as good as any uncle's."
 
  verminus_wars.3.title: "The Verminus Succession"
- verminus_wars.3.desc: "War has come to the Lands of the Rat. The death of Rattokar the Great shattered Rattopaese, and now every Verminus prince with spears to spare marches against his kin. An infant king and his regent hold the capital while uncle-kings circle like vultures. The fratricide among the ratfolk cannot but reach [ShowRegionName('godhand_region')], and we must watch carefully lest the chaos spill across our borders."
- verminus_wars.3.a: "The die has been cast."
+ verminus_wars.3.desc: "War has come to the Lands of the Rat. The death of Rattokar the Great shattered Rattopaese, and now every Verminus prince with spears to spare marches against his kin. An infant king and his regent hold the capital while uncle-kings circle like vultures. Fratricide on this scale will not stay in the warrens for long. Sooner or later it will reach [ShowRegionName('godhand_region')], and we must watch carefully lest it spill across our borders."
+ verminus_wars.3.a: "Keep an eye on the warrens."
  verminus_wars_explanation_tooltip1: "The [GetSituationByKey('verminus_wars').GetName] is a [situation_with_icon|e] among the ratfolk holds of the Lands of the Rat.\n"
  verminus_wars_explanation_tooltip2: "Every Verminus prince may press claims on rival holds until one ruler reunites Rattopaese.\n"
  verminus_wars_explanation_tooltip3: "Bordering powers in [ShowRegionNameWithNoTooltip('godhand_region')] may find opportunity in the chaos. The situation can be tracked from the Situations panel while we hold land in the region."
 
  verminus_wars.2.title: "A Rat King Restored"
  verminus_wars.2.desc: "The War of the Verminus Succession has run its course. [target_country.GetName] now dominates the Lands of the Rat, and the scattered Verminus holds must acknowledge a single ruler once more."
- verminus_wars.2.desc.winner: "The Verminus Succession is settled in our favor. Rattopaese stands united under our banner — yet uncle-kings and rival holds still rule their own warrens. We must decide whether to offer them liege protection or break what remains by force."
+ verminus_wars.2.desc.winner: "The Verminus Succession is settled in our favor. Rattopaese stands united under our banner, yet uncle-kings and rival holds still rule their own warrens. We must decide whether to offer them liege protection or break what remains by force."
  verminus_wars.2.a: "Offer them liege protection."
  verminus_wars.2.a.tt: "Every remaining independent Verminus hold will receive an offer of [vassalization|e]. Those who refuse grant us a [casus_belli|e] to subjugate them."
  verminus_wars.2.b: "The crown tolerates no rival holds."
@@ -50,7 +50,7 @@
  verminus_wars.21.a: "So be it."
 
  verminus_wars.22.title: "The King's Offer"
- verminus_wars.22.desc: "Heralds from [from_country.GetName] arrive bearing the seal of unified Rattopaese. The new King offers us liege protection under the restored Verminus crown — kneel, and keep our hold; refuse, and face the armies that just conquered the succession."
+ verminus_wars.22.desc: "Heralds from [from_country.GetName] arrive bearing the seal of unified Rattopaese. The new King offers us liege protection under the restored Verminus crown. Kneel, and we keep our hold. Refuse, and we face the armies that just won the succession."
  verminus_wars.22.a: "We shall kneel and keep our hold."
  verminus_wars.22.b: "We are Verminus princes, not vassals."
 
@@ -59,18 +59,18 @@
  verminus_wars.23.a: "One hold closer to true unity."
 
  verminus_wars.24.title: "A Hold Defies the Crown"
- verminus_wars.24.desc: "[target_country.GetName] has spurned our offer of liege protection. Their prince still styles himself a sovereign of the Lands of the Rat — we shall remind him who wears the Verminus crown."
+ verminus_wars.24.desc: "[target_country.GetName] has spurned our offer of liege protection. Their prince still styles himself a sovereign of the Lands of the Rat. We shall remind him who wears the Verminus crown."
  verminus_wars.24.a: "Then they shall be broken."
 
  cb_verminus_subjugate: "Subjugate Verminus Hold"
  cb_verminus_subjugate_desc: "The War of the Verminus Succession is settled, yet this hold still defies the restored crown of Rattopaese. By right of victory, we may subjugate them and finish what the succession began."
 
  verminus_wars.200.title: "The End of the Verminus Succession"
- verminus_wars.200.desc: "The long-awaited end to the War of the Verminus Succession has come at last. One ratfolk prince has crushed his rivals and restored a unified Rattopaese over the Lands of the Rat. The Verminus Realms are no more, and the generation of fratricide that troubled [ShowRegionName('godhand_region')] is finally over — though a single Verminus power on our doorstep may prove no less dangerous."
+ verminus_wars.200.desc: "The long War of the Verminus Succession is over at last. One ratfolk prince has crushed his rivals and restored a unified Rattopaese over the Lands of the Rat. The Verminus Realms are no more, and the generation of fratricide that troubled [ShowRegionName('godhand_region')] has ended, though a single Verminus power on our doorstep may prove no less dangerous than a dozen quarreling ones."
  verminus_wars.200.a: "The era of [target_country.GetNameWithNoTooltip] has begun."
 
  verminus_wars.4.title: "A Moment of Weakness"
- verminus_wars.4.desc: "Rival Verminus princes quarrel among themselves. Their levies are scattered, their councils divided — a chance to strike before they recover."
+ verminus_wars.4.desc: "Rival Verminus princes are quarreling among themselves. Their levies are scattered and their councils divided: a chance to strike before they remember who their real enemy is."
  verminus_wars.4.a: "Press the advantage."
 
  verminus_wars.5.title: "The Moment of Truth"
@@ -79,7 +79,7 @@
  verminus_wars.5.b: "Not yet."
 
  verminus_wars.10.title: "An Uncle's Demand"
- verminus_wars.10.desc: "Envoys from Rattopaese's court speak of regency and legitimacy, but our advisors argue the boy king's council is unfit to rule the Verminus lands. Some urge us to march on the capital and take the regency by force."
+ verminus_wars.10.desc: "The boy king's court has sent envoys to speak of regency and legitimacy, but our advisors argue that his council is unfit to rule the Verminus lands. Some urge us to march on the capital and take the regency by force."
  verminus_wars.10.a: "The regency belongs to a true Verminus."
  verminus_wars.10.b: "Bide our time."
 

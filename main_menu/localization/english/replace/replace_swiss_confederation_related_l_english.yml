@@ -64,7 +64,7 @@ l_english:
  sc_every_member_leaves_hre_tt: "Every member leaves the [GetUniqueInternationalOrganization('hre').GetName] and cannot rejoin until they are no longer part of the [GetInternationalOrganizationType('swiss_confederation').GetName]"
 
  sc_representative: "[ShowCultureGroupNameWithNoTooltip('aitan_group')] Representative"
- sc_representative_desc: "Every kind of organization will require a spokesman - a representative - who shall be the face to the political entities inside and outside of the organization. The [GetInternationalOrganizationType('swiss_confederation').GetName] might pose an exception to this rule though..."
+ sc_representative_desc: "Every organization needs a spokesman—a representative to be its face to the states within it and without. The [GetInternationalOrganizationType('swiss_confederation').GetName] may prove the exception to that rule..."
  sc_canton_representative: "Canton Representative"
  sc_canton_representative_desc: "Some Cantons happen to be richer and more influential than others. As such, the [GetInternationalOrganizationType('swiss_confederation').GetName] shall be represented not by a man but by a city-state."
  sc_councillor_representative: "Councillor Representative"
@@ -132,7 +132,7 @@ l_english:
  sc_alliance: "Aitan Alliance"
  sc_alliance_desc: "Members of the [GetInternationalOrganizationType('swiss_confederation').GetName] may call each other to their side in their own expansion attempts. In case of an external invasion, all members are called to arms to defend their fellow comrades of the Confederation."
  sc_united_war_efforts: "United War Efforts"
- sc_united_war_efforts_desc: "The [GetInternationalOrganizationType('swiss_confederation').GetName] is similar to a singular political entity to all external states. Each war - be it offensive or defensive in nature - shall call the military of all the members of the Confederation."
+ sc_united_war_efforts_desc: "To every outside state, the [GetInternationalOrganizationType('swiss_confederation').GetName] acts as a single political entity. Every war, offensive or defensive, calls up the armies of all its members."
  sc_call_to_arms_conditions_tt: "[Custom('GetSCCallToArmsTooltip')]"
  sc_call_to_arms_only_same_religion_tt: "$sc_call_to_arms_always_tt$ and the caller and country called to arms are of the same [religion|e]"
  sc_call_to_arms_always_tt: "The enemy is NOT a member of [GetUniqueInternationalOrganization('swiss_confederation').GetName]"
@@ -187,7 +187,7 @@ l_english:
  sc_every_core_location_breaks_away_tt: "Every owned location which is a [core|e] of [target_country.GetName] breaks away from us"
 
  flavor_swi.110.title: "The [GetUniqueInternationalOrganization('swiss_confederation').GetNameWithNoTooltip] and the [ShowSituationNameWithNoTooltip('reformation')]"
- flavor_swi.110.desc: "[ShowSituationName('reformation')] spreads through [ShowContinentName('europe')] like a wildfire. Families, friends, and neighbors - once united in their faith - stand on opposing fronts. Religious conflicts have become a new norm, and even the [GetUniqueInternationalOrganization('swiss_confederation').GetName] is not spared from the tragedy as the [ShowCultureGroupName('aitan_group')] cantons turn on each other..."
+ flavor_swi.110.desc: "[ShowSituationName('reformation')] spreads through [ShowContinentName('europe')] like a wildfire. Families, friends, and neighbors—once united in their faith—stand on opposing fronts. Religious conflicts have become a new norm, and even the [GetUniqueInternationalOrganization('swiss_confederation').GetName] is not spared from the tragedy as the [ShowCultureGroupName('aitan_group')] cantons turn on each other..."
  flavor_swi.110.historical_info: "Similar to many other parts of Europe, so was Switzerland severely affected by the Reformation as several cantons embraced its ideas while others maintained a pro-Catholic stance. The influence of reformists such as Zwingli and Calvin drove the gap between the cantons even further which eventually led to the First (1529) and Second (1531) War of Kappel."
  flavor_swi.110.a: "Uncertain times are ahead..."
  sc_block_votes_on_non_religious_policies_tt: "Cannot propose any [law|e] other than [ShowLawName('sc_religious_affairs')]"

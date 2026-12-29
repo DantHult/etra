@@ -3,42 +3,42 @@
  
  ##The Arena
  arena_events.1.title: "Games at the Amphitheatrum"
- arena_events.1.desc: "The Grand Arena prepares for another day of combat. A seasoned Veteran and a promising Newcomer stand ready to enter the arena. The crowds gather, wagers are placed, and only one will walk away in triumph. Which contender shall we support?"
- arena_events.1.a: "We place our coin and confidence in the old warrior"
- arena_events.1.b: "A gamble on fresh blood, may they rise to glory"
- arena_events.1.c: "I have no time for games"
+ arena_events.1.desc: "The Amphitheatrum prepares for another day of blood. Two fighters wait beneath the stands: a scarred veteran who has outlasted more challengers than the bookmakers can remember, and a newcomer with quick hands and everything to prove. The tiers fill, wagers change hands in the aisles, and only one of the two will walk back out into the light. Where shall we place our coin?"
+ arena_events.1.a: "Our coin rides on the old warrior."
+ arena_events.1.b: "Fresh blood. May it rise to glory."
+ arena_events.1.c: "I have no time for games."
  arena_events.1.d: "The honor of combat is mine to claim!"
  
  arena_events.2.title: "Our Champion Prevails!"
- arena_events.2.desc: "When the gate creaks open, the roar of the crowd shakes the ancient stone, and the duel begins. Steel clashes, sand flies, and the air burns with the fervor of thousands. The duel is decided. Before the cheering masses, our chosen fighter stands victorious, earning both glory and profit for our wager."
+ arena_events.2.desc: "The gate creaks open and the roar of the crowd shakes the ancient stone. Steel clashes, sand flies, and the air burns with the fervor of thousands. When the dust settles, our chosen fighter stands over the other, and the bookmakers begin, sourly, to count out our winnings."
  arena_events.2.a: "Victory is ours!"
 
  arena_events.3.title: "Our Champion Falls"
- arena_events.3.desc: "When the gate creaks open, the roar of the crowd shakes the ancient stone, and the duel begins. Steel clashes, sand flies, and the air burns with the fervor of thousands. The duel is decided. Before the cheering masses, our chosen fighter falls."
- arena_events.3.a: "Our fighter falls but the dead cheer on nonetheless"
+ arena_events.3.desc: "The gate creaks open and the roar of the crowd shakes the ancient stone. Steel clashes, sand flies, and the air burns with the fervor of thousands. When the dust settles, our chosen fighter lies still on the sand, and the bookmakers do not even pretend to look sorry."
+ arena_events.3.a: "Our fighter falls. The dead cheer anyway."
 
  arena_events.4.title: "We Are Victorious!"
- arena_events.4.desc: "When the gate creaks open, the roar of the crowd shakes the ancient stone, and the duel begins. Steel clashes, sand flies, and the air burns with the fervor of thousands. In the End..."
+ arena_events.4.desc: "The gate creaks open and the roar of the crowd shakes the ancient stone. This time it is our own ruler who steps out onto the sand. Steel clashes, sand flies, and the air burns with the fervor of thousands. In the end..."
  arena_events.4.a: "Victory is ours!"
 
  arena_events.5.title: "Defeat…"
- arena_events.5.desc: "When the gate creaks open, the roar of the crowd shakes the ancient stone, and the duel begins. Steel clashes, sand flies, and the air burns with the fervor of thousands. In the End..."
- arena_events.5.a: "A stunned hush grips the arena"
+ arena_events.5.desc: "The gate creaks open and the roar of the crowd shakes the ancient stone. This time it is our own ruler who steps out onto the sand. Steel clashes, sand flies, and the air burns with the fervor of thousands. In the end..."
+ arena_events.5.a: "A stunned hush falls over the tiers."
  
  #ratfolkj
  ratfolk_events.1.title: "Whispers in the Wall"
- ratfolk_events.1.desc: "Reports speak of a band of Ratfolk willing to sell their talents to the highest bidder. Masters of tunneling, mimicry, and coded chirps, they claim they can slip into any city and vanish before even trained operatives know they were there. Their price is steep, but their reputation sharper still."
- ratfolk_events.1.a: "Their senses are keen; their loyalty is negotiable"
- ratfolk_events.1.b: "Foreign Vermen have no place in our service"
+ ratfolk_events.1.desc: "Reports speak of a band of Ratfolk willing to sell their talents to the highest bidder. Masters of tunneling, mimicry, and coded chirps, they claim they can slip into any city and vanish before even trained agents know they were there. Their price is steep. Their reputation is steeper."
+ ratfolk_events.1.a: "Their senses are keen. Their loyalty is negotiable."
+ ratfolk_events.1.b: "Foreign Vermen have no place in our service."
  
  #undead
  undead_events.1.title: "The Sepulchral Tutor"
- undead_events.1.desc: "An undead figure shrouded in faded robes, wearing the traditional mask of their kind, has arrived at court. They were escorted by trembling guards who insist the being had appeared in the library without passing through a door. Calling themself The Sepulchral Scholar, they claimed to have studied statecraft, sorcery, and diplomacy across centuries. They offers to tutor our ruler, insisting their motive is “to ensure wisdom survives the ages — even if mortal flesh does not. Their presence chills the court, yet their knowledge is invaluable."
- undead_events.1.a: "Ancient wisdom will outweigh mortal fears"
- undead_events.1.b: "The dead have their realm; We have ours"
+ undead_events.1.desc: "An undead figure in faded robes, wearing the traditional mask of their kind, has arrived at court, escorted by trembling guards who swear the being appeared in the library without passing through a door. Calling themself the Sepulchral Scholar, they claim to have studied statecraft, sorcery, and diplomacy across the centuries, and they offer to tutor our ruler, “to ensure wisdom survives the ages, even if mortal flesh does not.” Their presence chills the court. Their knowledge is beyond price."
+ undead_events.1.a: "Ancient wisdom outweighs mortal fears."
+ undead_events.1.b: "The dead have their realm. We have ours."
 
  ratfolk_events.2.title: "The Vermen Come Knocking. Again."
- ratfolk_events.2.desc: "A delegation from the Ratfolk warrens has navigated their way to court—no small feat, given how many doors were 'accidentally' left locked along the way. They come with grievances rehearsed, hats in hand, asking for formal recognition and the right to settle their own affairs in the under-quarters and tunnel-settlements they have occupied for generations. Their asks are modest. Their patience, less so. Grant them, and you spend coin you don't have and irritate those who believe the Vermen should be grateful simply to be tolerated. Refuse them, and whatever goodwill remains between surface and under-settlement begins, quietly, to rot."
+ ratfolk_events.2.desc: "A delegation from the Ratfolk warrens has navigated its way to court, no small feat given how many doors were ‘accidentally’ left locked along the way. They come with grievances rehearsed and hats in hand, asking for formal recognition and the right to settle their own affairs in the under-quarters and tunnel-settlements they have occupied for generations. Their requests are modest. Their patience, less so. Grant them, and you spend coin you don't have and irritate those who believe the Vermen should be grateful simply to be tolerated. Refuse them, and whatever goodwill remains between surface and under-settlement begins, quietly, to rot."
  ratfolk_events.2.a: "Fine. Don't chew anything important."
  ratfolk_events.2.b: "Something can probably be arranged."
  ratfolk_events.2.c: "They already have the tunnels."
@@ -50,7 +50,7 @@
  human_events.1.c: "One lifetime wasn't enough already?"
  
  elven_events.1.title: "The Elder Folk Have Opinions"
- elven_events.1.desc: "Elder Folk from the groves and enclaves within our borders have come to court—composed, unhurried, and absolutely certain they have lived longer than anyone who will rule on their petition. They ask for formal recognition of their communities and the right to govern their own enclaves as they have, informally, already been doing. Their requests are not new. Neither is the objection that elder blood and crown authority mix poorly. Grant them, and you cede ground to those who were here before the current dynasty had a name. Refuse, and you remind them—and they *will* remember—that you chose politics over principle."
+ elven_events.1.desc: "Elder Folk from the groves and enclaves within our borders have come to court: composed, unhurried, and absolutely certain they have lived longer than anyone who will rule on their petition. They ask for formal recognition of their communities and the right to govern their own enclaves as they have, informally, already been doing. Their requests are not new. Neither is the objection that elder blood and crown authority mix poorly. Grant them, and you cede ground to those who were here before the current dynasty had a name. Refuse, and you remind them, and they will remember, that you chose politics over principle."
  elven_events.1.a: "Granted. They'll still complain eventually."
  elven_events.1.b: "We'll extend what seems reasonable."
  elven_events.1.c: "They've had four centuries already."
@@ -69,7 +69,7 @@
  undead_events.2.c: "We let them stay. Enough."
  
  tiefling_events.1.title: "Hell-Touched, Hat in Hand"
- tiefling_events.1.desc: "A Tiefling delegation has come before court—which, judging by the temperature in the room, some of your advisors regard as a theological problem before it is a political one. They ask for formal recognition of their communities and the right to govern their own affairs without the crown's interference in matters their neighbors are already left to handle themselves. The hell-touched have heard every variation of 'not yet' and 'perhaps in time,' and their patience for it is, the lead petitioner makes clear without raising her voice, limited. Grant this, and you anger those who see infernal heritage as reason enough to withhold. Refuse, and you prove them right that the crown applies its principles selectively."
+ tiefling_events.1.desc: "A Tiefling delegation has come before the court, which, judging by the temperature in the room, some of your advisors regard as a theological problem before a political one. They ask for formal recognition of their communities and the right to govern their own affairs without the crown's interference in matters their neighbors are already left to handle themselves. The hell-touched have heard every variation of ‘not yet’ and ‘perhaps in time’, and their patience for it is, the lead petitioner makes clear without raising her voice, limited. Grant this, and you anger those who see infernal heritage as reason enough to withhold. Refuse, and you prove them right that the crown applies its principles selectively."
  tiefling_events.1.a: "Granted. We didn't flinch. Much."
  tiefling_events.1.b: "Measured concessions seem fair enough."
  tiefling_events.1.c: "Nobody's been damned lately. Still no."
@@ -112,8 +112,8 @@
  etra_hre.0.title: "Holy Commonweal Pulse"
  etra_hre.0.a: "Acknowledged."
 
- etra_hre.1.title: "And then there was silence."
- etra_hre.1.desc: "The embers flickered, and a crack broke the silence of the grove.\n\nWhat a curious thing it was, to have seen the death of a mortal and the birth of an idea. To have seen friends become fanatics, Valera mused.\n\nThe fire consumed another log, the wood crumbling to ash.\n\nShe had been the first; now she would be the last of the party of Junil — the Junil, she supposed. Alaric had been the first to pass, as he always had to be first. Aegwynn followed soon after. The plague had taken Kixirx — a year ago? Or had it been ten? Dead friends. An unpleasant thought.\n\nHer bones ached. She had spent the remainder of her years seeing the Junil's dream fulfilled, and now she had retired to the land of her youth, to the time before everything — though it barely reminded her of those pleasant years now. What would become of them now? When the Dream was no longer held before them, but only a shadow on the wall?\n\nThe fire dimmed further. Valera did not add another log. She turned and walked home. etra_hre.1.a: "So the Commonweal turns."
+ etra_hre.1.title: "And Then There Was Silence"
+ etra_hre.1.desc: "The embers flickered, and a crack broke the silence of the grove.\n\nWhat a curious thing it was, Valera mused, to have seen the death of a mortal and the birth of an idea. To have seen friends become fanatics.\n\nThe fire consumed another log, the wood crumbling to ash.\n\nShe had been the first of the party of Junil, and now she would be the last. The Junil, she supposed. Alaric had been the first to pass, as he always had to be first. Aegwynn followed soon after. The plague had taken Kixirx. A year ago? Or had it been ten? Dead friends. An unpleasant thought.\n\nHer bones ached. She had spent the rest of her years seeing the Junil's dream fulfilled, and now she had retired to the land of her youth, to the time before everything, though it barely reminded her of those pleasant years now. What would become of them, when the Dream was no longer held before them but only a shadow on the wall?\n\nThe fire dimmed further. Valera did not add another log. She turned and walked home."
  etra_hre.1.a: "The Dream outlives the dreamer."
 
  ##Dummy validation (never fires)

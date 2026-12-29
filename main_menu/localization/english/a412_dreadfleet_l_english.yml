@@ -42,7 +42,7 @@
 
  ###Events###
  a412_dreadfleet.1.title: "The Mutiny's Prize"
- a412_dreadfleet.1.desc: "Twenty years ago [target_character.GetName] was a prefect of the fleet of [GetCountry('A01').GetName], loyal to the Senate in Moras. Then the Senate sent his crews to die for nothing, and he answered them with a mutiny.\n\nHis men threw the loyal officers to the sea, took the great war-galley they rowed, and sailed her out of the Imperium's harbour under a black flag. They took the island of Ethes for a lair and its elves for thralls. The Imperium struck the ship's name from its rolls. Her crew gave her a new one: Naufragium, the Shipwreck.\n\nShe still flies the purple beneath the black. Every captain in the Drowned Fleet knows what that means. The Captain has not forgotten Moras, and Moras has not forgotten him."
+ a412_dreadfleet.1.desc: "Twenty years ago [target_character.GetName] was a prefect of the fleet of [GetCountry('A01').GetName], loyal to the Senate in Moras. Then the Senate sent his crews to die for nothing, and he answered them with a mutiny.\n\nHis men threw the loyal officers to the sea, took the great war-galley they rowed, and sailed her out of the Imperium's harbor under a black flag. They took the island of Ethes for a lair and its elves for thralls. The Imperium struck the ship's name from its rolls. Her crew gave her a new one: Naufragium, the Shipwreck.\n\nShe still flies the purple beneath the black. Every captain in the Drowned Fleet knows what that means. The Captain has not forgotten Moras, and Moras has not forgotten him."
  a412_dreadfleet.1.a: "Run out the oars."
 
  a412_dreadfleet.2.title: "Iron for the Naufragium"
@@ -56,19 +56,19 @@
  a412_dreadfleet.3.b: "Not yet."
 
  a412_dreadfleet.4.title: "The Naufragium Goes Down"
- a412_dreadfleet.4.desc: "The Naufragium is gone. She went down burning, and the sea closed over her.\n\nTwo days later [target_character.GetName] walked out of the surf at Rhelea, water pouring from his armour, and called for a boat. The crews say she will rise again, as she has before. The Captain says nothing, and the crews take that as a yes."
- a412_dreadfleet.4.desc_captured: "The Naufragium has been taken. The crews of [a412_naufragium_captor.GetName] boarded her and carried her off as a prize.\n\nThey will not keep her long. Her drowned crew will not serve the living, and they took the ship's heart with them when they went over the side. Whatever [a412_naufragium_captor.GetName] has towed into harbour, it is only a hulk now. The real Naufragium lies on the seabed, waiting for us."
+ a412_dreadfleet.4.desc: "The Naufragium is gone. She went down burning, and the sea closed over her.\n\nTwo days later [target_character.GetName] walked out of the surf at Rhelea, water pouring from his armor, and called for a boat. The crews say she will rise again, as she has before. The Captain says nothing, and the crews take that as a yes."
+ a412_dreadfleet.4.desc_captured: "The Naufragium has been taken. The crews of [a412_naufragium_captor.GetName] boarded her and carried her off as a prize.\n\nThey will not keep her long. Her drowned crew will not serve the living, and they took the ship's heart with them when they went over the side. Whatever [a412_naufragium_captor.GetName] has towed into harbor, it is only a hulk now. The real Naufragium lies on the seabed, waiting for us."
  a412_dreadfleet.4.a: "The sea will give her back."
  a412_dreadfleet.4.a.tt: "The Naufragium rises again in about 4 years."
  a412_dreadfleet.4.b: "Pay the drowned to dive for her."
  a412_dreadfleet.4.b.tt: "The Naufragium rises again in about a year."
 
  a412_dreadfleet.5.title: "The Sea Gives Back"
- a412_dreadfleet.5.desc: "On a still night the water off Rhelea began to boil. By dawn the Naufragium was riding at anchor in the harbour as if she had never left, weed hanging from her oars and the sea draining from her gun ports.\n\nHer crew is already aboard. Nobody saw them climb on. [target_character.GetName] has taken the helm, and the fleet is cheering."
+ a412_dreadfleet.5.desc: "On a still night the water off Rhelea began to boil. By dawn the Naufragium was riding at anchor in the harbor as if she had never left, weed hanging from her oars and the sea draining from her gun ports.\n\nHer crew is already aboard. Nobody saw them climb on. [target_character.GetName] has taken the helm, and the fleet is cheering."
  a412_dreadfleet.5.a: "Nothing that drowns stays dead."
 
  a412_dreadfleet.6.title: "The Dead Will Not Serve"
- a412_dreadfleet.6.desc: "The great black galley our sailors took from the Drowned Fleet has proven a poor prize. On the first night in harbour her drowned crew went over the side, every one of them, and walked away along the bottom of the sea. Whatever drove her is gone with them. What remains is a fine hull and nothing more."
+ a412_dreadfleet.6.desc: "The great black galley our sailors took from the Drowned Fleet has proven a poor prize. On the first night in harbor her drowned crew went over the side, every one of them, and walked away along the bottom of the sea. Whatever drove her is gone with them. What remains is a fine hull and nothing more."
  a412_dreadfleet.6.a: "A fine hull is still a fine hull."
 
  a412_dreadfleet.7.title: "The Naufragium Returns"
